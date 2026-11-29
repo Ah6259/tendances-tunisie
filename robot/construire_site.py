@@ -35,6 +35,10 @@ def titre_seo(t, maxi=70):
                 coupe = base[:i].rstrip(" ,;:—-")
                 break
         base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
+        # 28/11/2026 (§ 73) : un mot cherché coupé reste ENTRE guillemets (sinon le reste du titre se lit comme du texte de la page)
+        for o, f in (("“", "”"), ("«", "»")):
+            if base.count(o) > base.count(f):
+                base = (base if len(base) < place else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…") + f
     return base + (" | " + suffixe if suffixe else "")
 
 
@@ -73,6 +77,13 @@ def L(fr, ar, en=None):
         if en is None:
             MANQUES.append(fr); en = fr
     return f'<span data-l="fr">{fr}</span><span data-l="ar">{ar}</span><span data-l="en">{en}</span>'
+
+
+def A(nom, fr, ar, en):
+    """Attribut caché (title, alt, aria-label, placeholder) dans les 3 langues (§ 73, 28/11/2026 : une page = une seule langue, aussi
+    pour les textes cachés). Écrit nom="FR" data-ar-nom="AR" data-en-nom="EN" ; tools/pages_langues.py (attributs_langue) pose la valeur
+    de la langue de chaque page et retire les data-ar-… / data-en-… des 3 versions."""
+    return f'{nom}="{E(fr)}" data-ar-{nom}="{E(ar)}" data-en-{nom}="{E(en)}"'
 
 
 def dfr(d):
@@ -194,7 +205,7 @@ def ligne(x, racine, rang=None, opp=False):
             + (f'<span class="rang">{rang}</span>' if rang else "")
             + (f'<span class="mot"{dir_}><a href="{racine}mot/{E(x["slug"])}/">{mot}</a></span>' if SLUGS_PAGES is None or x.get("slug") in SLUGS_PAGES
                else f'<span class="mot"{dir_}>{mot}</span>') + f'{inten}{badge_cat(racine, x.get("categorie", "autre"))}'
-            + f'<span class="nombres"><span class="vol" title="Recherches : ordre de grandeur donné par Google">{ISO(vol)}</span>{hausse}</span>'
+            + f'<span class="nombres"><span class="vol" {A("title", "Recherches : ordre de grandeur donné par Google", "عمليات البحث: تقدير يعطيه غوغل", "Searches: order of magnitude given by Google")}>{ISO(vol)}</span>{hausse}</span>'
             + f'<span class="quand">{ISO(quand(x))}</span></li>')
 
 
@@ -650,7 +661,7 @@ def main():
     trad = {}
     manques = 0
     for chemin, h in pages.items():
-        ecrire(chemin + "index.html", h)
+        ecrire(chemin + "index.html", PL.page_seule(h, "fr"))   # page française : français SEUL (§ 73, 28/11/2026)
         for l in LANGUES[1:]:
             titre_l = re.search(r'data-titre-' + l + '="([^"]*)"', h).group(1)
             desc_l = re.search(r'data-desc-' + l + '="([^"]*)"', h).group(1)

@@ -39,11 +39,42 @@ for (const p of pages) {
   check(`${p || "accueil"} : adresse officielle + hreflang fr/ar/en/x-default identiques sur les 3 versions`,
     h.includes(`<link rel="canonical" href="${SITE}${p}">`) && ha.includes(`<link rel="canonical" href="${SITE}ar/${p}">`) && he.includes(`<link rel="canonical" href="${SITE}en/${p}">`)
     && [`hreflang="fr" href="${SITE}${p}"`, `hreflang="ar" href="${SITE}ar/${p}"`, `hreflang="en" href="${SITE}en/${p}"`, `hreflang="x-default" href="${SITE}${p}"`].every(l => h.includes(l) && ha.includes(l) && he.includes(l)));
-  check(`${p || "accueil"} : page française trilingue (data-l), pages arabe (lang=ar dir=rtl) et anglaise (lang=en) sans les textes des autres langues`,
-    h.includes('<html lang="fr"') && h.includes('data-l="ar"') && h.includes('data-l="en"') && ha.includes('<html lang="ar" dir="rtl"') && !ha.includes('data-l="fr"') && !ha.includes('data-l="en"') && ha.includes('data-fixe')
+  // 28/11/2026 (§ 73) : la page française ne garde plus les textes arabes et anglais cachés (une page = une seule langue)
+  check(`${p || "accueil"} : pages française (lang=fr), arabe (lang=ar dir=rtl) et anglaise (lang=en) chacune sans les textes des autres langues`,
+    h.includes('<html lang="fr"') && !h.includes('data-l="ar"') && !h.includes('data-l="en"') && !/data-(ar|en)-[a-z-]+=/.test(h + ha + he) && ha.includes('<html lang="ar" dir="rtl"') && !ha.includes('data-l="fr"') && !ha.includes('data-l="en"') && ha.includes('data-fixe')
     && he.includes('<html lang="en" dir="ltr"') && !he.includes('data-l="fr"') && !he.includes('data-l="ar"') && he.includes('data-fixe') && /<title>[^<]*Search trends in Tunisia/.test(he));
   check(`${p || "accueil"} : scripts du site seulement (page.js, app.js, avis.js), ?v= identique`,
     ["page.js", "app.js", "avis.js"].every(s => h.includes(`assets/${s}?v=`)) && new Set([...h.matchAll(/\?v=([0-9a-f]{8})/g)].map(m => m[1])).size === 1);
+}
+// ---- 2 bis. § 73 (28/11/2026, Ahmed : « une page = une seule langue, y compris les textes CACHÉS ») : sur TOUTES les pages construites,
+// title (page et SVG), alt, aria-label, title=, placeholder et meta description / og / twitter sont dans la langue de la page. Seules exceptions :
+// les mots cherchés (contenu, entre « » ou guillemets, ou écrits dans le texte visible de la page) et le bouton de langue.
+{
+  const AR = /[؀-ۿ]/, PETITS = /^(le|la|les|des|du|de|une|un|pour|avec|sur|dans|ou|et|au|aux|vos|votre|voir|par|est|en|recherches|donné)$/i;
+  const phraseFr = v => !AR.test(v) && ((v.match(/[A-Za-zÀ-ÿ’']{2,}/g) || []).filter(w => PETITS.test(w)).length >= 1) && (v.match(/[A-Za-zÀ-ÿ’']{2,}/g) || []).length >= 3
+    && /[àâçéèêëîïôûù]|\b(le|la|les|des|du|une|pour|avec|dans)\b/i.test(v);
+  const caches = h => { const out = [], s = h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "");
+    for (const m of s.matchAll(/<title\b([^>]*)>([^<]*)<\/title>/g)) if (!/\blang="/.test(m[1])) out.push(["title", m[2]]);
+    for (const m of s.matchAll(/<[a-zA-Z][^<>]*>/g)) { const b = m[0];
+      if (/\slang="/.test(b) && !/^<html\b/i.test(b)) continue;
+      if (/class="[^"]*\blangue\b|\shreflang=/.test(b)) continue;
+      for (const a of b.matchAll(/\s(alt|aria-label|title|placeholder)="([^"]*)"/g)) out.push([a[1], a[2]]);
+      if (/^<meta\b/.test(b) && /(?:name|property)="(?:description|og:title|og:description|og:image:alt|twitter:title|twitter:description)"/.test(b)) { const c = b.match(/\scontent="([^"]*)"/); if (c) out.push(["meta", c[1]]); } }
+    return out; };
+  const visibleDe = h => (h.match(/<body\b[\s\S]*$/) || [""])[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ");
+  const fautes = [];
+  for (const p of pages) for (const [l, pre] of [["fr", ""], ["ar", "ar/"], ["en", "en/"]]) {
+    const f = pre + p + "index.html"; if (!existsSync(join(root, f))) continue;
+    const h = lire(f), vis = visibleDe(h);
+    for (const [k, v0] of caches(h)) {
+      const v = v0.replace(/&[a-z#0-9]+;/gi, " ").replace(/“[^”]*”|«[^»]*»|"[^"]*"/g, " ");
+      const arabe = (v.match(/[؀-ۿ][؀-ۿ\s]*[؀-ۿ]|[؀-ۿ]/g) || []).filter(x => !vis.includes(x.trim()));
+      const faute = l === "ar" ? phraseFr(v) : l === "en" ? (arabe.length > 0 || phraseFr(v)) : arabe.length > 0;
+      if (faute) fautes.push(`${f} : ${k} « ${v0.slice(0, 60)} »`);
+    }
+  }
+  check("§ 73 : textes cachés (title, alt, aria-label, placeholder, meta) dans la langue de CHAQUE page — FR sans arabe, AR sans phrase française, EN sans arabe ni français"
+    + (fautes.length ? " :\n    " + fautes.slice(0, 8).join("\n    ") + (fautes.length > 8 ? `\n    … et ${fautes.length - 8} autres` : "") : ""), fautes.length === 0);
 }
 check("version ?v= identique sur toutes les pages (règle § 21)", new Set(pages.map(p => (lire(p + "index.html").match(/\?v=([0-9a-f]{8})/) || [])[1])).size === 1);
 

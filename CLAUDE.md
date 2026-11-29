@@ -95,3 +95,14 @@ Adresse : https://tendances.clicvia.com/ (sous-domaine Cloudflare d'Ahmed, CNAME
   DERNIÈRE poussée pour un mot) : gardé tel quel, maintenant vérifié par un test.
 - Tests (test_site.mjs, vérifiés par sabotage) : dates pas toutes du jour ni identiques, date d'un mot = sa dernière poussée, aucune page noindex
   dans le plan, pages fixes et catégories (FR, AR, EN) jamais noindex, règle des mots maigres recalculée + même réponse que le générateur.
+
+## 29/11/2026 — une page = une seule langue, y compris les textes CACHÉS (règle commune § 73, « corrige maintenant » d'Ahmed)
+- Défaut (controle_seo.mjs) : sur ar/ (accueil, semaine/, historique/, catégories…) le `title` du volume restait en français
+  (« Recherches : ordre de grandeur donné par Google ») ; la page FRANÇAISE gardait, cachés par le style, tous les textes arabes et anglais
+  (`data-l="ar"` / `data-l="en"`, dont le champ de recherche « ابحث عن كلمة » en placeholder / aria-label) : 49 pages « français et arabe mêlés ».
+- Réparé à la source : `A(nom, fr, ar, en)` de robot/construire_site.py écrit un attribut caché dans les 3 langues (`nom="FR" data-ar-nom="AR"
+  data-en-nom="EN"`) ; `attributs_langue()` de tools/pages_langues.py pose la valeur de la langue de chaque page et retire les data-ar-/data-en- ;
+  `PL.page_seule(h, "fr")` : la page française est maintenant en français SEUL (la langue se change en ouvrant l'autre adresse, comme avant).
+  **Tout nouvel attribut caché avec du texte = A(), jamais du français écrit en dur.** `titre_seo()` : un mot cherché coupé garde son guillemet fermant.
+- Test « § 73 » de tools/test_site.mjs (toutes les pages FR, ar/, en/ : title, SVG, alt, aria-label, placeholder, meta ; exceptions : mots cherchés
+  entre guillemets ou visibles dans la page, bouton de langue), vérifié par 2 sabotages (title français sur ar/, page française trilingue).

@@ -1,12 +1,12 @@
 {
- "maj": "2026-11-29T00:57:50",
+ "maj": "2026-11-29T08:07:31",
  "jour": "2026-11-29",
  "totaux": {
   "tendances": 639,
   "mots_distincts": 510,
   "aujourdhui": 20,
   "semaine": 111,
-  "mois": 502,
+  "mois": 498,
   "expressions_tapees": 2293,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -2360,18 +2360,6 @@
    "jour": "2026-11-20"
   },
   {
-   "mot": "منتخب المغرب لكرة القدم",
-   "slug": "منتخب-المغرب-لكره-القدم",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-11-15T07:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-15"
-  },
-  {
    "mot": "abdelmadjid tebboune",
    "slug": "abdelmadjid-tebboune",
    "langue": "fr",
@@ -2514,6 +2502,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-21"
+  },
+  {
+   "mot": "deportivo alavés – deportivo",
+   "slug": "deportivo-alaves-deportivo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-21T14:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-21"
   }
  ],
  "recurrents": [
@@ -2523,11 +2523,11 @@
    "langue": "fr",
    "categorie": "meteo",
    "volume": 20000,
-   "hausse": 100,
-   "debut": "2026-10-30T06:30:00",
-   "fin": "2026-10-30T08:50:00",
+   "hausse": null,
+   "debut": "2026-11-27T06:40:00",
+   "fin": null,
    "liees": [],
-   "jour": "2026-10-30",
+   "jour": "2026-11-27",
    "jours": 6
   },
   {
@@ -3000,7 +3000,7 @@
    "fr": "Technologie",
    "ar": "التكنولوجيا",
    "n_semaine": 0,
-   "n_mois": 1,
+   "n_mois": 0,
    "top": [],
    "top24": []
   },
@@ -3877,7 +3877,7 @@
    "fr": "Météo",
    "ar": "الطقس",
    "n_semaine": 10,
-   "n_mois": 21,
+   "n_mois": 20,
    "top": [
     {
      "mot": "météo",
@@ -4006,7 +4006,7 @@
    "fr": "Politique et actualité",
    "ar": "السياسة والأخبار",
    "n_semaine": 1,
-   "n_mois": 15,
+   "n_mois": 14,
    "top": [
     {
      "mot": "libye",
@@ -4035,7 +4035,7 @@
    "fr": "Autre",
    "ar": "أخرى",
    "n_semaine": 38,
-   "n_mois": 181,
+   "n_mois": 180,
    "top": [
     {
      "mot": "flashscore",
@@ -14798,30 +14798,6 @@
     }
    ],
    "jours": 2,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "binance",
-   "mot_norm": "binance",
-   "slug": "binance",
-   "langue": "fr",
-   "categorie": "technologie",
-   "episodes": [
-    {
-     "mot": "binance",
-     "slug": "binance",
-     "langue": "fr",
-     "categorie": "technologie",
-     "volume": 500,
-     "hausse": 300,
-     "debut": "2026-10-30T06:40:00",
-     "fin": "2026-10-31T05:10:00",
-     "liees": [],
-     "jour": "2026-10-30"
-    }
-   ],
-   "jours": 1,
    "volume_max": 500,
    "liees": []
   },

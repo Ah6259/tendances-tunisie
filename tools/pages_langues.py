@@ -31,6 +31,10 @@ def titre_seo(t, maxi=70):
                 coupe = base[:i].rstrip(" ,;:—-")
                 break
         base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
+        # 28/11/2026 (§ 73) : un mot cherché coupé reste ENTRE guillemets (sinon le reste du titre se lit comme du texte de la page)
+        for o, f in (("“", "”"), ("«", "»")):
+            if base.count(o) > base.count(f):
+                base = (base if len(base) < place else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…") + f
     return base + (" | " + suffixe if suffixe else "")
 
 
@@ -215,6 +219,31 @@ def filtrer_langue(racine, l, trad):
     return manque
 
 
+ATTRIBUTS_CACHES = ("title", "alt", "aria-label", "placeholder")
+
+
+def attributs_langue(racine, l):
+    """§ 73 (28/11/2026, Ahmed : « une page = une seule langue, y compris les textes cachés ») : un attribut caché écrit par A() de
+    construire_site.py (nom="FR" data-ar-nom="AR" data-en-nom="EN") prend la valeur de la langue l ; les data-ar-… / data-en-… sont retirés."""
+    for e in racine.tous():
+        if not any(k.startswith(("data-ar-", "data-en-")) for k, _ in e.attrs):
+            continue
+        for nom in ATTRIBUTS_CACHES:
+            v = e.get(f"data-{l}-{nom}")
+            if v is not None and l != "fr":
+                e.poser(nom, v)
+        e.attrs = [(k, v) for k, v in e.attrs if not k.startswith(("data-ar-", "data-en-"))]
+        e.brut = "<" + e.balise + "".join(f" {k}" if v is None else f' {k}="{html.escape(v, quote=True)}"' for k, v in e.attrs) + ">"
+
+
+def page_seule(page, l="fr"):
+    """La page française dans SA langue seulement : sans les textes data-l des autres langues, attributs cachés en français."""
+    racine = lire_arbre(page)
+    filtrer_langue(racine, l, {})
+    attributs_langue(racine, l)
+    return racine.ecrire()
+
+
 def premier(racine, test):
     for e in racine.tous():
         if test(e):
@@ -232,6 +261,7 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     prof = chemin.count("/")                       # « mosquee/kairouan/ » → 2 ; la version de langue est un dossier plus bas
     racine = lire_arbre(page_fr)
     manque = filtrer_langue(racine, l, trad)
+    attributs_langue(racine, l)
     h = premier(racine, lambda e: e.balise == "html")
     h.poser("lang", l); h.poser("dir", "rtl" if l in DROITE else "ltr")
     h.poser("data-racine", "../" * (prof + 1)); h.poser("data-racine-pages", "../" * prof)
