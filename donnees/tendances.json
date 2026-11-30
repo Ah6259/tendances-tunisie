@@ -15212,7 +15212,207 @@
    "sources": [
     "rss"
    ]
+  },
+  "weather tomorrow|498907": {
+   "mot": "weather tomorrow",
+   "mot_norm": "weather tomorrow",
+   "langue": "fr",
+   "debut": "2026-11-30T20:30:00",
+   "debut_ts": 1796067000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "مصرف|498904": {
+   "mot": "مصرف",
+   "mot_norm": "مصرف",
+   "langue": "ar",
+   "debut": "2026-11-30T17:00:00",
+   "debut_ts": 1796054400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "ميزانيه|498902": {
+   "mot": "ميزانية",
+   "mot_norm": "ميزانيه",
+   "langue": "ar",
+   "debut": "2026-11-30T15:40:00",
+   "debut_ts": 1796049600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "rayan cherki|498901": {
+   "mot": "rayan cherki",
+   "mot_norm": "rayan cherki",
+   "langue": "fr",
+   "debut": "2026-11-30T14:40:00",
+   "debut_ts": 1796046000,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "banque|498901": {
+   "mot": "banque",
+   "mot_norm": "banque",
+   "langue": "fr",
+   "debut": "2026-11-30T14:40:00",
+   "debut_ts": 1796046000,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "finance",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "avion|498901": {
+   "mot": "avion",
+   "mot_norm": "avion",
+   "langue": "fr",
+   "debut": "2026-11-30T14:30:00",
+   "debut_ts": 1796045400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "امطار متفرقه|498900": {
+   "mot": "أمطار متفرقة",
+   "mot_norm": "امطار متفرقه",
+   "langue": "ar",
+   "debut": "2026-11-30T13:20:00",
+   "debut_ts": 1796041200,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "النجم الرياضي الساحلي|498896": {
+   "mot": "النجم الرياضي الساحلي",
+   "mot_norm": "النجم الرياضي الساحلي",
+   "langue": "ar",
+   "debut": "2026-11-30T09:30:00",
+   "debut_ts": 1796027400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "cnam|498896": {
+   "mot": "cnam",
+   "mot_norm": "cnam",
+   "langue": "fr",
+   "debut": "2026-11-30T09:00:00",
+   "debut_ts": 1796025600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "sante",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "babnet|498895": {
+   "mot": "babnet",
+   "mot_norm": "babnet",
+   "langue": "fr",
+   "debut": "2026-11-30T08:30:00",
+   "debut_ts": 1796023800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-11-30T20:43:01",
+   "vu_dernier": "2026-11-30T20:43:01",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-11-30T01:42:46"
+ "maj": "2026-11-30T20:43:01"
 }
