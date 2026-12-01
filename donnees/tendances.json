@@ -15412,7 +15412,207 @@
    "sources": [
     "rss"
    ]
+  },
+  "طقس اليوم|498918": {
+   "mot": "طقس اليوم",
+   "mot_norm": "طقس اليوم",
+   "langue": "ar",
+   "debut": "2026-12-01T07:20:00",
+   "debut_ts": 1796106000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "hiver|498918": {
+   "mot": "hiver",
+   "mot_norm": "hiver",
+   "langue": "fr",
+   "debut": "2026-12-01T07:10:00",
+   "debut_ts": 1796105400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "weather|498917": {
+   "mot": "weather",
+   "mot_norm": "weather",
+   "langue": "fr",
+   "debut": "2026-12-01T06:40:00",
+   "debut_ts": 1796103600,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الطقس|498917": {
+   "mot": "الطقس",
+   "mot_norm": "الطقس",
+   "langue": "ar",
+   "debut": "2026-12-01T06:40:00",
+   "debut_ts": 1796103600,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "meteo|498917": {
+   "mot": "météo",
+   "mot_norm": "meteo",
+   "langue": "fr",
+   "debut": "2026-12-01T06:30:00",
+   "debut_ts": 1796103000,
+   "fin": null,
+   "volume": 20000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "frenkie de jong|498911": {
+   "mot": "frenkie de jong",
+   "mot_norm": "frenkie de jong",
+   "langue": "fr",
+   "debut": "2026-12-01T00:00:00",
+   "debut_ts": 1796079600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "rima hassan|498910": {
+   "mot": "rima hassan",
+   "mot_norm": "rima hassan",
+   "langue": "fr",
+   "debut": "2026-11-30T23:30:00",
+   "debut_ts": 1796077800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "meteo demain|498907": {
+   "mot": "météo demain",
+   "mot_norm": "meteo demain",
+   "langue": "fr",
+   "debut": "2026-11-30T20:50:00",
+   "debut_ts": 1796068200,
+   "fin": null,
+   "volume": 20000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "cagliari - ac milan|498907": {
+   "mot": "cagliari – ac milan",
+   "mot_norm": "cagliari - ac milan",
+   "langue": "fr",
+   "debut": "2026-11-30T20:50:00",
+   "debut_ts": 1796068200,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "جريمه فوشانه|498907": {
+   "mot": "جريمة فوشانة",
+   "mot_norm": "جريمه فوشانه",
+   "langue": "ar",
+   "debut": "2026-11-30T20:40:00",
+   "debut_ts": 1796067600,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-01T09:42:47",
+   "vu_dernier": "2026-12-01T09:42:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-11-30T20:43:01"
+ "maj": "2026-12-01T09:42:47"
 }

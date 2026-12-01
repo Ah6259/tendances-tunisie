@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -8,12 +8,12 @@
    "volume": 1000
   },
   {
-   "mot": "ثعبان",
-   "fois": 3,
+   "mot": "weather",
+   "fois": 4,
    "volume": 2000
   },
   {
-   "mot": "weather",
+   "mot": "ثعبان",
    "fois": 3,
    "volume": 2000
   },
@@ -294,6 +294,11 @@
   },
   {
    "mot": "deportivo vs barcelona",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "جريمة فوشانة",
    "fois": 1,
    "volume": 1000
   },
@@ -708,6 +713,16 @@
    "volume": 200
   },
   {
+   "mot": "hiver",
+   "fois": 1,
+   "volume": 200
+  },
+  {
+   "mot": "rima hassan",
+   "fois": 1,
+   "volume": 200
+  },
+  {
    "mot": "قطار",
    "fois": 1,
    "volume": 100
@@ -854,6 +869,11 @@
   },
   {
    "mot": "اعتقال",
+   "fois": 1,
+   "volume": 100
+  },
+  {
+   "mot": "frenkie de jong",
    "fois": 1,
    "volume": 100
   }
