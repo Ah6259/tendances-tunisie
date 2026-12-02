@@ -684,6 +684,11 @@ def main():
                           + f'<xhtml:link rel="alternate" hreflang="x-default" href="{PL.adresse(URL_SITE, chemin, "fr")}"/></url>')
     ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(lignes) + "\n</urlset>\n")
     ecrire("robots.txt", ROBOTS)
+    # page vidéo de présentation (02/12/2026) : video/ tirée de la page À propos (mêmes en-tête, pied, CSP, ?v=), hors du plan du site
+    # réduit (tools/page_video.json « plan »: false) ; vidéo fabriquée par l'outil vidéos d'Ahmed (assets/video/)
+    sys.path.insert(0, os.path.join(RACINE, "tools"))
+    from page_video import pages_video
+    pages_video(RACINE)
     ecrire("manifest.webmanifest", json.dumps({"id": "/", "name": NOM["fr"], "short_name": "Tendances TN", "description": "Ce que les Tunisiens cherchent sur Google, chaque jour.",
                                                "start_url": "./", "scope": "./", "display": "standalone", "lang": "fr", "dir": "auto", "theme_color": "#5B21B6", "background_color": "#F3F6F9",
                                                "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
