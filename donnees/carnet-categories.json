@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -34,6 +34,16 @@
   },
   {
    "mot": "خصم",
+   "fois": 2,
+   "volume": 1000
+  },
+  {
+   "mot": "ماهر الكنزاري",
+   "fois": 2,
+   "volume": 1000
+  },
+  {
+   "mot": "مالية",
    "fois": 2,
    "volume": 1000
   },
@@ -94,6 +104,11 @@
   },
   {
    "mot": "babnet",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "شتاء",
    "fois": 2,
    "volume": 200
   },
@@ -199,11 +214,6 @@
   },
   {
    "mot": "jamal musiala",
-   "fois": 1,
-   "volume": 1000
-  },
-  {
-   "mot": "ماهر الكنزاري",
    "fois": 1,
    "volume": 1000
   },
@@ -433,6 +443,16 @@
    "volume": 500
   },
   {
+   "mot": "michael caine",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "نبيلة عبيد",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -593,11 +613,6 @@
    "volume": 200
   },
   {
-   "mot": "مالية",
-   "fois": 1,
-   "volume": 200
-  },
-  {
    "mot": "بنتاغون",
    "fois": 1,
    "volume": 200
@@ -719,6 +734,11 @@
   },
   {
    "mot": "rima hassan",
+   "fois": 1,
+   "volume": 200
+  },
+  {
+   "mot": "المستقبل الرياضي بالمرسى",
    "fois": 1,
    "volume": 200
   },
@@ -859,11 +879,6 @@
   },
   {
    "mot": "flash score",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "شتاء",
    "fois": 1,
    "volume": 100
   },
