@@ -16200,14 +16200,14 @@
    "debut": "2026-12-03T20:40:00",
    "debut_ts": 1796326800,
    "fin": null,
-   "volume": 200,
+   "volume": 500,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-03T20:56:13",
-   "vu_dernier": "2026-12-03T20:56:13",
-   "releves": 1,
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -16226,8 +16226,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-03T20:56:13",
-   "vu_dernier": "2026-12-03T20:56:13",
-   "releves": 1,
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -16240,14 +16240,14 @@
    "debut": "2026-12-03T17:10:00",
    "debut_ts": 1796314200,
    "fin": null,
-   "volume": 200,
+   "volume": 500,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-03T20:56:13",
-   "vu_dernier": "2026-12-03T20:56:13",
-   "releves": 1,
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -16352,7 +16352,147 @@
    "sources": [
     "rss"
    ]
+  },
+  "فساد|498998": {
+   "mot": "فساد",
+   "mot_norm": "فساد",
+   "langue": "ar",
+   "debut": "2026-12-04T15:30:00",
+   "debut_ts": 1796394600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "eau|498995": {
+   "mot": "eau",
+   "mot_norm": "eau",
+   "langue": "fr",
+   "debut": "2026-12-04T12:20:00",
+   "debut_ts": 1796383200,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "energie",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "قانون الماليه|498991": {
+   "mot": "قانون المالية",
+   "mot_norm": "قانون الماليه",
+   "langue": "ar",
+   "debut": "2026-12-04T08:30:00",
+   "debut_ts": 1796369400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "administration",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "النجم الرياضي الساحلي|498991": {
+   "mot": "النجم الرياضي الساحلي",
+   "mot_norm": "النجم الرياضي الساحلي",
+   "langue": "ar",
+   "debut": "2026-12-04T08:00:00",
+   "debut_ts": 1796367600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "خليل العياري|498988": {
+   "mot": "خليل العياري",
+   "mot_norm": "خليل العياري",
+   "langue": "ar",
+   "debut": "2026-12-04T05:20:00",
+   "debut_ts": 1796358000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "tottenham - fulham|498979": {
+   "mot": "tottenham – fulham",
+   "mot_norm": "tottenham - fulham",
+   "langue": "fr",
+   "debut": "2026-12-03T20:50:00",
+   "debut_ts": 1796327400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "khalil ayari|498976": {
+   "mot": "khalil ayari",
+   "mot_norm": "khalil ayari",
+   "langue": "fr",
+   "debut": "2026-12-03T17:00:00",
+   "debut_ts": 1796313600,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-04T16:19:47",
+   "vu_dernier": "2026-12-04T16:19:47",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-03T20:56:13"
+ "maj": "2026-12-04T16:19:47"
 }
