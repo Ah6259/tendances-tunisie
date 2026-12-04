@@ -1,123 +1,99 @@
 {
- "maj": "2026-12-03T20:56:22",
- "jour": "2026-12-03",
+ "maj": "2026-12-04T16:19:56",
+ "jour": "2026-12-04",
  "totaux": {
-  "tendances": 714,
-  "mots_distincts": 548,
-  "aujourdhui": 18,
-  "semaine": 110,
-  "mois": 475,
+  "tendances": 721,
+  "mots_distincts": 553,
+  "aujourdhui": 10,
+  "semaine": 109,
+  "mois": 456,
   "expressions_tapees": 2552,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
  "aujourdhui": [
   {
-   "mot": "barca",
-   "slug": "barca",
+   "mot": "eau",
+   "slug": "eau",
    "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
+   "categorie": "energie",
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T21:30:00",
+   "debut": "2026-12-04T12:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-02"
+   "jour": "2026-12-04"
   },
   {
-   "mot": "classement fc barcelone – atlético madrid",
-   "slug": "classement-fc-barcelone-atletico-madrid",
+   "mot": "juventus – sassuolo",
+   "slug": "juventus-sassuolo",
    "langue": "fr",
    "categorie": "football",
-   "volume": 2000,
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T23:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "مطر",
-   "slug": "مطر",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-03T15:20:00",
+   "debut": "2026-12-03T20:40:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-03"
   },
   {
-   "mot": "premier league",
-   "slug": "premier-league",
+   "mot": "khalil ayari",
+   "slug": "khalil-ayari",
    "langue": "fr",
-   "categorie": "football",
-   "volume": 1000,
+   "categorie": "autre",
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T22:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "طقس",
-   "slug": "طقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-03T14:30:00",
+   "debut": "2026-12-03T17:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-03"
   },
   {
-   "mot": "مطار تونس قرطاج الدولي",
-   "slug": "مطار-تونس-قرطاج-الدولي",
+   "mot": "tottenham – fulham",
+   "slug": "tottenham-fulham",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "خليل العياري",
+   "slug": "خليل-العياري",
    "langue": "ar",
    "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-03T06:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "barca vs",
-   "slug": "barca-vs",
-   "langue": "fr",
-   "categorie": "football",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T21:30:00",
+   "debut": "2026-12-04T05:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-02"
+   "jour": "2026-12-04"
   },
   {
-   "mot": "برشلونة",
-   "slug": "برشلونه",
+   "mot": "عقوبة",
+   "slug": "عقوبه",
    "langue": "ar",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T21:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "classement manchester city – leeds united",
-   "slug": "classement-manchester-city-leeds-united",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T00:00:00",
+   "debut": "2026-12-03T17:10:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-03"
+  },
+  {
+   "mot": "قانون المالية",
+   "slug": "قانون-الماليه",
+   "langue": "ar",
+   "categorie": "administration",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-04T08:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
   },
   {
    "mot": "club deportivo atlético paso – séville",
@@ -132,115 +108,31 @@
    "jour": "2026-12-03"
   },
   {
-   "mot": "grêle",
-   "slug": "grele",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "juventus – sassuolo",
-   "slug": "juventus-sassuolo",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T20:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "real sociedad vs real madrid standings",
-   "slug": "real-sociedad-vs-real-madrid-standings",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-02T21:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "الطقس",
-   "slug": "الطقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T07:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "النهار",
-   "slug": "النهار",
+   "mot": "فساد",
+   "slug": "فساد",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-03T16:00:00",
+   "debut": "2026-12-04T15:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-04"
   },
   {
-   "mot": "عقوبة",
-   "slug": "عقوبه",
+   "mot": "النجم الرياضي الساحلي",
+   "slug": "النجم-الرياضي-الساحلي",
    "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T17:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "fc barcelona",
-   "slug": "fc-barcelona",
-   "langue": "fr",
    "categorie": "football",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-02T22:10:00",
+   "debut": "2026-12-04T08:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "match barca",
-   "slug": "match-barca",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-02T22:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
+   "jour": "2026-12-04"
   }
  ],
  "semaine": [
-  {
-   "mot": "météo",
-   "slug": "meteo",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-11-27T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
   {
    "mot": "météo",
    "slug": "meteo",
@@ -344,18 +236,6 @@
    "categorie": "autre",
    "volume": 2000,
    "hausse": null,
-   "debut": "2026-11-27T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
-  {
-   "mot": "weather",
-   "slug": "weather",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
    "debut": "2026-12-01T06:40:00",
    "fin": null,
    "liees": [],
@@ -408,18 +288,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-28"
-  },
-  {
-   "mot": "condamné",
-   "slug": "condamne",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-11-27T14:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
   },
   {
    "mot": "deportivo vs barcelona",
@@ -542,18 +410,6 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "خبر",
-   "slug": "خبر",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-11-27T14:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
-  {
    "mot": "طقس",
    "slug": "طقس",
    "langue": "ar",
@@ -674,6 +530,18 @@
    "jour": "2026-11-29"
   },
   {
+   "mot": "eau",
+   "slug": "eau",
+   "langue": "fr",
+   "categorie": "energie",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-04T12:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
+  },
+  {
    "mot": "inter – genoa",
    "slug": "inter-genoa",
    "langue": "fr",
@@ -684,6 +552,30 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
+  },
+  {
+   "mot": "juventus – sassuolo",
+   "slug": "juventus-sassuolo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "khalil ayari",
+   "slug": "khalil-ayari",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T17:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   },
   {
    "mot": "michael caine",
@@ -708,6 +600,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-28"
+  },
+  {
+   "mot": "tottenham – fulham",
+   "slug": "tottenham-fulham",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   },
   {
    "mot": "weather tomorrow",
@@ -758,6 +662,18 @@
    "jour": "2026-12-02"
   },
   {
+   "mot": "خليل العياري",
+   "slug": "خليل-العياري",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-04T05:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
+  },
+  {
    "mot": "طقس اليوم",
    "slug": "طقس-اليوم",
    "langue": "ar",
@@ -770,6 +686,30 @@
    "jour": "2026-12-01"
   },
   {
+   "mot": "عقوبة",
+   "slug": "عقوبه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T17:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "قانون المالية",
+   "slug": "قانون-الماليه",
+   "langue": "ar",
+   "categorie": "administration",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-04T08:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
+  },
+  {
    "mot": "نبيلة عبيد",
    "slug": "نبيله-عبيد",
    "langue": "ar",
@@ -780,18 +720,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
-  },
-  {
-   "mot": "ariana",
-   "slug": "ariana",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-27T09:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
   },
   {
    "mot": "avion",
@@ -962,18 +890,6 @@
    "jour": "2026-11-28"
   },
   {
-   "mot": "europa league",
-   "slug": "europa-league",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-26T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-26"
-  },
-  {
    "mot": "everton vs liverpool",
    "slug": "everton-vs-liverpool",
    "langue": "fr",
@@ -1032,18 +948,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
-  },
-  {
-   "mot": "juventus – sassuolo",
-   "slug": "juventus-sassuolo",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T20:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "rayan cherki",
@@ -1166,18 +1070,6 @@
    "jour": "2026-11-28"
   },
   {
-   "mot": "الشروق",
-   "slug": "الشروق",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-27T15:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
-  {
    "mot": "الطقس",
    "slug": "الطقس",
    "langue": "ar",
@@ -1286,16 +1178,16 @@
    "jour": "2026-12-01"
   },
   {
-   "mot": "عقوبة",
-   "slug": "عقوبه",
+   "mot": "فساد",
+   "slug": "فساد",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-03T17:10:00",
+   "debut": "2026-12-04T15:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-04"
   },
   {
    "mot": "ماهر الكنزاري",
@@ -1478,18 +1370,6 @@
    "jour": "2026-11-29"
   },
   {
-   "mot": "mabrouk",
-   "slug": "mabrouk",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-11-27T09:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
-  {
    "mot": "match barca",
    "slug": "match-barca",
    "langue": "fr",
@@ -1538,6 +1418,18 @@
    "jour": "2026-11-29"
   },
   {
+   "mot": "النجم الرياضي الساحلي",
+   "slug": "النجم-الرياضي-الساحلي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-04T08:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
+  },
+  {
    "mot": "شتاء",
    "slug": "شتاء",
    "langue": "ar",
@@ -1552,40 +1444,64 @@
  ],
  "nouveautes": [
   {
-   "mot": "classement fc barcelone – atlético madrid",
-   "slug": "classement-fc-barcelone-atletico-madrid",
+   "mot": "eau",
+   "slug": "eau",
    "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
+   "categorie": "energie",
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-02T23:50:00",
+   "debut": "2026-12-04T12:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-02"
+   "jour": "2026-12-04"
   },
   {
-   "mot": "مطار تونس قرطاج الدولي",
-   "slug": "مطار-تونس-قرطاج-الدولي",
+   "mot": "juventus – sassuolo",
+   "slug": "juventus-sassuolo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "khalil ayari",
+   "slug": "khalil-ayari",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T17:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "tottenham – fulham",
+   "slug": "tottenham-fulham",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "خليل العياري",
+   "slug": "خليل-العياري",
    "langue": "ar",
    "categorie": "autre",
-   "volume": 1000,
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-03T06:50:00",
+   "debut": "2026-12-04T05:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "classement manchester city – leeds united",
-   "slug": "classement-manchester-city-leeds-united",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T00:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-04"
   },
   {
    "mot": "club deportivo atlético paso – séville",
@@ -1600,67 +1516,19 @@
    "jour": "2026-12-03"
   },
   {
-   "mot": "grêle",
-   "slug": "grele",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "juventus – sassuolo",
-   "slug": "juventus-sassuolo",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T20:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
-   "mot": "real sociedad vs real madrid standings",
-   "slug": "real-sociedad-vs-real-madrid-standings",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-02T21:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "النهار",
-   "slug": "النهار",
+   "mot": "فساد",
+   "slug": "فساد",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-03T16:00:00",
+   "debut": "2026-12-04T15:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-04"
   }
  ],
  "hausses": [
-  {
-   "mot": "météo",
-   "slug": "meteo",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-11-27T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
   {
    "mot": "real madrid – deportivo alavés",
    "slug": "real-madrid-deportivo-alaves",
@@ -2000,6 +1868,18 @@
    "jour": "2026-11-26"
   },
   {
+   "mot": "خبر",
+   "slug": "خبر",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-11-23T13:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-23"
+  },
+  {
    "mot": "محكمة",
    "slug": "محكمه",
    "langue": "ar",
@@ -2168,18 +2048,6 @@
    "jour": "2026-11-20"
   },
   {
-   "mot": "supermarché",
-   "slug": "supermarche",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-11-20T08:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-20"
-  },
-  {
    "mot": "الريال ضد بي اس في",
    "slug": "الريال-ضد-بي-اس-في",
    "langue": "ar",
@@ -2216,18 +2084,6 @@
    "jour": "2026-11-25"
   },
   {
-   "mot": "قانون المالية",
-   "slug": "قانون-الماليه",
-   "langue": "ar",
-   "categorie": "administration",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-11-23T15:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-23"
-  },
-  {
    "mot": "ليلى بن علي",
    "slug": "ليلي-بن-علي",
    "langue": "ar",
@@ -2238,6 +2094,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-20"
+  },
+  {
+   "mot": "ariana",
+   "slug": "ariana",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-27T09:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-27"
   },
   {
    "mot": "arrestation",
@@ -2300,6 +2168,18 @@
    "jour": "2026-11-21"
   },
   {
+   "mot": "condamné",
+   "slug": "condamne",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-25T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-25"
+  },
+  {
    "mot": "coupe d'afrique des nations de football",
    "slug": "coupe-d-afrique-des-nations-de-football",
    "langue": "fr",
@@ -2348,6 +2228,18 @@
    "jour": "2026-11-21"
   },
   {
+   "mot": "europa league",
+   "slug": "europa-league",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-26T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-26"
+  },
+  {
    "mot": "grève",
    "slug": "greve",
    "langue": "fr",
@@ -2384,18 +2276,6 @@
    "jour": "2026-11-22"
   },
   {
-   "mot": "ministère de la défense",
-   "slug": "ministere-de-la-defense",
-   "langue": "fr",
-   "categorie": "administration",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-20T15:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-20"
-  },
-  {
    "mot": "nvidia stock",
    "slug": "nvidia-stock",
    "langue": "fr",
@@ -2430,18 +2310,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-24"
-  },
-  {
-   "mot": "sabah fk vs fc barcelona standings",
-   "slug": "sabah-fk-vs-fc-barcelona-standings",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-25T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-25"
   }
  ],
  "recurrents": [
@@ -2470,19 +2338,6 @@
    "liees": [],
    "jour": "2026-11-27",
    "jours": 7
-  },
-  {
-   "mot": "babnet",
-   "slug": "babnet",
-   "langue": "fr",
-   "categorie": "politique",
-   "volume": 5000,
-   "hausse": 300,
-   "debut": "2026-11-04T04:40:00",
-   "fin": "2026-11-04T23:30:00",
-   "liees": [],
-   "jour": "2026-11-04",
-   "jours": 4
   },
   {
    "mot": "real madrid",
@@ -2680,19 +2535,6 @@
    "jours": 3
   },
   {
-   "mot": "gta6",
-   "slug": "gta6",
-   "langue": "fr",
-   "categorie": "divertissement",
-   "volume": 500,
-   "hausse": 800,
-   "debut": "2026-11-04T14:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-04",
-   "jours": 3
-  },
-  {
    "mot": "barca vs",
    "slug": "barca-vs",
    "langue": "fr",
@@ -2716,6 +2558,19 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-17",
+   "jours": 3
+  },
+  {
+   "mot": "gta6",
+   "slug": "gta6",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-11-18T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-18",
    "jours": 3
   },
   {
@@ -2823,6 +2678,19 @@
    "jours": 5
   },
   {
+   "mot": "babnet",
+   "slug": "babnet",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-23T08:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-23",
+   "jours": 4
+  },
+  {
    "mot": "ca vs",
    "slug": "ca-vs",
    "langue": "fr",
@@ -2846,7 +2714,7 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-30",
-   "jours": 4
+   "jours": 5
   },
   {
    "mot": "شتاء",
@@ -2919,7 +2787,7 @@
    "fr": "Immobilier",
    "ar": "العقارات",
    "n_semaine": 0,
-   "n_mois": 2,
+   "n_mois": 1,
    "top": [],
    "top24": []
   },
@@ -2935,7 +2803,7 @@
    "fr": "Emploi et concours",
    "ar": "الشغل والمناظرات",
    "n_semaine": 0,
-   "n_mois": 6,
+   "n_mois": 5,
    "top": [],
    "top24": []
   },
@@ -3020,9 +2888,21 @@
   "administration": {
    "fr": "Administration et démarches",
    "ar": "الإدارة والإجراءات",
-   "n_semaine": 2,
-   "n_mois": 12,
+   "n_semaine": 3,
+   "n_mois": 13,
    "top": [
+    {
+     "mot": "قانون المالية",
+     "slug": "قانون-الماليه",
+     "langue": "ar",
+     "categorie": "administration",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-04T08:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    },
     {
      "mot": "وزارة الدفاع",
      "slug": "وزاره-الدفاع",
@@ -3050,25 +2930,37 @@
    ],
    "top24": [
     {
-     "mot": "وزارة الدفاع",
-     "slug": "وزاره-الدفاع",
+     "mot": "قانون المالية",
+     "slug": "قانون-الماليه",
      "langue": "ar",
      "categorie": "administration",
-     "volume": 200,
+     "volume": 500,
      "hausse": null,
-     "debut": "2026-12-02T15:50:00",
+     "debut": "2026-12-04T08:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-04"
     }
    ]
   },
   "energie": {
    "fr": "Énergie",
    "ar": "الطاقة",
-   "n_semaine": 1,
-   "n_mois": 5,
+   "n_semaine": 2,
+   "n_mois": 6,
    "top": [
+    {
+     "mot": "eau",
+     "slug": "eau",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-04T12:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    },
     {
      "mot": "énergie",
      "slug": "energie",
@@ -3082,13 +2974,26 @@
      "jour": "2026-11-27"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "eau",
+     "slug": "eau",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-04T12:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    }
+   ]
   },
   "finance": {
    "fr": "Argent et banques",
    "ar": "المال والبنوك",
    "n_semaine": 2,
-   "n_mois": 8,
+   "n_mois": 6,
    "top": [
     {
      "mot": "banque",
@@ -3115,26 +3020,13 @@
      "jour": "2026-12-02"
     }
    ],
-   "top24": [
-    {
-     "mot": "blanchiment d'argent",
-     "slug": "blanchiment-d-argent",
-     "langue": "fr",
-     "categorie": "finance",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-02T13:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    }
-   ]
+   "top24": []
   },
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 46,
-   "n_mois": 168,
+   "n_semaine": 47,
+   "n_mois": 160,
    "top": [
     {
      "mot": "real madrid – deportivo alavés",
@@ -3329,6 +3221,18 @@
      "jour": "2026-12-01"
     },
     {
+     "mot": "juventus – sassuolo",
+     "slug": "juventus-sassuolo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
+    },
+    {
      "mot": "real madrid vs deportivo alavés standings",
      "slug": "real-madrid-vs-deportivo-alaves-standings",
      "langue": "fr",
@@ -3339,6 +3243,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-28"
+    },
+    {
+     "mot": "tottenham – fulham",
+     "slug": "tottenham-fulham",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
     },
     {
      "mot": "برشلونة",
@@ -3449,18 +3365,6 @@
      "jour": "2026-11-28"
     },
     {
-     "mot": "europa league",
-     "slug": "europa-league",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-26T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-26"
-    },
-    {
      "mot": "everton vs liverpool",
      "slug": "everton-vs-liverpool",
      "langue": "fr",
@@ -3483,18 +3387,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-28"
-    },
-    {
-     "mot": "juventus – sassuolo",
-     "slug": "juventus-sassuolo",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     },
     {
      "mot": "real",
@@ -3687,68 +3579,44 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-28"
+    },
+    {
+     "mot": "النجم الرياضي الساحلي",
+     "slug": "النجم-الرياضي-الساحلي",
+     "langue": "ar",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-04T08:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
     }
    ],
    "top24": [
     {
-     "mot": "barca",
-     "slug": "barca",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-02T21:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
-     "mot": "classement fc barcelone – atlético madrid",
-     "slug": "classement-fc-barcelone-atletico-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-02T23:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
-     "mot": "premier league",
-     "slug": "premier-league",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-02T22:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
-     "mot": "barca vs",
-     "slug": "barca-vs",
+     "mot": "juventus – sassuolo",
+     "slug": "juventus-sassuolo",
      "langue": "fr",
      "categorie": "football",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-02T21:30:00",
+     "debut": "2026-12-03T20:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-03"
     },
     {
-     "mot": "برشلونة",
-     "slug": "برشلونه",
-     "langue": "ar",
+     "mot": "tottenham – fulham",
+     "slug": "tottenham-fulham",
+     "langue": "fr",
      "categorie": "football",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-02T21:40:00",
+     "debut": "2026-12-03T20:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-03"
     },
     {
      "mot": "classement manchester city – leeds united",
@@ -3763,18 +3631,6 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "club atlético de madrid",
-     "slug": "club-atletico-de-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-02T14:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
      "mot": "club deportivo atlético paso – séville",
      "slug": "club-deportivo-atletico-paso-seville",
      "langue": "fr",
@@ -3787,28 +3643,16 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "juventus – sassuolo",
-     "slug": "juventus-sassuolo",
-     "langue": "fr",
+     "mot": "النجم الرياضي الساحلي",
+     "slug": "النجم-الرياضي-الساحلي",
+     "langue": "ar",
      "categorie": "football",
-     "volume": 200,
+     "volume": 100,
      "hausse": null,
-     "debut": "2026-12-03T20:40:00",
+     "debut": "2026-12-04T08:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-03"
-    },
-    {
-     "mot": "real sociedad vs real madrid standings",
-     "slug": "real-sociedad-vs-real-madrid-standings",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-02T21:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-04"
     }
    ]
   },
@@ -3816,7 +3660,7 @@
    "fr": "Autres sports",
    "ar": "رياضات أخرى",
    "n_semaine": 1,
-   "n_mois": 7,
+   "n_mois": 3,
    "top": [
     {
      "mot": "f1",
@@ -3837,28 +3681,16 @@
    "fr": "Divertissement et médias",
    "ar": "الترفيه والإعلام",
    "n_semaine": 0,
-   "n_mois": 4,
+   "n_mois": 1,
    "top": [],
    "top24": []
   },
   "meteo": {
    "fr": "Météo",
    "ar": "الطقس",
-   "n_semaine": 10,
-   "n_mois": 26,
+   "n_semaine": 9,
+   "n_mois": 25,
    "top": [
-    {
-     "mot": "météo",
-     "slug": "meteo",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": null,
-     "debut": "2026-11-27T06:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
-    },
     {
      "mot": "météo",
      "slug": "meteo",
@@ -4011,7 +3843,7 @@
    "fr": "Politique et actualité",
    "ar": "السياسة والأخبار",
    "n_semaine": 0,
-   "n_mois": 14,
+   "n_mois": 11,
    "top": [],
    "top24": []
   },
@@ -4026,8 +3858,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 45,
-   "n_mois": 211,
+   "n_semaine": 42,
+   "n_mois": 213,
    "top": [
     {
      "mot": "deportivo – barcelone",
@@ -4048,34 +3880,10 @@
      "categorie": "autre",
      "volume": 2000,
      "hausse": null,
-     "debut": "2026-11-27T06:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
-    },
-    {
-     "mot": "weather",
-     "slug": "weather",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
      "debut": "2026-12-01T06:40:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-01"
-    },
-    {
-     "mot": "condamné",
-     "slug": "condamne",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-27T14:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
     },
     {
      "mot": "deportivo vs barcelona",
@@ -4138,18 +3946,6 @@
      "jour": "2026-12-02"
     },
     {
-     "mot": "خبر",
-     "slug": "خبر",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-27T14:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
-    },
-    {
      "mot": "مالية",
      "slug": "ماليه",
      "langue": "ar",
@@ -4198,6 +3994,18 @@
      "jour": "2026-12-02"
     },
     {
+     "mot": "khalil ayari",
+     "slug": "khalil-ayari",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T17:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
+    },
+    {
      "mot": "michael caine",
      "slug": "michael-caine",
      "langue": "fr",
@@ -4222,6 +4030,30 @@
      "jour": "2026-11-30"
     },
     {
+     "mot": "خليل العياري",
+     "slug": "خليل-العياري",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-04T05:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    },
+    {
+     "mot": "عقوبة",
+     "slug": "عقوبه",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T17:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
+    },
+    {
      "mot": "نبيلة عبيد",
      "slug": "نبيله-عبيد",
      "langue": "ar",
@@ -4232,18 +4064,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-01"
-    },
-    {
-     "mot": "ariana",
-     "slug": "ariana",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-27T09:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
     },
     {
      "mot": "avion",
@@ -4378,18 +4198,6 @@
      "jour": "2026-12-02"
     },
     {
-     "mot": "الشروق",
-     "slug": "الشروق",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-27T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
-    },
-    {
      "mot": "المستقبل الرياضي بالمرسى",
      "slug": "المستقبل-الرياضي-بالمرسي",
      "langue": "ar",
@@ -4450,16 +4258,16 @@
      "jour": "2026-12-01"
     },
     {
-     "mot": "عقوبة",
-     "slug": "عقوبه",
+     "mot": "فساد",
+     "slug": "فساد",
      "langue": "ar",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-03T17:10:00",
+     "debut": "2026-12-04T15:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-03"
+     "jour": "2026-12-04"
     },
     {
      "mot": "ماهر الكنزاري",
@@ -4522,18 +4330,6 @@
      "jour": "2026-12-01"
     },
     {
-     "mot": "mabrouk",
-     "slug": "mabrouk",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-27T09:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-27"
-    },
-    {
      "mot": "meilleur patissier",
      "slug": "meilleur-patissier",
      "langue": "fr",
@@ -4572,18 +4368,6 @@
    ],
    "top24": [
     {
-     "mot": "خالد بن يحيى",
-     "slug": "خالد-بن-يحيي",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-02T08:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
      "mot": "مطار تونس قرطاج الدولي",
      "slug": "مطار-تونس-قرطاج-الدولي",
      "langue": "ar",
@@ -4596,40 +4380,40 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "موزاييك أف أم",
-     "slug": "موزاييك-اف-ام",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-02T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
-     "mot": "2027",
-     "slug": "2027",
+     "mot": "khalil ayari",
+     "slug": "khalil-ayari",
      "langue": "fr",
      "categorie": "autre",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-02T13:50:00",
+     "debut": "2026-12-03T17:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-03"
     },
     {
-     "mot": "babnet",
-     "slug": "babnet",
-     "langue": "fr",
+     "mot": "خليل العياري",
+     "slug": "خليل-العياري",
+     "langue": "ar",
      "categorie": "autre",
-     "volume": 200,
+     "volume": 500,
      "hausse": null,
-     "debut": "2026-12-02T08:40:00",
+     "debut": "2026-12-04T05:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
+     "jour": "2026-12-04"
+    },
+    {
+     "mot": "عقوبة",
+     "slug": "عقوبه",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T17:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
     },
     {
      "mot": "grêle",
@@ -4644,18 +4428,6 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "spotify wrapped",
-     "slug": "spotify-wrapped",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-02T14:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
      "mot": "النهار",
      "slug": "النهار",
      "langue": "ar",
@@ -4668,28 +4440,16 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "تقاعد",
-     "slug": "تقاعد",
+     "mot": "فساد",
+     "slug": "فساد",
      "langue": "ar",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-02T05:50:00",
+     "debut": "2026-12-04T15:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-02"
-    },
-    {
-     "mot": "عقوبة",
-     "slug": "عقوبه",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T17:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
+     "jour": "2026-12-04"
     }
    ]
   }
@@ -4698,7 +4458,7 @@
  "historique": {
   "semaines": {
    "2026-11-30": {
-    "n": 57,
+    "n": 64,
     "top": [
      {
       "mot": "météo",
@@ -4824,11 +4584,11 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 27
+      "n": 30
      },
      {
       "cle": "football",
-      "n": 16
+      "n": 18
      },
      {
       "cle": "meteo",
@@ -4836,6 +4596,10 @@
      },
      {
       "cle": "finance",
+      "n": 2
+     },
+     {
+      "cle": "administration",
       "n": 2
      },
      {
@@ -4847,7 +4611,7 @@
       "n": 1
      },
      {
-      "cle": "administration",
+      "cle": "energie",
       "n": 1
      }
     ]
@@ -5956,7 +5720,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 43,
+    "n": 50,
     "top": [
      {
       "mot": "météo",
@@ -6082,26 +5846,30 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 19
+      "n": 22
      },
      {
       "cle": "football",
-      "n": 14
+      "n": 16
      },
      {
       "cle": "meteo",
       "n": 7
      },
      {
+      "cle": "administration",
+      "n": 2
+     },
+     {
       "cle": "tourisme",
       "n": 1
      },
      {
-      "cle": "administration",
+      "cle": "finance",
       "n": 1
      },
      {
-      "cle": "finance",
+      "cle": "energie",
       "n": 1
      }
     ]
@@ -12979,36 +12747,6 @@
    "liees": []
   },
   {
-   "mot": "champions league",
-   "mot_norm": "champions league",
-   "slug": "champions-league",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "champions league",
-     "slug": "champions-league",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": 600,
-     "debut": "2026-11-03T23:00:00",
-     "fin": null,
-     "liees": [
-      "man utd vs roma",
-      "manchester united"
-     ],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": [
-    "man utd vs roma",
-    "manchester united"
-   ]
-  },
-  {
    "mot": "classement al-ahli saudi – al-nassr fc",
    "mot_norm": "classement al-ahli saudi - al-nassr fc",
    "slug": "classement-al-ahli-saudi-al-nassr-fc",
@@ -13079,38 +12817,6 @@
    "jours": 1,
    "volume_max": 1000,
    "liees": []
-  },
-  {
-   "mot": "classement villarreal – paris saint-germain football club",
-   "mot_norm": "classement villarreal - paris saint-germain football club",
-   "slug": "classement-villarreal-paris-saint-germain-football-club",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement villarreal – paris saint-germain football club",
-     "slug": "classement-villarreal-paris-saint-germain-football-club",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": 1000,
-     "debut": "2026-11-03T23:30:00",
-     "fin": "2026-11-04T08:50:00",
-     "liees": [
-      "championnat tunisie",
-      "championnat de tunisie",
-      "championnat de tunisie de football"
-     ],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": [
-    "championnat de tunisie",
-    "championnat de tunisie de football",
-    "championnat tunisie"
-   ]
   },
   {
    "mot": "classement équipe d'algérie de football – équipe du togo de football",
@@ -13827,30 +13533,6 @@
     }
    ],
    "jours": 3,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
-   "mot": "salaire",
-   "mot_norm": "salaire",
-   "slug": "salaire",
-   "langue": "fr",
-   "categorie": "emploi",
-   "episodes": [
-    {
-     "mot": "salaire",
-     "slug": "salaire",
-     "langue": "fr",
-     "categorie": "emploi",
-     "volume": 1000,
-     "hausse": 1000,
-     "debut": "2026-11-04T15:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
    "volume_max": 1000,
    "liees": []
   },
@@ -14575,30 +14257,6 @@
    "liees": []
   },
   {
-   "mot": "ذهب",
-   "mot_norm": "ذهب",
-   "slug": "ذهب",
-   "langue": "ar",
-   "categorie": "finance",
-   "episodes": [
-    {
-     "mot": "ذهب",
-     "slug": "ذهب",
-     "langue": "ar",
-     "categorie": "finance",
-     "volume": 1000,
-     "hausse": 700,
-     "debut": "2026-11-04T11:20:00",
-     "fin": "2026-11-04T21:00:00",
-     "liees": [],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
    "mot": "طقس",
    "mot_norm": "طقس",
    "slug": "طقس",
@@ -14933,34 +14591,6 @@
    "jours": 2,
    "volume_max": 500,
    "liees": []
-  },
-  {
-   "mot": "abdul el sayed",
-   "mot_norm": "abdul el sayed",
-   "slug": "abdul-el-sayed",
-   "langue": "fr",
-   "categorie": "politique",
-   "episodes": [
-    {
-     "mot": "abdul el sayed",
-     "slug": "abdul-el-sayed",
-     "langue": "fr",
-     "categorie": "politique",
-     "volume": 500,
-     "hausse": 200,
-     "debut": "2026-11-04T07:10:00",
-     "fin": "2026-11-04T15:10:00",
-     "liees": [
-      "abdul el-sayed"
-     ],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": [
-    "abdul el-sayed"
-   ]
   },
   {
    "mot": "ac milan – frosinone",
@@ -15523,6 +15153,30 @@
    "liees": []
   },
   {
+   "mot": "eau",
+   "mot_norm": "eau",
+   "slug": "eau",
+   "langue": "fr",
+   "categorie": "energie",
+   "episodes": [
+    {
+     "mot": "eau",
+     "slug": "eau",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-04T12:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "f1",
    "mot_norm": "f1",
    "slug": "f1",
@@ -15784,6 +15438,54 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-14"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "juventus – sassuolo",
+   "mot_norm": "juventus - sassuolo",
+   "slug": "juventus-sassuolo",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "juventus – sassuolo",
+     "slug": "juventus-sassuolo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "khalil ayari",
+   "mot_norm": "khalil ayari",
+   "slug": "khalil-ayari",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "khalil ayari",
+     "slug": "khalil-ayari",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T17:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
     }
    ],
    "jours": 1,
@@ -16427,6 +16129,30 @@
    "liees": []
   },
   {
+   "mot": "tottenham – fulham",
+   "mot_norm": "tottenham - fulham",
+   "slug": "tottenham-fulham",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "tottenham – fulham",
+     "slug": "tottenham-fulham",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-03T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-03"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "uefa nations league",
    "mot_norm": "uefa nations league",
    "slug": "uefa-nations-league",
@@ -16473,34 +16199,6 @@
    "jours": 1,
    "volume_max": 500,
    "liees": []
-  },
-  {
-   "mot": "villarreal vs psg",
-   "mot_norm": "villarreal vs psg",
-   "slug": "villarreal-vs-psg",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "villarreal vs psg",
-     "slug": "villarreal-vs-psg",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": 1000,
-     "debut": "2026-11-03T21:20:00",
-     "fin": "2026-11-04T00:30:00",
-     "liees": [
-      "psg vs"
-     ],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": [
-    "psg vs"
-   ]
   },
   {
    "mot": "wales vs portugal",
@@ -16694,6 +16392,18 @@
      "slug": "النجم-الرياضي-الساحلي",
      "langue": "ar",
      "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-04T08:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    },
+    {
+     "mot": "النجم الرياضي الساحلي",
+     "slug": "النجم-الرياضي-الساحلي",
+     "langue": "ar",
+     "categorie": "football",
      "volume": 200,
      "hausse": null,
      "debut": "2026-11-30T09:30:00",
@@ -16738,7 +16448,7 @@
      "jour": "2026-10-28"
     }
    ],
-   "jours": 4,
+   "jours": 5,
    "volume_max": 500,
    "liees": []
   },
@@ -16779,23 +16489,23 @@
    "liees": []
   },
   {
-   "mot": "حرارة",
-   "mot_norm": "حراره",
-   "slug": "حراره",
+   "mot": "خليل العياري",
+   "mot_norm": "خليل العياري",
+   "slug": "خليل-العياري",
    "langue": "ar",
-   "categorie": "meteo",
+   "categorie": "autre",
    "episodes": [
     {
-     "mot": "حرارة",
-     "slug": "حراره",
+     "mot": "خليل العياري",
+     "slug": "خليل-العياري",
      "langue": "ar",
-     "categorie": "meteo",
+     "categorie": "autre",
      "volume": 500,
-     "hausse": 500,
-     "debut": "2026-11-04T11:20:00",
-     "fin": "2026-11-05T00:10:00",
+     "hausse": null,
+     "debut": "2026-12-04T05:20:00",
+     "fin": null,
      "liees": [],
-     "jour": "2026-11-04"
+     "jour": "2026-12-04"
     }
    ],
    "jours": 1,
@@ -16950,7 +16660,7 @@
      "slug": "عقوبه",
      "langue": "ar",
      "categorie": "autre",
-     "volume": 200,
+     "volume": 500,
      "hausse": null,
      "debut": "2026-12-03T17:10:00",
      "fin": null,
@@ -17024,13 +16734,25 @@
      "categorie": "administration",
      "volume": 500,
      "hausse": null,
+     "debut": "2026-12-04T08:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
+    },
+    {
+     "mot": "قانون المالية",
+     "slug": "قانون-الماليه",
+     "langue": "ar",
+     "categorie": "administration",
+     "volume": 500,
+     "hausse": null,
      "debut": "2026-11-23T15:30:00",
      "fin": null,
      "liees": [],
      "jour": "2026-11-23"
     }
    ],
-   "jours": 1,
+   "jours": 2,
    "volume_max": 500,
    "liees": []
   },
@@ -17475,54 +17197,6 @@
     }
    ],
    "jours": 2,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "barcelone",
-   "mot_norm": "barcelone",
-   "slug": "barcelone",
-   "langue": "fr",
-   "categorie": "sport",
-   "episodes": [
-    {
-     "mot": "barcelone",
-     "slug": "barcelone",
-     "langue": "fr",
-     "categorie": "sport",
-     "volume": 200,
-     "hausse": 1000,
-     "debut": "2026-11-03T21:40:00",
-     "fin": "2026-11-03T23:50:00",
-     "liees": [],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "bayern",
-   "mot_norm": "bayern",
-   "slug": "bayern",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "bayern",
-     "slug": "bayern",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": 1000,
-     "debut": "2026-11-03T21:50:00",
-     "fin": "2026-11-04T00:00:00",
-     "liees": [],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
    "volume_max": 200,
    "liees": []
   },
@@ -18331,30 +18005,6 @@
    "liees": []
   },
   {
-   "mot": "feyenoord – inter",
-   "mot_norm": "feyenoord - inter",
-   "slug": "feyenoord-inter",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "feyenoord – inter",
-     "slug": "feyenoord-inter",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": 1000,
-     "debut": "2026-11-03T21:00:00",
-     "fin": "2026-11-03T23:00:00",
-     "liees": [],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "finance",
    "mot_norm": "finance",
    "slug": "finance",
@@ -18672,30 +18322,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-06"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "juventus – sassuolo",
-   "mot_norm": "juventus - sassuolo",
-   "slug": "juventus-sassuolo",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "juventus – sassuolo",
-     "slug": "juventus-sassuolo",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     }
    ],
    "jours": 1,
@@ -19927,30 +19553,6 @@
    "liees": []
   },
   {
-   "mot": "برشلونة ضد أستون فيلا",
-   "mot_norm": "برشلونه ضد استون فيلا",
-   "slug": "برشلونه-ضد-استون-فيلا",
-   "langue": "ar",
-   "categorie": "immobilier",
-   "episodes": [
-    {
-     "mot": "برشلونة ضد أستون فيلا",
-     "slug": "برشلونه-ضد-استون-فيلا",
-     "langue": "ar",
-     "categorie": "immobilier",
-     "volume": 200,
-     "hausse": 800,
-     "debut": "2026-11-03T21:10:00",
-     "fin": "2026-11-03T23:40:00",
-     "liees": [],
-     "jour": "2026-11-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "بريد",
    "mot_norm": "بريد",
    "slug": "بريد",
@@ -20047,30 +19649,6 @@
    "liees": []
   },
   {
-   "mot": "خطاب الكراهية",
-   "mot_norm": "خطاب الكراهيه",
-   "slug": "خطاب-الكراهيه",
-   "langue": "ar",
-   "categorie": "politique",
-   "episodes": [
-    {
-     "mot": "خطاب الكراهية",
-     "slug": "خطاب-الكراهيه",
-     "langue": "ar",
-     "categorie": "politique",
-     "volume": 200,
-     "hausse": 1000,
-     "debut": "2026-11-04T13:00:00",
-     "fin": "2026-11-04T19:00:00",
-     "liees": [],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "سهام بن سدرين",
    "mot_norm": "سهام بن سدرين",
    "slug": "سهام-بن-سدرين",
@@ -20136,6 +19714,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-07"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "فساد",
+   "mot_norm": "فساد",
+   "slug": "فساد",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "فساد",
+     "slug": "فساد",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-04T15:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-04"
     }
    ],
    "jours": 1,
@@ -20623,54 +20225,6 @@
    "liees": []
   },
   {
-   "mot": "classement atlético madrid – bayern munich",
-   "mot_norm": "classement atletico madrid - bayern munich",
-   "slug": "classement-atletico-madrid-bayern-munich",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement atlético madrid – bayern munich",
-     "slug": "classement-atletico-madrid-bayern-munich",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": 300,
-     "debut": "2026-11-04T06:00:00",
-     "fin": "2026-11-04T08:30:00",
-     "liees": [],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "classement man utd – as roma",
-   "mot_norm": "classement man utd - as roma",
-   "slug": "classement-man-utd-as-roma",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement man utd – as roma",
-     "slug": "classement-man-utd-as-roma",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": 400,
-     "debut": "2026-11-04T06:50:00",
-     "fin": "2026-11-04T08:30:00",
-     "liees": [],
-     "jour": "2026-11-04"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "club africain vs zamalek",
    "mot_norm": "club africain vs zamalek",
    "slug": "club-africain-vs-zamalek",
@@ -20892,30 +20446,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-17"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "koh lanta",
-   "mot_norm": "koh lanta",
-   "slug": "koh-lanta",
-   "langue": "fr",
-   "categorie": "divertissement",
-   "episodes": [
-    {
-     "mot": "koh lanta",
-     "slug": "koh-lanta",
-     "langue": "fr",
-     "categorie": "divertissement",
-     "volume": 100,
-     "hausse": 400,
-     "debut": "2026-11-04T13:50:00",
-     "fin": "2026-11-04T16:40:00",
-     "liees": [],
-     "jour": "2026-11-04"
     }
    ],
    "jours": 1,
@@ -21192,30 +20722,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-13"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "qpr – burnley",
-   "mot_norm": "qpr - burnley",
-   "slug": "qpr-burnley",
-   "langue": "fr",
-   "categorie": "sport",
-   "episodes": [
-    {
-     "mot": "qpr – burnley",
-     "slug": "qpr-burnley",
-     "langue": "fr",
-     "categorie": "sport",
-     "volume": 100,
-     "hausse": 600,
-     "debut": "2026-11-03T21:40:00",
-     "fin": "2026-11-03T22:30:00",
-     "liees": [],
-     "jour": "2026-11-03"
     }
    ],
    "jours": 1,
