@@ -106,3 +106,8 @@ Adresse : https://tendances.clicvia.com/ (sous-domaine Cloudflare d'Ahmed, CNAME
   **Tout nouvel attribut caché avec du texte = A(), jamais du français écrit en dur.** `titre_seo()` : un mot cherché coupé garde son guillemet fermant.
 - Test « § 73 » de tools/test_site.mjs (toutes les pages FR, ar/, en/ : title, SVG, alt, aria-label, placeholder, meta ; exceptions : mots cherchés
   entre guillemets ou visibles dans la page, bouton de langue), vérifié par 2 sabotages (title français sur ar/, page française trilingue).
+
+## 05/12/2026 — DESIGN.1 (§ 77 : amélioration de voiture.clicvia.com faite sur tous les sites)
+- Bloc « DESIGN.1 » de fin d'assets/style.css : liens du pied de page à 44 px à toucher (21 px avant) ; mot d'une tendance (19 px) et
+  étiquette de catégorie (23 px) à 24 px au moins sans faire bouger la liste ; exemples d'une carte de catégorie sur 2 lignes, jamais coupés
+  par « … ». Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut (FR et AR, 390 et 1280 px).

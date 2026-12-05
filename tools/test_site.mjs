@@ -264,5 +264,12 @@ if (JSDOM) {
   } catch (e) { check("règle des pages maigres (données inventées) : " + e.message.slice(0, 200), false); }
 }
 
+// DESIGN.1 (§ 77, 05/12/2026) : cibles à toucher d'au moins 24 px, exemples des catégories jamais coupés par « … »
+{ const st = lire("assets/style.css");
+  check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
+  check("DESIGN.1 : mot d'une tendance et étiquette de catégorie à 24 px au moins", /\.tendance \.mot a\{padding-block:3px\}/.test(st) && /\.tendance \.cat\{padding-block:4px\}/.test(st));
+  check("DESIGN.1 : exemples d'une carte de catégorie sur 2 lignes, jamais coupés par « … »", /\.cat-carte small\{white-space:normal;text-overflow:clip[^}]*-webkit-line-clamp:2/.test(st));
+}
+
 console.log(`${ok} vérifications réussies, ${ko} échec(s)`);
 process.exit(ko ? 1 : 0);

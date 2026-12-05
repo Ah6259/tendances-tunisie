@@ -559,3 +559,13 @@ html[lang="ar"] .tendance .mot[dir="ltr"]{text-align:left}
   :root:not([data-theme="light"]) .avis-envoyer{color:#0D141D}
   :root:not([data-theme="light"]) .paie-etapes>li::before{color:#0D141D}
 }
+
+/* DESIGN.1 (§ 77, 05/12/2026 : amélioration de voiture.clicvia.com faite sur tous les sites) :
+   liens du pied de page à 44 px à toucher (21 px avant) ; mot d'une tendance (19 px avant) et étiquette de catégorie (23 px)
+   à 24 px au moins sans faire bouger la liste ; exemples d'une carte de catégorie sur 2 lignes, jamais coupés par « … ». */
+footer nav{gap:0 16px}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+.tendance .mot{padding-block:3px;margin-block:-3px}
+.tendance .mot a{padding-block:3px}
+.tendance .cat{padding-block:4px}
+.cat-carte small{white-space:normal;text-overflow:clip;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
