@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -209,6 +209,11 @@
   },
   {
    "mot": "botswana – ouganda",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "toulouse – paris-sg",
    "fois": 1,
    "volume": 2000
   },
@@ -788,6 +793,11 @@
    "volume": 200
   },
   {
+   "mot": "elina svitolina",
+   "fois": 1,
+   "volume": 200
+  },
+  {
    "mot": "قطار",
    "fois": 1,
    "volume": 100
@@ -934,6 +944,16 @@
   },
   {
    "mot": "frenkie de jong",
+   "fois": 1,
+   "volume": 100
+  },
+  {
+   "mot": "al nassr",
+   "fois": 1,
+   "volume": 100
+  },
+  {
+   "mot": "فاطمة المسدي",
    "fois": 1,
    "volume": 100
   }
