@@ -339,14 +339,15 @@ def accueil(a, v, maj):
     corps.append(carte("Qui redescend, qui revient", "ما يتراجع وما يعود", deux,
                        sous_fr="À gauche : présents la semaine passée, absents cette semaine. À droite : vus sur au moins 3 jours différents ce mois-ci.",
                        sous_ar="يسارًا: كانت الأسبوع الماضي وغابت هذا الأسبوع. يمينًا: ظهرت في 3 أيام مختلفة على الأقل هذا الشهر."))
-    corps.append(carte("Comment ça marche ?", "كيف يعمل؟",
+    corps.append('<section class="carte" id="comment"><details class="comment-pli"><summary><h2>'
+                 + L(insecables("Comment ça marche ?"), "كيف يعمل؟") + '</h2><span class="comment-n">'
+                 + L("4 étapes", "4 خطوات", "4 steps") + '</span></summary>'
                        '<div class="compact">'
                        f'<details><summary>{L("1. Nos robots lisent Google Trends deux fois par jour", "1. روبوتاتنا تقرأ Google Trends مرتين في اليوم")}</summary><p>{L("Les recherches en forte hausse en Tunisie (sur 24 h, 48 h et 7 jours), telles que Google les montre : mot tapé, volume approximatif, progression, recherches liées.", "عمليات البحث الأكثر صعودًا في تونس (24 ساعة، 48 ساعة، 7 أيام) كما يعرضها غوغل: الكلمة، الحجم التقديري، نسبة الصعود، البحوث المرتبطة.")}</p></details>'
                        f'<details><summary>{L("2. Nous gardons tout, jour après jour", "2. نحتفظ بكل شيء يومًا بعد يوم")}</summary><p>{L("Google ne garde que 7 jours. Nous, nous gardons chaque tendance avec sa date : c’est ainsi que naissent les nouveautés, les retours et l’historique.", "غوغل يحتفظ بـ7 أيام فقط. نحن نحتفظ بكل اتجاه مع تاريخه: هكذا تظهر المستجدات والعودة والسجل.")}</p></details>'
                        f'<details><summary>{L("3. Le football est masqué par défaut", "3. كرة القدم مخفية افتراضيًا")}</summary><p>{L("Le sport écrase tout le reste dans les recherches : la barre « Masquer » en haut cache le football (et, si vous voulez, les autres sports, le divertissement, la politique, la météo). Touchez un bouton pour changer ; votre choix est gardé.", "الرياضة تطغى على كل شيء في البحث: شريط «إخفاء» في الأعلى يخفي كرة القدم (وإن شئت الرياضات الأخرى والترفيه والسياسة والطقس). المس زرًا للتغيير؛ اختيارك محفوظ.")}</p></details>'
                        f'<details><summary>{L("4. Nous classons par catégorie et repérons les opportunités", "4. نصنّف حسب الفئة ونرصد الفرص")}</summary><p>{L("Mots-clés en français, en arabe et en tunisien, puis les catégories de Google ; une opportunité = un secteur utile + une intention d’achat ou un gros volume.", "كلمات مفتاحية بالفرنسية والعربية والتونسية، ثم فئات غوغل؛ الفرصة = قطاع مفيد + نية شراء أو حجم كبير.")}</p></details>'
-                       f'</div><p><a href="{r}a-propos/">{L("Toute la méthode, les limites et les sources →", "الطريقة كاملة والحدود والمصادر ←")}</a></p>' + source_bloc(),
-                       ident="comment"))
+                       f'</div><p><a href="{r}a-propos/">{L("Toute la méthode, les limites et les sources →", "الطريقة كاملة والحدود والمصادر ←")}</a></p>' + source_bloc() + '</details></section>')
     corps.append(AVIS)
     jsonld = ('<script type="application/ld+json">\n' + json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": NOM["fr"], "alternateName": [NOM["ar"], NOM["en"]], "url": URL_SITE, "inLanguage": LANGUES,

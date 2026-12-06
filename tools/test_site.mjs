@@ -88,6 +88,11 @@ check("accueil : listes Aujourd'hui, Nouveautés, Hausses, Opportunités (aperç
 check("accueil : grille des 17 catégories, chacune vers sa page", CATS.every(c => acc.includes(`href="categorie/${c}/"`)) && acc.includes('id="categories"'));
 check("accueil : chaque ligne = mot (lien vers sa page), catégorie, nombres ; limite de 10 lignes", /<li class="tendance" data-cat="[a-z]+" data-mot="[^"]+"><span class="rang">1<\/span><span class="mot" dir="(ltr|rtl)"><a href="mot\/[^"]+\/">/.test(acc) && acc.includes('data-limite="10"'));
 check("accueil : « Comment ça marche » compact (details) + lien vers À propos", acc.includes('id="comment"') && acc.includes('href="a-propos/"'));
+// § 66.6 (Ahmed, 06/12/2026) : « Comment ça marche ? » REPLIÉ au départ, titre + nombre d'étapes, sur l'accueil FR, AR et EN
+for (const [nom, h] of [["FR", acc], ["AR", lire("ar/index.html")], ["EN", lire("en/index.html")]]) {
+  const m = h.match(/<section class="carte" id="comment"><details class="comment-pli"( open)?><summary><h2>[\s\S]*?<\/h2><span class="comment-n">[\s\S]*?\d[\s\S]*?<\/span><\/summary>/);
+  check(`accueil ${nom} : « Comment ça marche ? » compact (§ 66 : replié, titre + nombre d'étapes)`, !!m && !m[1]);
+}
 check("accueil : section Votre avis (e-mail obligatoire, Formspree mwlpakqj, champs site et page, piège)", acc.includes('id="avis-form"') && acc.includes("formspree.io/f/mwlpakqj")
   && /name="email"[^>]*required/.test(acc) && acc.includes('name="site" value="Tendances de recherche en Tunisie"') && acc.includes('name="page"') && acc.includes('name="_gotcha"'));
 check("accueil : JSON-LD WebSite + Dataset (données ouvertes)", acc.includes('"@type": "WebSite"') && acc.includes('"@type": "Dataset"') && acc.includes("donnees/analyse.json"));
