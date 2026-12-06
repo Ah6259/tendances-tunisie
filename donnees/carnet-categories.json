@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -131,6 +131,11 @@
    "mot": "شتاء",
    "fois": 2,
    "volume": 200
+  },
+  {
+   "mot": "barcelone – celta vigo",
+   "fois": 1,
+   "volume": 10000
   },
   {
    "mot": "espagne – angleterre",
@@ -344,6 +349,11 @@
   },
   {
    "mot": "مطار تونس قرطاج الدولي",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "barcelona vs celta",
    "fois": 1,
    "volume": 1000
   },
