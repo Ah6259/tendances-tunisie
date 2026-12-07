@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -11,6 +11,11 @@
    "mot": "weather",
    "fois": 4,
    "volume": 2000
+  },
+  {
+   "mot": "flashscore",
+   "fois": 3,
+   "volume": 5000
   },
   {
    "mot": "ثعبان",
@@ -29,11 +34,6 @@
   },
   {
    "mot": "gta 6",
-   "fois": 2,
-   "volume": 2000
-  },
-  {
-   "mot": "flashscore",
    "fois": 2,
    "volume": 2000
   },
@@ -129,6 +129,11 @@
   },
   {
    "mot": "ess",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "sports",
    "fois": 2,
    "volume": 200
   },
@@ -234,6 +239,11 @@
   },
   {
    "mot": "toulouse – paris-sg",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "taraji",
    "fois": 1,
    "volume": 2000
   },
@@ -503,6 +513,11 @@
    "volume": 500
   },
   {
+   "mot": "محمد منير",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -689,11 +704,6 @@
   },
   {
    "mot": "de miguel",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "sports",
    "fois": 1,
    "volume": 200
   },
@@ -979,6 +989,11 @@
   },
   {
    "mot": "burnley – preston north end",
+   "fois": 1,
+   "volume": 100
+  },
+  {
+   "mot": "marlyne barrett",
    "fois": 1,
    "volume": 100
   }
