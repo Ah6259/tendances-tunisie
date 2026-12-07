@@ -1,16 +1,28 @@
 {
- "maj": "2026-12-06T21:49:01",
- "jour": "2026-12-06",
+ "maj": "2026-12-07T01:35:50",
+ "jour": "2026-12-07",
  "totaux": {
-  "tendances": 760,
-  "mots_distincts": 579,
-  "aujourdhui": 12,
-  "semaine": 103,
-  "mois": 457,
+  "tendances": 770,
+  "mots_distincts": 585,
+  "aujourdhui": 20,
+  "semaine": 113,
+  "mois": 465,
   "expressions_tapees": 4239,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
  "aujourdhui": [
+  {
+   "mot": "est",
+   "slug": "est",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
   {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
@@ -19,6 +31,42 @@
    "volume": 5000,
    "hausse": null,
    "debut": "2026-12-06T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "flashscore",
+   "slug": "flashscore",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "atlético madrid – betis",
+   "slug": "atletico-madrid-betis",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "taraji",
+   "slug": "taraji",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:30:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
@@ -36,28 +84,28 @@
    "jour": "2026-12-06"
   },
   {
-   "mot": "classement fc barcelone – celta vigo",
-   "slug": "classement-fc-barcelone-celta-vigo",
+   "mot": "الترجي الرياضي التونسي",
+   "slug": "الترجي-الرياضي-التونسي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "classement atlético madrid – real betis balompié",
+   "slug": "classement-atletico-madrid-real-betis-balompie",
    "langue": "fr",
    "categorie": "football",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-05T23:20:00",
+   "debut": "2026-12-06T23:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-05"
-  },
-  {
-   "mot": "برشلونة ضد سلتا فيغو",
-   "slug": "برشلونه-ضد-سلتا-فيغو",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-05T21:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-05"
+   "jour": "2026-12-06"
   },
   {
    "mot": "كرة القدم",
@@ -67,6 +115,30 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-06T10:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "محمد منير",
+   "slug": "محمد-منير",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-06T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "marseille – nice",
+   "slug": "marseille-nice",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
@@ -154,6 +226,30 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
+  },
+  {
+   "mot": "marlyne barrett",
+   "slug": "marlyne-barrett",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T21:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "sports",
+   "slug": "sports",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   }
  ],
  "semaine": [
@@ -194,6 +290,18 @@
    "jour": "2026-12-05"
   },
   {
+   "mot": "est",
+   "slug": "est",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
    "langue": "fr",
@@ -201,6 +309,30 @@
    "volume": 5000,
    "hausse": null,
    "debut": "2026-12-06T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "flashscore",
+   "slug": "flashscore",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "atlético madrid – betis",
+   "slug": "atletico-madrid-betis",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
@@ -242,6 +374,18 @@
    "jour": "2026-12-02"
   },
   {
+   "mot": "taraji",
+   "slug": "taraji",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "toulouse – paris-sg",
    "slug": "toulouse-paris-sg",
    "langue": "fr",
@@ -276,6 +420,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
+  },
+  {
+   "mot": "الترجي الرياضي التونسي",
+   "slug": "الترجي-الرياضي-التونسي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   },
   {
    "mot": "مطر",
@@ -348,6 +504,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
+  },
+  {
+   "mot": "classement atlético madrid – real betis balompié",
+   "slug": "classement-atletico-madrid-real-betis-balompie",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-06T23:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   },
   {
    "mot": "classement fc barcelone – celta vigo",
@@ -758,6 +926,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "محمد منير",
+   "slug": "محمد-منير",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-06T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "نبيلة عبيد",
    "slug": "نبيله-عبيد",
    "langue": "ar",
@@ -960,6 +1140,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
+  },
+  {
+   "mot": "marseille – nice",
+   "slug": "marseille-nice",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   },
   {
    "mot": "match club africain",
@@ -1346,6 +1538,18 @@
    "jour": "2026-12-05"
   },
   {
+   "mot": "marlyne barrett",
+   "slug": "marlyne-barrett",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T21:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "match barca",
    "slug": "match-barca",
    "langue": "fr",
@@ -1356,6 +1560,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-02"
+  },
+  {
+   "mot": "sports",
+   "slug": "sports",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   },
   {
    "mot": "النجم الرياضي الساحلي",
@@ -1396,6 +1612,18 @@
  ],
  "nouveautes": [
   {
+   "mot": "est",
+   "slug": "est",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
    "langue": "fr",
@@ -1408,28 +1636,52 @@
    "jour": "2026-12-06"
   },
   {
-   "mot": "classement fc barcelone – celta vigo",
-   "slug": "classement-fc-barcelone-celta-vigo",
+   "mot": "atlético madrid – betis",
+   "slug": "atletico-madrid-betis",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "classement atlético madrid – real betis balompié",
+   "slug": "classement-atletico-madrid-real-betis-balompie",
    "langue": "fr",
    "categorie": "football",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-05T23:20:00",
+   "debut": "2026-12-06T23:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-05"
+   "jour": "2026-12-06"
   },
   {
-   "mot": "برشلونة ضد سلتا فيغو",
-   "slug": "برشلونه-ضد-سلتا-فيغو",
+   "mot": "محمد منير",
+   "slug": "محمد-منير",
    "langue": "ar",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-05T21:50:00",
+   "debut": "2026-12-06T20:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-05"
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "marseille – nice",
+   "slug": "marseille-nice",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
   },
   {
    "mot": "prison",
@@ -1463,6 +1715,18 @@
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-06T13:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "marlyne barrett",
+   "slug": "marlyne-barrett",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T21:10:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
@@ -1506,6 +1770,18 @@
    "jour": "2026-12-05"
   },
   {
+   "mot": "est",
+   "slug": "est",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-06T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
    "langue": "fr",
@@ -1513,6 +1789,18 @@
    "volume": 5000,
    "hausse": null,
    "debut": "2026-12-06T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
+   "mot": "flashscore",
+   "slug": "flashscore",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
@@ -2281,6 +2569,19 @@
    "jours": 3
   },
   {
+   "mot": "flashscore",
+   "slug": "flashscore",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-06T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06",
+   "jours": 3
+  },
+  {
    "mot": "barca",
    "slug": "barca",
    "langue": "fr",
@@ -2590,7 +2891,7 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-22",
-   "jours": 5
+   "jours": 6
   },
   {
    "mot": "babnet",
@@ -2842,20 +3143,7 @@
      "jour": "2026-12-05"
     }
    ],
-   "top24": [
-    {
-     "mot": "huile d'olive",
-     "slug": "huile-d-olive",
-     "langue": "fr",
-     "categorie": "commerce",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-05T16:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    }
-   ]
+   "top24": []
   },
   "technologie": {
    "fr": "Technologie",
@@ -2929,20 +3217,7 @@
      "jour": "2026-12-05"
     }
    ],
-   "top24": [
-    {
-     "mot": "société tunisienne de l'électricité et du gaz",
-     "slug": "societe-tunisienne-de-l-electricite-et-du-gaz",
-     "langue": "fr",
-     "categorie": "energie",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-05T14:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    }
-   ]
+   "top24": []
   },
   "finance": {
    "fr": "Argent et banques",
@@ -2980,9 +3255,21 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 39,
-   "n_mois": 164,
+   "n_semaine": 44,
+   "n_mois": 169,
    "top": [
+    {
+     "mot": "est",
+     "slug": "est",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-06T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
     {
      "mot": "ath. bilbao – real madrid",
      "slug": "ath-bilbao-real-madrid",
@@ -2991,6 +3278,18 @@
      "volume": 5000,
      "hausse": null,
      "debut": "2026-12-06T15:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "atlético madrid – betis",
+     "slug": "atletico-madrid-betis",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-06T20:20:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-06"
@@ -3030,6 +3329,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-02"
+    },
+    {
+     "mot": "الترجي الرياضي التونسي",
+     "slug": "الترجي-الرياضي-التونسي",
+     "langue": "ar",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-06T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     },
     {
      "mot": "al-nassr fc – al qadisiya",
@@ -3078,6 +3389,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-05"
+    },
+    {
+     "mot": "classement atlético madrid – real betis balompié",
+     "slug": "classement-atletico-madrid-real-betis-balompie",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-06T23:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     },
     {
      "mot": "classement fc barcelone – celta vigo",
@@ -3332,6 +3655,18 @@
      "jour": "2026-12-03"
     },
     {
+     "mot": "marseille – nice",
+     "slug": "marseille-nice",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-06T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
      "mot": "match club africain",
      "slug": "match-club-africain",
      "langue": "fr",
@@ -3454,6 +3789,18 @@
    ],
    "top24": [
     {
+     "mot": "est",
+     "slug": "est",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-06T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
      "mot": "ath. bilbao – real madrid",
      "slug": "ath-bilbao-real-madrid",
      "langue": "fr",
@@ -3466,64 +3813,40 @@
      "jour": "2026-12-06"
     },
     {
-     "mot": "chelsea – liverpool",
-     "slug": "chelsea-liverpool",
+     "mot": "atlético madrid – betis",
+     "slug": "atletico-madrid-betis",
      "langue": "fr",
      "categorie": "football",
      "volume": 2000,
      "hausse": null,
-     "debut": "2026-12-05T13:10:00",
+     "debut": "2026-12-06T20:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     },
     {
-     "mot": "brentford – manchester city",
-     "slug": "brentford-manchester-city",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-05T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
-     "mot": "classement fc barcelone – celta vigo",
-     "slug": "classement-fc-barcelone-celta-vigo",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-05T23:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
-     "mot": "frosinone – inter",
-     "slug": "frosinone-inter",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-05T18:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
-     "mot": "برشلونة ضد سلتا فيغو",
-     "slug": "برشلونه-ضد-سلتا-فيغو",
+     "mot": "الترجي الرياضي التونسي",
+     "slug": "الترجي-الرياضي-التونسي",
      "langue": "ar",
      "categorie": "football",
-     "volume": 500,
+     "volume": 2000,
      "hausse": null,
-     "debut": "2026-12-05T21:50:00",
+     "debut": "2026-12-06T20:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "classement atlético madrid – real betis balompié",
+     "slug": "classement-atletico-madrid-real-betis-balompie",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-06T23:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     },
     {
      "mot": "كرة القدم",
@@ -3538,40 +3861,28 @@
      "jour": "2026-12-06"
     },
     {
-     "mot": "ca vs",
-     "slug": "ca-vs",
+     "mot": "marseille – nice",
+     "slug": "marseille-nice",
      "langue": "fr",
      "categorie": "football",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-05T15:30:00",
+     "debut": "2026-12-06T21:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     },
     {
-     "mot": "ca vs young african",
-     "slug": "ca-vs-young-african",
+     "mot": "championnat tunisie",
+     "slug": "championnat-tunisie",
      "langue": "fr",
      "categorie": "football",
-     "volume": 200,
+     "volume": 100,
      "hausse": null,
-     "debut": "2026-12-05T18:30:00",
+     "debut": "2026-12-06T16:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
-     "mot": "caf champions league",
-     "slug": "caf-champions-league",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-05T18:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     }
    ]
   },
@@ -3607,18 +3918,6 @@
     }
    ],
    "top24": [
-    {
-     "mot": "ufc",
-     "slug": "ufc",
-     "langue": "fr",
-     "categorie": "sport",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-05T20:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
     {
      "mot": "f1",
      "slug": "f1",
@@ -3790,8 +4089,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 42,
-   "n_mois": 214,
+   "n_semaine": 47,
+   "n_mois": 217,
    "top": [
     {
      "mot": "barcelone – celta vigo",
@@ -3804,6 +4103,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-05"
+    },
+    {
+     "mot": "flashscore",
+     "slug": "flashscore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-06T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "taraji",
+     "slug": "taraji",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-06T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     },
     {
      "mot": "toulouse – paris-sg",
@@ -3972,6 +4295,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-03"
+    },
+    {
+     "mot": "محمد منير",
+     "slug": "محمد-منير",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-06T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     },
     {
      "mot": "نبيلة عبيد",
@@ -4286,6 +4621,30 @@
      "jour": "2026-12-01"
     },
     {
+     "mot": "marlyne barrett",
+     "slug": "marlyne-barrett",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T21:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "sports",
+     "slug": "sports",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
      "mot": "فاطمة المسدي",
      "slug": "فاطمه-المسدي",
      "langue": "ar",
@@ -4300,40 +4659,40 @@
    ],
    "top24": [
     {
-     "mot": "barcelone – celta vigo",
-     "slug": "barcelone-celta-vigo",
+     "mot": "flashscore",
+     "slug": "flashscore",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 10000,
+     "volume": 5000,
      "hausse": null,
-     "debut": "2026-12-05T20:30:00",
+     "debut": "2026-12-06T21:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     },
     {
-     "mot": "barcelona vs celta",
-     "slug": "barcelona-vs-celta",
+     "mot": "taraji",
+     "slug": "taraji",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 1000,
+     "volume": 2000,
      "hausse": null,
-     "debut": "2026-12-05T20:40:00",
+     "debut": "2026-12-06T20:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     },
     {
-     "mot": "ess",
-     "slug": "ess",
-     "langue": "fr",
+     "mot": "محمد منير",
+     "slug": "محمد-منير",
+     "langue": "ar",
      "categorie": "autre",
-     "volume": 200,
+     "volume": 500,
      "hausse": null,
-     "debut": "2026-12-05T15:30:00",
+     "debut": "2026-12-06T20:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-05"
+     "jour": "2026-12-06"
     },
     {
      "mot": "prison",
@@ -4394,6 +4753,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-06"
+    },
+    {
+     "mot": "marlyne barrett",
+     "slug": "marlyne-barrett",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T21:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "sports",
+     "slug": "sports",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     }
    ]
   }
@@ -4417,7 +4800,7 @@
  "historique": {
   "semaines": {
    "2026-11-30": {
-    "n": 103,
+    "n": 113,
     "top": [
      {
       "mot": "météo",
@@ -4456,6 +4839,18 @@
       "jour": "2026-12-05"
      },
      {
+      "mot": "est",
+      "slug": "est",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 10000,
+      "hausse": null,
+      "debut": "2026-12-06T20:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
       "mot": "ath. bilbao – real madrid",
       "slug": "ath-bilbao-real-madrid",
       "langue": "fr",
@@ -4463,6 +4858,30 @@
       "volume": 5000,
       "hausse": null,
       "debut": "2026-12-06T15:30:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
+      "mot": "flashscore",
+      "slug": "flashscore",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 5000,
+      "hausse": null,
+      "debut": "2026-12-06T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
+      "mot": "atlético madrid – betis",
+      "slug": "atletico-madrid-betis",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-06T20:20:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-06"
@@ -4502,52 +4921,16 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-02"
-     },
-     {
-      "mot": "toulouse – paris-sg",
-      "slug": "toulouse-paris-sg",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-04T20:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-04"
-     },
-     {
-      "mot": "visa",
-      "slug": "visa",
-      "langue": "fr",
-      "categorie": "tourisme",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-06T06:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-06"
-     },
-     {
-      "mot": "weather",
-      "slug": "weather",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-01T06:40:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-01"
      }
     ],
     "categories": [
      {
       "cle": "autre",
-      "n": 42
+      "n": 47
      },
      {
       "cle": "football",
-      "n": 39
+      "n": 44
      },
      {
       "cle": "meteo",
@@ -5691,7 +6074,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 89,
+    "n": 99,
     "top": [
      {
       "mot": "météo",
@@ -5718,6 +6101,18 @@
       "jour": "2026-12-05"
      },
      {
+      "mot": "est",
+      "slug": "est",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 10000,
+      "hausse": null,
+      "debut": "2026-12-06T20:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
       "mot": "ath. bilbao – real madrid",
       "slug": "ath-bilbao-real-madrid",
       "langue": "fr",
@@ -5725,6 +6120,30 @@
       "volume": 5000,
       "hausse": null,
       "debut": "2026-12-06T15:30:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
+      "mot": "flashscore",
+      "slug": "flashscore",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 5000,
+      "hausse": null,
+      "debut": "2026-12-06T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-06"
+     },
+     {
+      "mot": "atlético madrid – betis",
+      "slug": "atletico-madrid-betis",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-06T20:20:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-06"
@@ -5766,62 +6185,26 @@
       "jour": "2026-12-02"
      },
      {
-      "mot": "toulouse – paris-sg",
-      "slug": "toulouse-paris-sg",
+      "mot": "taraji",
+      "slug": "taraji",
       "langue": "fr",
       "categorie": "autre",
       "volume": 2000,
       "hausse": null,
-      "debut": "2026-12-04T20:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-04"
-     },
-     {
-      "mot": "visa",
-      "slug": "visa",
-      "langue": "fr",
-      "categorie": "tourisme",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-06T06:20:00",
+      "debut": "2026-12-06T20:30:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-06"
-     },
-     {
-      "mot": "weather",
-      "slug": "weather",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-01T06:40:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-01"
-     },
-     {
-      "mot": "مطر",
-      "slug": "مطر",
-      "langue": "ar",
-      "categorie": "meteo",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-03T15:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-03"
      }
     ],
     "categories": [
      {
       "cle": "football",
-      "n": 37
+      "n": 42
      },
      {
       "cle": "autre",
-      "n": 34
+      "n": 39
      },
      {
       "cle": "meteo",
@@ -6393,12 +6776,6 @@
     "apparu": "2026-12-06"
    },
    {
-    "mot": "coupe de la caf",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-11-29"
-   },
-   {
     "mot": "credit a la consommation",
     "langue": "fr",
     "categorie": "finance",
@@ -6571,12 +6948,6 @@
     "langue": "fr",
     "categorie": "tourisme",
     "apparu": "2026-12-06"
-   },
-   {
-    "mot": "meilleur patissier",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-11-29"
    },
    {
     "mot": "meteo essaouira",
@@ -7095,12 +7466,6 @@
     "apparu": "2026-12-06"
    },
    {
-    "mot": "عقرب",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-11-29"
-   },
-   {
     "mot": "غريب في قبيلة العملاقات",
     "langue": "ar",
     "categorie": "emploi",
@@ -7123,12 +7488,6 @@
     "langue": "ar",
     "categorie": "tourisme",
     "apparu": "2026-12-06"
-   },
-   {
-    "mot": "قداش في الشهر العربي اليوم",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-11-29"
    },
    {
     "mot": "قداش في الشهر اليوم",
@@ -7161,12 +7520,6 @@
     "apparu": "2026-12-06"
    },
    {
-    "mot": "كاس رابطة ابطال افريقيا",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-11-29"
-   },
-   {
     "mot": "كراء شقق تونس العاصمة",
     "langue": "ar",
     "categorie": "immobilier",
@@ -7176,6 +7529,36 @@
     "mot": "كهرباء صناعية",
     "langue": "ar",
     "categorie": "energie",
+    "apparu": "2026-12-06"
+   },
+   {
+    "mot": "كيتا",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-06"
+   },
+   {
+    "mot": "كيفاش نقول",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-06"
+   },
+   {
+    "mot": "لدي بيت اخيرا",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-06"
+   },
+   {
+    "mot": "ماء العينين",
+    "langue": "ar",
+    "categorie": "energie",
+    "apparu": "2026-12-06"
+   },
+   {
+    "mot": "مباراة الافريقي ويانج افريكانز",
+    "langue": "ar",
+    "categorie": "football",
     "apparu": "2026-12-06"
    }
   ],
@@ -10295,6 +10678,30 @@
    "liees": []
   },
   {
+   "mot": "est",
+   "mot_norm": "est",
+   "slug": "est",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "est",
+     "slug": "est",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-06T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 10000,
+   "liees": []
+  },
+  {
    "mot": "libye – tunisie",
    "mot_norm": "libye - tunisie",
    "slug": "libye-tunisie",
@@ -10627,6 +11034,54 @@
    "liees": []
   },
   {
+   "mot": "flashscore",
+   "mot_norm": "flashscore",
+   "slug": "flashscore",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "flashscore",
+     "slug": "flashscore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-06T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "flashscore",
+     "slug": "flashscore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-11-22T15:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-22"
+    },
+    {
+     "mot": "flashscore",
+     "slug": "flashscore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-11-13T19:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-13"
+    }
+   ],
+   "jours": 3,
+   "volume_max": 5000,
+   "liees": []
+  },
+  {
    "mot": "france – turquie",
    "mot_norm": "france - turquie",
    "slug": "france-turquie",
@@ -10881,6 +11336,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-13"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
+   "mot": "atlético madrid – betis",
+   "mot_norm": "atletico madrid - betis",
+   "slug": "atletico-madrid-betis",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "atlético madrid – betis",
+     "slug": "atletico-madrid-betis",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-06T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     }
    ],
    "jours": 1,
@@ -11308,42 +11787,6 @@
    "liees": []
   },
   {
-   "mot": "flashscore",
-   "mot_norm": "flashscore",
-   "slug": "flashscore",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "flashscore",
-     "slug": "flashscore",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-11-22T15:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    },
-    {
-     "mot": "flashscore",
-     "slug": "flashscore",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-11-13T19:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-13"
-    }
-   ],
-   "jours": 2,
-   "volume_max": 2000,
-   "liees": []
-  },
-  {
    "mot": "grève",
    "mot_norm": "greve",
    "slug": "greve",
@@ -11680,6 +12123,42 @@
    "liees": []
   },
   {
+   "mot": "taraji",
+   "mot_norm": "taraji",
+   "slug": "taraji",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "taraji",
+     "slug": "taraji",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-06T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "taraji",
+     "slug": "taraji",
+     "langue": "fr",
+     "categorie": "divertissement",
+     "volume": 500,
+     "hausse": 1000,
+     "debut": "2026-10-29T15:40:00",
+     "fin": "2026-10-29T16:20:00",
+     "liees": [],
+     "jour": "2026-10-29"
+    }
+   ],
+   "jours": 2,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
    "mot": "tchéquie – espagne",
    "mot_norm": "tchequie - espagne",
    "slug": "tchequie-espagne",
@@ -12005,13 +12484,25 @@
      "categorie": "football",
      "volume": 2000,
      "hausse": null,
+     "debut": "2026-12-06T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "الترجي الرياضي التونسي",
+     "slug": "الترجي-الرياضي-التونسي",
+     "langue": "ar",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
      "debut": "2026-11-08T10:00:00",
      "fin": null,
      "liees": [],
      "jour": "2026-11-08"
     }
    ],
-   "jours": 1,
+   "jours": 2,
    "volume_max": 2000,
    "liees": []
   },
@@ -12793,6 +13284,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-20"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
+   "mot": "classement atlético madrid – real betis balompié",
+   "mot_norm": "classement atletico madrid - real betis balompie",
+   "slug": "classement-atletico-madrid-real-betis-balompie",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "classement atlético madrid – real betis balompié",
+     "slug": "classement-atletico-madrid-real-betis-balompie",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-06T23:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
     }
    ],
    "jours": 1,
@@ -16738,6 +17253,30 @@
    "liees": []
   },
   {
+   "mot": "محمد منير",
+   "mot_norm": "محمد منير",
+   "slug": "محمد-منير",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "محمد منير",
+     "slug": "محمد-منير",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-06T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "معين شعباني",
    "mot_norm": "معين شعباني",
    "slug": "معين-شعباني",
@@ -18394,6 +18933,30 @@
    "liees": []
   },
   {
+   "mot": "marseille – nice",
+   "mot_norm": "marseille - nice",
+   "slug": "marseille-nice",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "marseille – nice",
+     "slug": "marseille-nice",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-06T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "match club africain",
    "mot_norm": "match club africain",
    "slug": "match-club-africain",
@@ -18849,6 +19412,18 @@
      "slug": "sports",
      "langue": "fr",
      "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    },
+    {
+     "mot": "sports",
+     "slug": "sports",
+     "langue": "fr",
+     "categorie": "autre",
      "volume": 200,
      "hausse": null,
      "debut": "2026-11-22T15:00:00",
@@ -18905,7 +19480,7 @@
      "jour": "2026-10-25"
     }
    ],
-   "jours": 5,
+   "jours": 6,
    "volume_max": 200,
    "liees": []
   },
@@ -20194,30 +20769,6 @@
    "liees": []
   },
   {
-   "mot": "campus drivers",
-   "mot_norm": "campus drivers",
-   "slug": "campus-drivers",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "campus drivers",
-     "slug": "campus-drivers",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-06T23:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-06"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "charles leclerc",
    "mot_norm": "charles leclerc",
    "slug": "charles-leclerc",
@@ -20610,6 +21161,30 @@
     }
    ],
    "jours": 2,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "marlyne barrett",
+   "mot_norm": "marlyne barrett",
+   "slug": "marlyne-barrett",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "marlyne barrett",
+     "slug": "marlyne-barrett",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-06T21:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-06"
+    }
+   ],
+   "jours": 1,
    "volume_max": 100,
    "liees": []
   },
