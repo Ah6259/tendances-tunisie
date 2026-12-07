@@ -17240,14 +17240,14 @@
    "debut": "2026-12-06T06:30:00",
    "debut_ts": 1796535000,
    "fin": null,
-   "volume": 200,
+   "volume": 2000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-06T16:56:59",
-   "vu_dernier": "2026-12-06T16:56:59",
-   "releves": 1,
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -17280,14 +17280,14 @@
    "debut": "2026-12-06T23:20:00",
    "debut_ts": 1796595600,
    "fin": null,
-   "volume": 1000,
+   "volume": 2000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-07T01:35:42",
-   "vu_dernier": "2026-12-07T01:35:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -17472,7 +17472,167 @@
    "sources": [
     "rss"
    ]
+  },
+  "vincent bollore|499072": {
+   "mot": "vincent bolloré",
+   "mot_norm": "vincent bollore",
+   "langue": "fr",
+   "debut": "2026-12-07T17:00:00",
+   "debut_ts": 1796659200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "زيت الزيتون|499072": {
+   "mot": "زيت الزيتون",
+   "mot_norm": "زيت الزيتون",
+   "langue": "ar",
+   "debut": "2026-12-07T17:00:00",
+   "debut_ts": 1796659200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "commerce",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الرابطه التونسيه المحترفه الاولي|499072": {
+   "mot": "الرابطة التونسية المحترفة الأولى",
+   "mot_norm": "الرابطه التونسيه المحترفه الاولي",
+   "langue": "ar",
+   "debut": "2026-12-07T17:00:00",
+   "debut_ts": 1796659200,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "monnaie|499070": {
+   "mot": "monnaie",
+   "mot_norm": "monnaie",
+   "langue": "fr",
+   "debut": "2026-12-07T15:30:00",
+   "debut_ts": 1796653800,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "هاني مهنا|499069": {
+   "mot": "هاني مهنا",
+   "mot_norm": "هاني مهنا",
+   "langue": "ar",
+   "debut": "2026-12-07T14:50:00",
+   "debut_ts": 1796651400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "اجر|499068": {
+   "mot": "أجر",
+   "mot_norm": "اجر",
+   "langue": "ar",
+   "debut": "2026-12-07T13:10:00",
+   "debut_ts": 1796645400,
+   "fin": null,
+   "volume": 5000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "emploi",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "اجتماعيه|499067": {
+   "mot": "اجتماعية",
+   "mot_norm": "اجتماعيه",
+   "langue": "ar",
+   "debut": "2026-12-07T12:30:00",
+   "debut_ts": 1796643000,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "kais saied|499067": {
+   "mot": "kaïs saïed",
+   "mot_norm": "kais saied",
+   "langue": "fr",
+   "debut": "2026-12-07T12:20:00",
+   "debut_ts": 1796642400,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-07T21:11:19",
+   "vu_dernier": "2026-12-07T21:11:19",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-07T01:35:42"
+ "maj": "2026-12-07T21:11:19"
 }
