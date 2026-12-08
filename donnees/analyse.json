@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-07T21:11:29",
- "jour": "2026-12-07",
+ "maj": "2026-12-08T07:14:29",
+ "jour": "2026-12-08",
  "totaux": {
-  "tendances": 778,
-  "mots_distincts": 591,
+  "tendances": 779,
+  "mots_distincts": 592,
   "aujourdhui": 9,
-  "semaine": 108,
-  "mois": 459,
+  "semaine": 103,
+  "mois": 454,
   "expressions_tapees": 4239,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -22,18 +22,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-07"
-  },
-  {
-   "mot": "classement atlético madrid – real betis balompié",
-   "slug": "classement-atletico-madrid-real-betis-balompie",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-06T23:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-06"
   },
   {
    "mot": "monnaie",
@@ -64,7 +52,7 @@
    "slug": "vincent-bollore",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 200,
+   "volume": 500,
    "hausse": null,
    "debut": "2026-12-07T17:00:00",
    "fin": null,
@@ -108,6 +96,18 @@
    "jour": "2026-12-07"
   },
   {
+   "mot": "séville – málaga",
+   "slug": "seville-malaga",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-07T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-07"
+  },
+  {
    "mot": "الرابطة التونسية المحترفة الأولى",
    "slug": "الرابطه-التونسيه-المحترفه-الاولي",
    "langue": "ar",
@@ -121,18 +121,6 @@
   }
  ],
  "semaine": [
-  {
-   "mot": "météo",
-   "slug": "meteo",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-12-01T06:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
   {
    "mot": "barcelone – celta vigo",
    "slug": "barcelone-celta-vigo",
@@ -288,18 +276,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
-  },
-  {
-   "mot": "weather",
-   "slug": "weather",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-01T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
   },
   {
    "mot": "الترجي الرياضي التونسي",
@@ -674,6 +650,18 @@
    "jour": "2026-12-03"
   },
   {
+   "mot": "vincent bolloré",
+   "slug": "vincent-bollore",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-07T17:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-07"
+  },
+  {
    "mot": "zamalek",
    "slug": "zamalek",
    "langue": "fr",
@@ -684,18 +672,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-04"
-  },
-  {
-   "mot": "الطقس",
-   "slug": "الطقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-01T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
   },
   {
    "mot": "برشلونة",
@@ -950,18 +926,6 @@
    "jour": "2026-12-03"
   },
   {
-   "mot": "hiver",
-   "slug": "hiver",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-01T07:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
-  {
    "mot": "marseille – nice",
    "slug": "marseille-nice",
    "langue": "fr",
@@ -1010,18 +974,6 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "rima hassan",
-   "slug": "rima-hassan",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-30T23:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-30"
-  },
-  {
    "mot": "spotify wrapped",
    "slug": "spotify-wrapped",
    "langue": "fr",
@@ -1044,18 +996,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
-  },
-  {
-   "mot": "vincent bolloré",
-   "slug": "vincent-bollore",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-07T17:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-07"
   },
   {
    "mot": "الطقس",
@@ -1286,18 +1226,6 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "frenkie de jong",
-   "slug": "frenkie-de-jong",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-01T00:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
-  {
    "mot": "huile d'olive",
    "slug": "huile-d-olive",
    "langue": "fr",
@@ -1370,6 +1298,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "séville – málaga",
+   "slug": "seville-malaga",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-07T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-07"
+  },
+  {
    "mot": "الرابطة التونسية المحترفة الأولى",
    "slug": "الرابطه-التونسيه-المحترفه-الاولي",
    "langue": "ar",
@@ -1420,18 +1360,6 @@
  ],
  "nouveautes": [
   {
-   "mot": "classement atlético madrid – real betis balompié",
-   "slug": "classement-atletico-madrid-real-betis-balompie",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-06T23:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-06"
-  },
-  {
    "mot": "monnaie",
    "slug": "monnaie",
    "langue": "fr",
@@ -1460,7 +1388,7 @@
    "slug": "vincent-bollore",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 200,
+   "volume": 500,
    "hausse": null,
    "debut": "2026-12-07T17:00:00",
    "fin": null,
@@ -1492,6 +1420,18 @@
    "jour": "2026-12-07"
   },
   {
+   "mot": "séville – málaga",
+   "slug": "seville-malaga",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-07T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-07"
+  },
+  {
    "mot": "الرابطة التونسية المحترفة الأولى",
    "slug": "الرابطه-التونسيه-المحترفه-الاولي",
    "langue": "ar",
@@ -1505,18 +1445,6 @@
   }
  ],
  "hausses": [
-  {
-   "mot": "météo",
-   "slug": "meteo",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-12-01T06:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
   {
    "mot": "barcelone – celta vigo",
    "slug": "barcelone-celta-vigo",
@@ -1579,6 +1507,18 @@
   }
  ],
  "retombees": [
+  {
+   "mot": "météo",
+   "slug": "meteo",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 20000,
+   "hausse": null,
+   "debut": "2026-11-27T06:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-27"
+  },
   {
    "mot": "météo demain",
    "slug": "meteo-demain",
@@ -1842,6 +1782,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-28"
+  },
+  {
+   "mot": "weather",
+   "slug": "weather",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-11-25T07:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-25"
   },
   {
    "mot": "weather tomorrow",
@@ -2240,6 +2192,18 @@
    "jour": "2026-11-28"
   },
   {
+   "mot": "hiver",
+   "slug": "hiver",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-01T07:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-01"
+  },
+  {
    "mot": "psv",
    "slug": "psv",
    "langue": "fr",
@@ -2262,42 +2226,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-30"
-  },
-  {
-   "mot": "real",
-   "slug": "real",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-24T22:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-24"
-  },
-  {
-   "mot": "real vs",
-   "slug": "real-vs",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-28T22:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-28"
-  },
-  {
-   "mot": "roma – monza",
-   "slug": "roma-monza",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-29T19:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-29"
   }
  ],
  "recurrents": [
@@ -2744,19 +2672,6 @@
    "jours": 3
   },
   {
-   "mot": "real madrid club de fútbol",
-   "slug": "real-madrid-club-de-futbol",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-11-07T21:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-07",
-   "jours": 4
-  },
-  {
    "mot": "ثعبان",
    "slug": "ثعبان",
    "langue": "ar",
@@ -2781,6 +2696,19 @@
    "liees": [],
    "jour": "2026-11-15",
    "jours": 3
+  },
+  {
+   "mot": "real madrid club de fútbol",
+   "slug": "real-madrid-club-de-futbol",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-11-28T22:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-28",
+   "jours": 4
   },
   {
    "mot": "f1",
@@ -2886,20 +2814,7 @@
      "jour": "2026-12-01"
     }
    ],
-   "top24": [
-    {
-     "mot": "visa",
-     "slug": "visa",
-     "langue": "fr",
-     "categorie": "tourisme",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T06:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    }
-   ]
+   "top24": []
   },
   "sante": {
    "fr": "Santé",
@@ -3054,7 +2969,7 @@
    "fr": "Football",
    "ar": "كرة القدم",
    "n_semaine": 43,
-   "n_mois": 164,
+   "n_mois": 159,
    "top": [
     {
      "mot": "est",
@@ -3575,102 +3490,6 @@
    ],
    "top24": [
     {
-     "mot": "est",
-     "slug": "est",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-06T20:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "ath. bilbao – real madrid",
-     "slug": "ath-bilbao-real-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 5000,
-     "hausse": null,
-     "debut": "2026-12-06T15:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "atlético madrid – betis",
-     "slug": "atletico-madrid-betis",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T20:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "classement atlético madrid – real betis balompié",
-     "slug": "classement-atletico-madrid-real-betis-balompie",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T23:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "الترجي الرياضي التونسي",
-     "slug": "الترجي-الرياضي-التونسي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "كرة القدم",
-     "slug": "كره-القدم",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-06T10:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "marseille – nice",
-     "slug": "marseille-nice",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-06T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "championnat tunisie",
-     "slug": "championnat-tunisie",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-06T16:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
      "mot": "الرابطة التونسية المحترفة الأولى",
      "slug": "الرابطه-التونسيه-المحترفه-الاولي",
      "langue": "ar",
@@ -3715,20 +3534,7 @@
      "jour": "2026-12-06"
     }
    ],
-   "top24": [
-    {
-     "mot": "f1",
-     "slug": "f1",
-     "langue": "fr",
-     "categorie": "sport",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-06T15:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    }
-   ]
+   "top24": []
   },
   "divertissement": {
    "fr": "Divertissement et médias",
@@ -3741,21 +3547,9 @@
   "meteo": {
    "fr": "Météo",
    "ar": "الطقس",
-   "n_semaine": 7,
+   "n_semaine": 5,
    "n_mois": 24,
    "top": [
-    {
-     "mot": "météo",
-     "slug": "meteo",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": null,
-     "debut": "2026-12-01T06:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
-    },
     {
      "mot": "مطر",
      "slug": "مطر",
@@ -3791,18 +3585,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-03"
-    },
-    {
-     "mot": "الطقس",
-     "slug": "الطقس",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-01T06:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
     },
     {
      "mot": "طقس اليوم",
@@ -3863,7 +3645,7 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 45,
+   "n_semaine": 42,
    "n_mois": 215,
    "top": [
     {
@@ -3913,18 +3695,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-04"
-    },
-    {
-     "mot": "weather",
-     "slug": "weather",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-01T06:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
     },
     {
      "mot": "تونس",
@@ -4059,6 +3829,18 @@
      "jour": "2026-12-01"
     },
     {
+     "mot": "vincent bolloré",
+     "slug": "vincent-bollore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-07T17:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
+    },
+    {
      "mot": "خليل العياري",
      "slug": "خليل-العياري",
      "langue": "ar",
@@ -4155,18 +3937,6 @@
      "jour": "2026-12-03"
     },
     {
-     "mot": "hiver",
-     "slug": "hiver",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-01T07:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
-    },
-    {
      "mot": "prison",
      "slug": "prison",
      "langue": "fr",
@@ -4179,18 +3949,6 @@
      "jour": "2026-12-06"
     },
     {
-     "mot": "rima hassan",
-     "slug": "rima-hassan",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-30T23:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-30"
-    },
-    {
      "mot": "spotify wrapped",
      "slug": "spotify-wrapped",
      "langue": "fr",
@@ -4201,18 +3959,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-02"
-    },
-    {
-     "mot": "vincent bolloré",
-     "slug": "vincent-bollore",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-07T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-07"
     },
     {
      "mot": "المستقبل الرياضي بالمرسى",
@@ -4347,18 +4093,6 @@
      "jour": "2026-12-06"
     },
     {
-     "mot": "frenkie de jong",
-     "slug": "frenkie-de-jong",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-01T00:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
-    },
-    {
      "mot": "kaïs saïed",
      "slug": "kais-saied",
      "langue": "fr",
@@ -4395,6 +4129,18 @@
      "jour": "2026-12-06"
     },
     {
+     "mot": "séville – málaga",
+     "slug": "seville-malaga",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-07T22:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
+    },
+    {
      "mot": "فاطمة المسدي",
      "slug": "فاطمه-المسدي",
      "langue": "ar",
@@ -4408,42 +4154,6 @@
     }
    ],
    "top24": [
-    {
-     "mot": "flashscore",
-     "slug": "flashscore",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 5000,
-     "hausse": null,
-     "debut": "2026-12-06T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "taraji",
-     "slug": "taraji",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "تونس",
-     "slug": "تونس",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-06T06:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
     {
      "mot": "monnaie",
      "slug": "monnaie",
@@ -4469,52 +4179,16 @@
      "jour": "2026-12-07"
     },
     {
-     "mot": "محمد منير",
-     "slug": "محمد-منير",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-06T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
-     "mot": "prison",
-     "slug": "prison",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-06T07:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
-    },
-    {
      "mot": "vincent bolloré",
      "slug": "vincent-bollore",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 200,
+     "volume": 500,
      "hausse": null,
      "debut": "2026-12-07T17:00:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-07"
-    },
-    {
-     "mot": "منخفض جوي",
-     "slug": "منخفض-جوي",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-06T10:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-06"
     },
     {
      "mot": "هاني مهنا",
@@ -4524,6 +4198,30 @@
      "volume": 200,
      "hausse": null,
      "debut": "2026-12-07T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
+    },
+    {
+     "mot": "kaïs saïed",
+     "slug": "kais-saied",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-07T12:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
+    },
+    {
+     "mot": "séville – málaga",
+     "slug": "seville-malaga",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-07T22:10:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-07"
@@ -4564,7 +4262,7 @@
  "historique": {
   "semaines": {
    "2026-12-07": {
-    "n": 8,
+    "n": 9,
     "top": [
      {
       "mot": "أجر",
@@ -4607,7 +4305,7 @@
       "slug": "vincent-bollore",
       "langue": "fr",
       "categorie": "autre",
-      "volume": 200,
+      "volume": 500,
       "hausse": null,
       "debut": "2026-12-07T17:00:00",
       "fin": null,
@@ -4651,6 +4349,18 @@
       "jour": "2026-12-07"
      },
      {
+      "mot": "séville – málaga",
+      "slug": "seville-malaga",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 100,
+      "hausse": null,
+      "debut": "2026-12-07T22:10:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-07"
+     },
+     {
       "mot": "الرابطة التونسية المحترفة الأولى",
       "slug": "الرابطه-التونسيه-المحترفه-الاولي",
       "langue": "ar",
@@ -4666,7 +4376,7 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 5
+      "n": 6
      },
      {
       "cle": "commerce",
@@ -5957,7 +5667,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 107,
+    "n": 108,
     "top": [
      {
       "mot": "météo",
@@ -6083,7 +5793,7 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 44
+      "n": 45
      },
      {
       "cle": "football",
@@ -10825,30 +10535,6 @@
    "liees": []
   },
   {
-   "mot": "classement valencia club de fútbol – real madrid",
-   "mot_norm": "classement valencia club de futbol - real madrid",
-   "slug": "classement-valencia-club-de-futbol-real-madrid",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement valencia club de fútbol – real madrid",
-     "slug": "classement-valencia-club-de-futbol-real-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 5000,
-     "hausse": null,
-     "debut": "2026-11-07T23:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-07"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 5000,
-   "liees": []
-  },
-  {
    "mot": "deportivo – barcelone",
    "mot_norm": "deportivo - barcelone",
    "slug": "deportivo-barcelone",
@@ -11575,30 +11261,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-25"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 2000,
-   "liees": []
-  },
-  {
-   "mot": "classement paris saint-germain football club – estac",
-   "mot_norm": "classement paris saint-germain football club - estac",
-   "slug": "classement-paris-saint-germain-football-club-estac",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement paris saint-germain football club – estac",
-     "slug": "classement-paris-saint-germain-football-club-estac",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-11-07T23:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-07"
     }
    ],
    "jours": 1,
@@ -15688,30 +15350,6 @@
    "liees": []
   },
   {
-   "mot": "inter miami – charlotte fc",
-   "mot_norm": "inter miami - charlotte fc",
-   "slug": "inter-miami-charlotte-fc",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "inter miami – charlotte fc",
-     "slug": "inter-miami-charlotte-fc",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-07T22:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-07"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "inter – genoa",
    "mot_norm": "inter - genoa",
    "slug": "inter-genoa",
@@ -16536,6 +16174,30 @@
     }
    ],
    "jours": 2,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "vincent bolloré",
+   "mot_norm": "vincent bollore",
+   "slug": "vincent-bollore",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "vincent bolloré",
+     "slug": "vincent-bollore",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-07T17:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
+    }
+   ],
+   "jours": 1,
    "volume_max": 500,
    "liees": []
   },
@@ -17893,30 +17555,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-18"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "climat",
-   "mot_norm": "climat",
-   "slug": "climat",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "climat",
-     "slug": "climat",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-08T05:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-08"
     }
    ],
    "jours": 1,
@@ -19468,30 +19106,6 @@
     }
    ],
    "jours": 2,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "vincent bolloré",
-   "mot_norm": "vincent bollore",
-   "slug": "vincent-bollore",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "vincent bolloré",
-     "slug": "vincent-bollore",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-07T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-07"
-    }
-   ],
-   "jours": 1,
    "volume_max": 200,
    "liees": []
   },
@@ -21200,30 +20814,6 @@
    "liees": []
   },
   {
-   "mot": "roma – sassuolo",
-   "mot_norm": "roma - sassuolo",
-   "slug": "roma-sassuolo",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "roma – sassuolo",
-     "slug": "roma-sassuolo",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-07T21:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-07"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "ronaldinho",
    "mot_norm": "ronaldinho",
    "slug": "ronaldinho",
@@ -21289,6 +20879,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "séville – málaga",
+   "mot_norm": "seville - malaga",
+   "slug": "seville-malaga",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "séville – málaga",
+     "slug": "seville-malaga",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-07T22:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-07"
     }
    ],
    "jours": 1,
