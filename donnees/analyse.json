@@ -1,111 +1,99 @@
 {
- "maj": "2026-12-10T08:52:31",
- "jour": "2026-12-10",
+ "maj": "2026-12-11T00:30:56",
+ "jour": "2026-12-11",
  "totaux": {
-  "tendances": 814,
-  "mots_distincts": 610,
-  "aujourdhui": 15,
-  "semaine": 107,
-  "mois": 460,
+  "tendances": 824,
+  "mots_distincts": 618,
+  "aujourdhui": 14,
+  "semaine": 108,
+  "mois": 464,
   "expressions_tapees": 4239,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
  "aujourdhui": [
   {
-   "mot": "arsenal – real madrid",
-   "slug": "arsenal-real-madrid",
+   "mot": "météo demain",
+   "slug": "meteo-demain",
    "langue": "fr",
-   "categorie": "football",
+   "categorie": "meteo",
    "volume": 10000,
    "hausse": null,
-   "debut": "2026-12-09T20:10:00",
+   "debut": "2026-12-10T21:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "real madrid",
-   "slug": "real-madrid",
+   "mot": "classement avenir sportif de la marsa – cs sfaxien",
+   "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
    "langue": "fr",
    "categorie": "football",
    "volume": 5000,
    "hausse": null,
-   "debut": "2026-12-09T21:00:00",
+   "debut": "2026-12-10T17:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "classement arsenal – real madrid",
-   "slug": "classement-arsenal-real-madrid",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-09T23:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "psv eindhoven – atlético madrid",
-   "slug": "psv-eindhoven-atletico-madrid",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-09T20:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "ريال مدريد",
-   "slug": "ريال-مدريد",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-09T21:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "match real",
-   "slug": "match-real",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-09T21:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "real",
-   "slug": "real",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-09T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "retraite",
-   "slug": "retraite",
+   "mot": "weather tomorrow",
+   "slug": "weather-tomorrow",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-09T20:00:00",
+   "debut": "2026-12-10T20:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "ac milan – sunderland",
+   "slug": "ac-milan-sunderland",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "ghazl el mahallah – al ahly",
+   "slug": "ghazl-el-mahallah-al-ahly",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T19:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "h. beer sheva – juventus",
+   "slug": "h-beer-sheva-juventus",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T18:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "marseille – celta vigo",
+   "slug": "marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T18:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   },
   {
    "mot": "مالية",
@@ -120,40 +108,40 @@
    "jour": "2026-12-10"
   },
   {
-   "mot": "dortmund – inter",
-   "slug": "dortmund-inter",
+   "mot": "real sociedad – sport clube união torreense",
+   "slug": "real-sociedad-sport-clube-uniao-torreense",
    "langue": "fr",
    "categorie": "football",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-09T21:30:00",
+   "debut": "2026-12-10T21:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "liverpool – porto",
-   "slug": "liverpool-porto",
+   "mot": "classement olympique de marseille – celta vigo",
+   "slug": "classement-olympique-de-marseille-celta-vigo",
    "langue": "fr",
    "categorie": "football",
-   "volume": 200,
+   "volume": 100,
    "hausse": null,
-   "debut": "2026-12-09T21:00:00",
+   "debut": "2026-12-10T22:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "آرسنال ضد الريال",
-   "slug": "ارسنال-ضد-الريال",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
+   "mot": "trabzonspor – jablonec",
+   "slug": "trabzonspor-jablonec",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
    "hausse": null,
-   "debut": "2026-12-09T20:50:00",
+   "debut": "2026-12-10T19:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
    "mot": "الفجر",
@@ -230,6 +218,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "météo demain",
+   "slug": "meteo-demain",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-10T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
    "langue": "fr",
@@ -240,6 +240,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
+  },
+  {
+   "mot": "classement avenir sportif de la marsa – cs sfaxien",
+   "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-10T17:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   },
   {
    "mot": "flashscore",
@@ -398,18 +410,6 @@
    "jour": "2026-12-06"
   },
   {
-   "mot": "مطر",
-   "slug": "مطر",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-03T15:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
    "mot": "al gharafa – al-nassr fc",
    "slug": "al-gharafa-al-nassr-fc",
    "langue": "fr",
@@ -530,6 +530,18 @@
    "jour": "2026-12-08"
   },
   {
+   "mot": "weather tomorrow",
+   "slug": "weather-tomorrow",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-10T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "اجتماعية",
    "slug": "اجتماعيه",
    "langue": "ar",
@@ -566,16 +578,16 @@
    "jour": "2026-12-09"
   },
   {
-   "mot": "طقس",
-   "slug": "طقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 1000,
+   "mot": "ac milan – sunderland",
+   "slug": "ac-milan-sunderland",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
    "hausse": null,
-   "debut": "2026-12-03T14:30:00",
+   "debut": "2026-12-10T20:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-10"
   },
   {
    "mot": "bet365",
@@ -650,28 +662,40 @@
    "jour": "2026-12-05"
   },
   {
-   "mot": "juventus – sassuolo",
-   "slug": "juventus-sassuolo",
+   "mot": "ghazl el mahallah – al ahly",
+   "slug": "ghazl-el-mahallah-al-ahly",
    "langue": "fr",
    "categorie": "football",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-03T20:40:00",
+   "debut": "2026-12-10T19:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "khalil ayari",
-   "slug": "khalil-ayari",
+   "mot": "h. beer sheva – juventus",
+   "slug": "h-beer-sheva-juventus",
    "langue": "fr",
-   "categorie": "autre",
+   "categorie": "football",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-03T17:00:00",
+   "debut": "2026-12-10T18:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-03"
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "marseille – celta vigo",
+   "slug": "marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T18:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   },
   {
    "mot": "match real",
@@ -720,18 +744,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
-  },
-  {
-   "mot": "tottenham – fulham",
-   "slug": "tottenham-fulham",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-03T20:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "vincent bolloré",
@@ -792,18 +804,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-08"
-  },
-  {
-   "mot": "عقوبة",
-   "slug": "عقوبه",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-03T17:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "قانون المالية",
@@ -974,18 +974,6 @@
    "jour": "2026-12-05"
   },
   {
-   "mot": "club deportivo atlético paso – séville",
-   "slug": "club-deportivo-atletico-paso-seville",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T19:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
-  },
-  {
    "mot": "dortmund – inter",
    "slug": "dortmund-inter",
    "langue": "fr",
@@ -1020,18 +1008,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
-  },
-  {
-   "mot": "grêle",
-   "slug": "grele",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "liverpool – porto",
@@ -1082,6 +1058,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "real sociedad – sport clube união torreense",
+   "slug": "real-sociedad-sport-clube-uniao-torreense",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-10T21:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "uefa champions league",
    "slug": "uefa-champions-league",
    "langue": "fr",
@@ -1128,18 +1116,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-08"
-  },
-  {
-   "mot": "النهار",
-   "slug": "النهار",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "زيت الزيتون",
@@ -1310,6 +1286,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "classement olympique de marseille – celta vigo",
+   "slug": "classement-olympique-de-marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-10T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "f1",
    "slug": "f1",
    "langue": "fr",
@@ -1392,6 +1380,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-07"
+  },
+  {
+   "mot": "trabzonspor – jablonec",
+   "slug": "trabzonspor-jablonec",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-10T19:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   },
   {
    "mot": "الرابطة التونسية المحترفة الأولى",
@@ -1480,100 +1480,100 @@
  ],
  "nouveautes": [
   {
-   "mot": "arsenal – real madrid",
-   "slug": "arsenal-real-madrid",
+   "mot": "classement avenir sportif de la marsa – cs sfaxien",
+   "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
    "langue": "fr",
    "categorie": "football",
-   "volume": 10000,
+   "volume": 5000,
    "hausse": null,
-   "debut": "2026-12-09T20:10:00",
+   "debut": "2026-12-10T17:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "classement arsenal – real madrid",
-   "slug": "classement-arsenal-real-madrid",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-09T23:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "psv eindhoven – atlético madrid",
-   "slug": "psv-eindhoven-atletico-madrid",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-09T20:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "match real",
-   "slug": "match-real",
+   "mot": "ac milan – sunderland",
+   "slug": "ac-milan-sunderland",
    "langue": "fr",
    "categorie": "football",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-09T21:20:00",
+   "debut": "2026-12-10T20:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
-   "mot": "retraite",
-   "slug": "retraite",
+   "mot": "ghazl el mahallah – al ahly",
+   "slug": "ghazl-el-mahallah-al-ahly",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T19:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "h. beer sheva – juventus",
+   "slug": "h-beer-sheva-juventus",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T18:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "marseille – celta vigo",
+   "slug": "marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T18:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "real sociedad – sport clube união torreense",
+   "slug": "real-sociedad-sport-clube-uniao-torreense",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-10T21:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "classement olympique de marseille – celta vigo",
+   "slug": "classement-olympique-de-marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-10T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
+   "mot": "trabzonspor – jablonec",
+   "slug": "trabzonspor-jablonec",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 500,
+   "volume": 100,
    "hausse": null,
-   "debut": "2026-12-09T20:00:00",
+   "debut": "2026-12-10T19:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "dortmund – inter",
-   "slug": "dortmund-inter",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-09T21:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "liverpool – porto",
-   "slug": "liverpool-porto",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-09T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
-  },
-  {
-   "mot": "آرسنال ضد الريال",
-   "slug": "ارسنال-ضد-الريال",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-09T20:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-09"
+   "jour": "2026-12-10"
   },
   {
    "mot": "الفجر",
@@ -1638,6 +1638,18 @@
    "jour": "2026-12-09"
   },
   {
+   "mot": "météo demain",
+   "slug": "meteo-demain",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-10T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "slug": "ath-bilbao-real-madrid",
    "langue": "fr",
@@ -1684,6 +1696,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
+  },
+  {
+   "mot": "classement avenir sportif de la marsa – cs sfaxien",
+   "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-10T17:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   }
  ],
  "retombees": [
@@ -1698,18 +1722,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-27"
-  },
-  {
-   "mot": "météo demain",
-   "slug": "meteo-demain",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-11-30T20:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-30"
   },
   {
    "mot": "real madrid – deportivo alavés",
@@ -1782,6 +1794,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-27"
+  },
+  {
+   "mot": "مطر",
+   "slug": "مطر",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-03T15:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   },
   {
    "mot": "barca",
@@ -1904,18 +1928,6 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "weather tomorrow",
-   "slug": "weather-tomorrow",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-11-26T20:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-26"
-  },
-  {
    "mot": "أمطار متفرقة",
    "slug": "امطار-متفرقه",
    "langue": "ar",
@@ -1962,6 +1974,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-27"
+  },
+  {
+   "mot": "طقس",
+   "slug": "طقس",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-01T18:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-01"
   },
   {
    "mot": "مطار تونس قرطاج الدولي",
@@ -2048,6 +2072,30 @@
    "jour": "2026-11-29"
   },
   {
+   "mot": "juventus – sassuolo",
+   "slug": "juventus-sassuolo",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "khalil ayari",
+   "slug": "khalil-ayari",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T17:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
    "mot": "michael caine",
    "slug": "michael-caine",
    "langue": "fr",
@@ -2060,18 +2108,6 @@
    "jour": "2026-12-01"
   },
   {
-   "mot": "olympiakos – ac milan",
-   "slug": "olympiakos-ac-milan",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-11-26T19:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-26"
-  },
-  {
    "mot": "real madrid vs deportivo alavés standings",
    "slug": "real-madrid-vs-deportivo-alaves-standings",
    "langue": "fr",
@@ -2082,6 +2118,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-28"
+  },
+  {
+   "mot": "tottenham – fulham",
+   "slug": "tottenham-fulham",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-03T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   },
   {
    "mot": "الطقس",
@@ -2228,6 +2276,18 @@
    "jour": "2026-12-02"
   },
   {
+   "mot": "club deportivo atlético paso – séville",
+   "slug": "club-deportivo-atletico-paso-seville",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-03T19:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
    "mot": "dortmund – leverkusen",
    "slug": "dortmund-leverkusen",
    "langue": "fr",
@@ -2252,18 +2312,6 @@
    "jour": "2026-11-28"
   },
   {
-   "mot": "europa league",
-   "slug": "europa-league",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-26T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-26"
-  },
-  {
    "mot": "everton vs liverpool",
    "slug": "everton-vs-liverpool",
    "langue": "fr",
@@ -2286,6 +2334,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-27"
+  },
+  {
+   "mot": "grêle",
+   "slug": "grele",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-03T16:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   },
   {
    "mot": "hambourg – bayern",
@@ -2370,42 +2430,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-29"
-  },
-  {
-   "mot": "spotify wrapped",
-   "slug": "spotify-wrapped",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-02T14:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "énergie",
-   "slug": "energie",
-   "langue": "fr",
-   "categorie": "energie",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-27T16:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-27"
-  },
-  {
-   "mot": "الريال ضد ألافيس",
-   "slug": "الريال-ضد-الافيس",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-28T21:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-28"
   }
  ],
  "recurrents": [
@@ -2420,7 +2444,7 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-25",
-   "jours": 3
+   "jours": 4
   },
   {
    "mot": "météo",
@@ -2460,19 +2484,6 @@
    "liees": [],
    "jour": "2026-12-06",
    "jours": 3
-  },
-  {
-   "mot": "visa",
-   "slug": "visa",
-   "langue": "fr",
-   "categorie": "tourisme",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-11-10T16:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-10",
-   "jours": 6
   },
   {
    "mot": "كرة القدم",
@@ -2553,17 +2564,17 @@
    "jours": 4
   },
   {
-   "mot": "ماهر الكنزاري",
-   "slug": "ماهر-الكنزاري",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
+   "mot": "visa",
+   "slug": "visa",
+   "langue": "fr",
+   "categorie": "tourisme",
+   "volume": 2000,
    "hausse": null,
-   "debut": "2026-11-10T15:10:00",
+   "debut": "2026-12-06T06:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-11-10",
-   "jours": 5
+   "jour": "2026-12-06",
+   "jours": 6
   },
   {
    "mot": "grève",
@@ -2589,7 +2600,7 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-19",
-   "jours": 6
+   "jours": 7
   },
   {
    "mot": "blanchiment d'argent",
@@ -2904,6 +2915,19 @@
    "jours": 3
   },
   {
+   "mot": "ماهر الكنزاري",
+   "slug": "ماهر-الكنزاري",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-01T14:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-01",
+   "jours": 5
+  },
+  {
    "mot": "ثعبان",
    "slug": "ثعبان",
    "langue": "ar",
@@ -3019,7 +3043,7 @@
    "fr": "Tourisme et voyages",
    "ar": "السياحة والسفر",
    "n_semaine": 1,
-   "n_mois": 5,
+   "n_mois": 4,
    "top": [
     {
      "mot": "visa",
@@ -3089,7 +3113,7 @@
    "fr": "Administration et démarches",
    "ar": "الإدارة والإجراءات",
    "n_semaine": 2,
-   "n_mois": 12,
+   "n_mois": 11,
    "top": [
     {
      "mot": "ضريبة",
@@ -3162,8 +3186,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 52,
-   "n_mois": 164,
+   "n_semaine": 56,
+   "n_mois": 171,
    "top": [
     {
      "mot": "arsenal – real madrid",
@@ -3200,6 +3224,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-06"
+    },
+    {
+     "mot": "classement avenir sportif de la marsa – cs sfaxien",
+     "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-10T17:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
     },
     {
      "mot": "real madrid",
@@ -3382,6 +3418,18 @@
      "jour": "2026-12-09"
     },
     {
+     "mot": "ac milan – sunderland",
+     "slug": "ac-milan-sunderland",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
      "mot": "classement al gharafa – al-nassr fc",
      "slug": "classement-al-gharafa-al-nassr-fc",
      "langue": "fr",
@@ -3430,16 +3478,40 @@
      "jour": "2026-12-05"
     },
     {
-     "mot": "juventus – sassuolo",
-     "slug": "juventus-sassuolo",
+     "mot": "ghazl el mahallah – al ahly",
+     "slug": "ghazl-el-mahallah-al-ahly",
      "langue": "fr",
      "categorie": "football",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-03T20:40:00",
+     "debut": "2026-12-10T19:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-03"
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "h. beer sheva – juventus",
+     "slug": "h-beer-sheva-juventus",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "marseille – celta vigo",
+     "slug": "marseille-celta-vigo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
     },
     {
      "mot": "match real",
@@ -3464,18 +3536,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-09"
-    },
-    {
-     "mot": "tottenham – fulham",
-     "slug": "tottenham-fulham",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-03T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     },
     {
      "mot": "zamalek",
@@ -3622,18 +3682,6 @@
      "jour": "2026-12-05"
     },
     {
-     "mot": "club deportivo atlético paso – séville",
-     "slug": "club-deportivo-atletico-paso-seville",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T19:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
-    },
-    {
      "mot": "dortmund – inter",
      "slug": "dortmund-inter",
      "langue": "fr",
@@ -3680,6 +3728,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-05"
+    },
+    {
+     "mot": "real sociedad – sport clube união torreense",
+     "slug": "real-sociedad-sport-clube-uniao-torreense",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-10T21:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
     },
     {
      "mot": "uefa champions league",
@@ -3742,6 +3802,18 @@
      "jour": "2026-12-06"
     },
     {
+     "mot": "classement olympique de marseille – celta vigo",
+     "slug": "classement-olympique-de-marseille-celta-vigo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-10T22:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
      "mot": "manchester united",
      "slug": "manchester-united",
      "langue": "fr",
@@ -3792,124 +3864,88 @@
    ],
    "top24": [
     {
-     "mot": "arsenal – real madrid",
-     "slug": "arsenal-real-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-09T20:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-09"
-    },
-    {
-     "mot": "real madrid",
-     "slug": "real-madrid",
+     "mot": "classement avenir sportif de la marsa – cs sfaxien",
+     "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
      "langue": "fr",
      "categorie": "football",
      "volume": 5000,
      "hausse": null,
-     "debut": "2026-12-09T21:00:00",
+     "debut": "2026-12-10T17:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     },
     {
-     "mot": "classement arsenal – real madrid",
-     "slug": "classement-arsenal-real-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-09T23:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-09"
-    },
-    {
-     "mot": "psv eindhoven – atlético madrid",
-     "slug": "psv-eindhoven-atletico-madrid",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-09T20:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-09"
-    },
-    {
-     "mot": "ريال مدريد",
-     "slug": "ريال-مدريد",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-09T21:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-09"
-    },
-    {
-     "mot": "match real",
-     "slug": "match-real",
+     "mot": "ac milan – sunderland",
+     "slug": "ac-milan-sunderland",
      "langue": "fr",
      "categorie": "football",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-09T21:20:00",
+     "debut": "2026-12-10T20:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     },
     {
-     "mot": "real",
-     "slug": "real",
+     "mot": "ghazl el mahallah – al ahly",
+     "slug": "ghazl-el-mahallah-al-ahly",
      "langue": "fr",
      "categorie": "football",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-09T21:00:00",
+     "debut": "2026-12-10T19:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     },
     {
-     "mot": "dortmund – inter",
-     "slug": "dortmund-inter",
+     "mot": "h. beer sheva – juventus",
+     "slug": "h-beer-sheva-juventus",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "marseille – celta vigo",
+     "slug": "marseille-celta-vigo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "real sociedad – sport clube união torreense",
+     "slug": "real-sociedad-sport-clube-uniao-torreense",
      "langue": "fr",
      "categorie": "football",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-09T21:30:00",
+     "debut": "2026-12-10T21:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     },
     {
-     "mot": "liverpool – porto",
-     "slug": "liverpool-porto",
+     "mot": "classement olympique de marseille – celta vigo",
+     "slug": "classement-olympique-de-marseille-celta-vigo",
      "langue": "fr",
      "categorie": "football",
-     "volume": 200,
+     "volume": 100,
      "hausse": null,
-     "debut": "2026-12-09T21:00:00",
+     "debut": "2026-12-10T22:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
-    },
-    {
-     "mot": "آرسنال ضد الريال",
-     "slug": "ارسنال-ضد-الريال",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-09T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     }
    ]
   },
@@ -3950,42 +3986,43 @@
    "fr": "Divertissement et médias",
    "ar": "الترفيه والإعلام",
    "n_semaine": 0,
-   "n_mois": 1,
+   "n_mois": 0,
    "top": [],
    "top24": []
   },
   "meteo": {
    "fr": "Météo",
    "ar": "الطقس",
-   "n_semaine": 2,
-   "n_mois": 24,
+   "n_semaine": 1,
+   "n_mois": 25,
    "top": [
     {
-     "mot": "مطر",
-     "slug": "مطر",
-     "langue": "ar",
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
      "categorie": "meteo",
-     "volume": 2000,
+     "volume": 10000,
      "hausse": null,
-     "debut": "2026-12-03T15:20:00",
+     "debut": "2026-12-10T21:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-03"
-    },
-    {
-     "mot": "طقس",
-     "slug": "طقس",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-03T14:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
+     "jour": "2026-12-10"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-10T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ]
   },
   "politique": {
    "fr": "Politique et actualité",
@@ -4019,8 +4056,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 41,
-   "n_mois": 218,
+   "n_semaine": 39,
+   "n_mois": 217,
    "top": [
     {
      "mot": "barcelone – celta vigo",
@@ -4131,6 +4168,18 @@
      "jour": "2026-12-08"
     },
     {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-10T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
      "mot": "اجتماعية",
      "slug": "اجتماعيه",
      "langue": "ar",
@@ -4153,18 +4202,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-08"
-    },
-    {
-     "mot": "khalil ayari",
-     "slug": "khalil-ayari",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-03T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     },
     {
      "mot": "retraite",
@@ -4201,18 +4238,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-04"
-    },
-    {
-     "mot": "عقوبة",
-     "slug": "عقوبه",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-03T17:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     },
     {
      "mot": "مالية",
@@ -4263,18 +4288,6 @@
      "jour": "2026-12-05"
     },
     {
-     "mot": "grêle",
-     "slug": "grele",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
-    },
-    {
      "mot": "prison",
      "slug": "prison",
      "langue": "fr",
@@ -4297,18 +4310,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-08"
-    },
-    {
-     "mot": "النهار",
-     "slug": "النهار",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-03T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-03"
     },
     {
      "mot": "عقوبة",
@@ -4467,6 +4468,18 @@
      "jour": "2026-12-07"
     },
     {
+     "mot": "trabzonspor – jablonec",
+     "slug": "trabzonspor-jablonec",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-10T19:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
      "mot": "الفجر",
      "slug": "الفجر",
      "langue": "ar",
@@ -4517,16 +4530,16 @@
    ],
    "top24": [
     {
-     "mot": "retraite",
-     "slug": "retraite",
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 500,
+     "volume": 1000,
      "hausse": null,
-     "debut": "2026-12-09T20:00:00",
+     "debut": "2026-12-10T20:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-09"
+     "jour": "2026-12-10"
     },
     {
      "mot": "مالية",
@@ -4536,6 +4549,18 @@
      "volume": 500,
      "hausse": null,
      "debut": "2026-12-10T06:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "trabzonspor – jablonec",
+     "slug": "trabzonspor-jablonec",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-10T19:50:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-10"
@@ -4612,7 +4637,7 @@
  "historique": {
   "semaines": {
    "2026-12-07": {
-    "n": 44,
+    "n": 54,
     "top": [
      {
       "mot": "arsenal – real madrid",
@@ -4625,6 +4650,30 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-09"
+     },
+     {
+      "mot": "météo demain",
+      "slug": "meteo-demain",
+      "langue": "fr",
+      "categorie": "meteo",
+      "volume": 10000,
+      "hausse": null,
+      "debut": "2026-12-10T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-10"
+     },
+     {
+      "mot": "classement avenir sportif de la marsa – cs sfaxien",
+      "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 5000,
+      "hausse": null,
+      "debut": "2026-12-10T17:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-10"
      },
      {
       "mot": "real madrid",
@@ -4709,40 +4758,16 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-07"
-     },
-     {
-      "mot": "psv eindhoven – atlético madrid",
-      "slug": "psv-eindhoven-atletico-madrid",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 1000,
-      "hausse": null,
-      "debut": "2026-12-09T20:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-09"
-     },
-     {
-      "mot": "tunisie",
-      "slug": "tunisie",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 1000,
-      "hausse": null,
-      "debut": "2026-12-08T12:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-08"
      }
     ],
     "categories": [
      {
       "cle": "football",
-      "n": 22
+      "n": 29
      },
      {
       "cle": "autre",
-      "n": 18
+      "n": 20
      },
      {
       "cle": "commerce",
@@ -4758,6 +4783,10 @@
      },
      {
       "cle": "immobilier",
+      "n": 1
+     },
+     {
+      "cle": "meteo",
       "n": 1
      }
     ]
@@ -6037,7 +6066,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 143,
+    "n": 153,
     "top": [
      {
       "mot": "météo",
@@ -6088,6 +6117,18 @@
       "jour": "2026-12-06"
      },
      {
+      "mot": "météo demain",
+      "slug": "meteo-demain",
+      "langue": "fr",
+      "categorie": "meteo",
+      "volume": 10000,
+      "hausse": null,
+      "debut": "2026-12-10T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-10"
+     },
+     {
       "mot": "ath. bilbao – real madrid",
       "slug": "ath-bilbao-real-madrid",
       "langue": "fr",
@@ -6098,6 +6139,18 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-06"
+     },
+     {
+      "mot": "classement avenir sportif de la marsa – cs sfaxien",
+      "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 5000,
+      "hausse": null,
+      "debut": "2026-12-10T17:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-10"
      },
      {
       "mot": "flashscore",
@@ -6134,44 +6187,20 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-07"
-     },
-     {
-      "mot": "atlético madrid – betis",
-      "slug": "atletico-madrid-betis",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-06T20:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-06"
-     },
-     {
-      "mot": "barca",
-      "slug": "barca",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 2000,
-      "hausse": null,
-      "debut": "2026-12-02T21:30:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-02"
      }
     ],
     "categories": [
      {
       "cle": "football",
-      "n": 64
+      "n": 71
      },
      {
       "cle": "autre",
-      "n": 57
+      "n": 59
      },
      {
       "cle": "meteo",
-      "n": 7
+      "n": 8
      },
      {
       "cle": "administration",
@@ -10564,6 +10593,18 @@
      "slug": "meteo-demain",
      "langue": "fr",
      "categorie": "meteo",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-10T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
      "volume": 20000,
      "hausse": null,
      "debut": "2026-11-30T20:50:00",
@@ -10596,7 +10637,7 @@
      "jour": "2026-10-29"
     }
    ],
-   "jours": 3,
+   "jours": 4,
    "volume_max": 20000,
    "liees": []
   },
@@ -10917,6 +10958,30 @@
     }
    ],
    "jours": 4,
+   "volume_max": 5000,
+   "liees": []
+  },
+  {
+   "mot": "classement avenir sportif de la marsa – cs sfaxien",
+   "mot_norm": "classement avenir sportif de la marsa - cs sfaxien",
+   "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "classement avenir sportif de la marsa – cs sfaxien",
+     "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-10T17:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
    "volume_max": 5000,
    "liees": []
   },
@@ -13668,30 +13733,6 @@
    "liees": []
   },
   {
-   "mot": "gta vi",
-   "mot_norm": "gta vi",
-   "slug": "gta-vi",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "gta vi",
-     "slug": "gta-vi",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-10T16:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-10"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
    "mot": "iraqi airways",
    "mot_norm": "iraqi airways",
    "slug": "iraqi-airways",
@@ -14325,6 +14366,18 @@
      "slug": "weather-tomorrow",
      "langue": "fr",
      "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-10T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
      "volume": 500,
      "hausse": null,
      "debut": "2026-11-30T20:30:00",
@@ -14393,7 +14446,7 @@
      "jour": "2026-11-07"
     }
    ],
-   "jours": 6,
+   "jours": 7,
    "volume_max": 1000,
    "liees": []
   },
@@ -14415,30 +14468,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-13"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
-   "mot": "émission obligataire",
-   "mot_norm": "emission obligataire",
-   "slug": "emission-obligataire",
-   "langue": "fr",
-   "categorie": "divertissement",
-   "episodes": [
-    {
-     "mot": "émission obligataire",
-     "slug": "emission-obligataire",
-     "langue": "fr",
-     "categorie": "divertissement",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-10T22:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-10"
     }
    ],
    "jours": 1,
@@ -15182,6 +15211,30 @@
    "liees": []
   },
   {
+   "mot": "ac milan – sunderland",
+   "mot_norm": "ac milan - sunderland",
+   "slug": "ac-milan-sunderland",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "ac milan – sunderland",
+     "slug": "ac-milan-sunderland",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "administration publique",
    "mot_norm": "administration publique",
    "slug": "administration-publique",
@@ -15910,6 +15963,30 @@
    "liees": []
   },
   {
+   "mot": "ghazl el mahallah – al ahly",
+   "mot_norm": "ghazl el mahallah - al ahly",
+   "slug": "ghazl-el-mahallah-al-ahly",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "ghazl el mahallah – al ahly",
+     "slug": "ghazl-el-mahallah-al-ahly",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T19:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "gta6",
    "mot_norm": "gta6",
    "slug": "gta6",
@@ -15954,6 +16031,30 @@
     }
    ],
    "jours": 3,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "h. beer sheva – juventus",
+   "mot_norm": "h. beer sheva - juventus",
+   "slug": "h-beer-sheva-juventus",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "h. beer sheva – juventus",
+     "slug": "h-beer-sheva-juventus",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
    "volume_max": 500,
    "liees": []
   },
@@ -16143,6 +16244,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-25"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "marseille – celta vigo",
+   "mot_norm": "marseille - celta vigo",
+   "slug": "marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "marseille – celta vigo",
+     "slug": "marseille-celta-vigo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-10T18:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
     }
    ],
    "jours": 1,
@@ -19394,6 +19519,30 @@
    "liees": []
   },
   {
+   "mot": "real sociedad – sport clube união torreense",
+   "mot_norm": "real sociedad - sport clube uniao torreense",
+   "slug": "real-sociedad-sport-clube-uniao-torreense",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "real sociedad – sport clube união torreense",
+     "slug": "real-sociedad-sport-clube-uniao-torreense",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-10T21:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "real vs",
    "mot_norm": "real vs",
    "slug": "real-vs",
@@ -20954,6 +21103,30 @@
    "liees": []
   },
   {
+   "mot": "classement olympique de marseille – celta vigo",
+   "mot_norm": "classement olympique de marseille - celta vigo",
+   "slug": "classement-olympique-de-marseille-celta-vigo",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "classement olympique de marseille – celta vigo",
+     "slug": "classement-olympique-de-marseille-celta-vigo",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-10T22:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
    "mot": "club africain vs zamalek",
    "mot_norm": "club africain vs zamalek",
    "slug": "club-africain-vs-zamalek",
@@ -21595,6 +21768,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-17"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "trabzonspor – jablonec",
+   "mot_norm": "trabzonspor - jablonec",
+   "slug": "trabzonspor-jablonec",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "trabzonspor – jablonec",
+     "slug": "trabzonspor-jablonec",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-10T19:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
     }
    ],
    "jours": 1,
