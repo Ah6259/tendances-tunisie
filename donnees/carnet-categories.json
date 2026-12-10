@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -23,9 +23,19 @@
    "volume": 2000
   },
   {
+   "mot": "تونس",
+   "fois": 3,
+   "volume": 2000
+  },
+  {
    "mot": "twitch",
    "fois": 3,
    "volume": 2000
+  },
+  {
+   "mot": "مالية",
+   "fois": 3,
+   "volume": 1000
   },
   {
    "mot": "عقوبة",
@@ -36,11 +46,6 @@
    "mot": "babnet",
    "fois": 3,
    "volume": 200
-  },
-  {
-   "mot": "تونس",
-   "fois": 2,
-   "volume": 2000
   },
   {
    "mot": "gta 6",
@@ -59,11 +64,6 @@
   },
   {
    "mot": "tunisie",
-   "fois": 2,
-   "volume": 1000
-  },
-  {
-   "mot": "مالية",
    "fois": 2,
    "volume": 1000
   },

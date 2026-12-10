@@ -17946,8 +17946,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-09T04:54:16",
-   "vu_dernier": "2026-12-09T04:54:16",
-   "releves": 1,
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18066,8 +18066,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-09T22:40:25",
-   "vu_dernier": "2026-12-09T22:40:25",
-   "releves": 1,
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18100,14 +18100,14 @@
    "debut": "2026-12-09T21:10:00",
    "debut_ts": 1796847000,
    "fin": null,
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-09T22:40:25",
-   "vu_dernier": "2026-12-09T22:40:25",
-   "releves": 1,
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18126,8 +18126,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-09T22:40:25",
-   "vu_dernier": "2026-12-09T22:40:25",
-   "releves": 1,
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18146,8 +18146,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-09T22:40:25",
-   "vu_dernier": "2026-12-09T22:40:25",
-   "releves": 1,
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18252,7 +18252,107 @@
    "sources": [
     "rss"
    ]
+  },
+  "ماليه|499133": {
+   "mot": "مالية",
+   "mot_norm": "ماليه",
+   "langue": "ar",
+   "debut": "2026-12-10T06:20:00",
+   "debut_ts": 1796880000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-10T08:52:23",
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "تونس|499133": {
+   "mot": "تونس",
+   "mot_norm": "تونس",
+   "langue": "ar",
+   "debut": "2026-12-10T06:20:00",
+   "debut_ts": 1796880000,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-10T08:52:23",
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الفجر|499132": {
+   "mot": "الفجر",
+   "mot_norm": "الفجر",
+   "langue": "ar",
+   "debut": "2026-12-10T05:30:00",
+   "debut_ts": 1796877000,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-10T08:52:23",
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "دعاء ليله رجب|499128": {
+   "mot": "دعاء ليلة رجب",
+   "mot_norm": "دعاء ليله رجب",
+   "langue": "ar",
+   "debut": "2026-12-10T01:20:00",
+   "debut_ts": 1796862000,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-10T08:52:23",
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "classement arsenal - real madrid|499126": {
+   "mot": "classement arsenal – real madrid",
+   "mot_norm": "classement arsenal - real madrid",
+   "langue": "fr",
+   "debut": "2026-12-09T23:10:00",
+   "debut_ts": 1796854200,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-10T08:52:23",
+   "vu_dernier": "2026-12-10T08:52:23",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-09T22:40:25"
+ "maj": "2026-12-10T08:52:23"
 }
