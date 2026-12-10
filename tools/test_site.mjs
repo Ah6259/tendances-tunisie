@@ -42,7 +42,7 @@ for (const p of pages) {
   // 28/11/2026 (§ 73) : la page française ne garde plus les textes arabes et anglais cachés (une page = une seule langue)
   check(`${p || "accueil"} : pages française (lang=fr), arabe (lang=ar dir=rtl) et anglaise (lang=en) chacune sans les textes des autres langues`,
     h.includes('<html lang="fr"') && !h.includes('data-l="ar"') && !h.includes('data-l="en"') && !/data-(ar|en)-[a-z-]+=/.test(h + ha + he) && ha.includes('<html lang="ar" dir="rtl"') && !ha.includes('data-l="fr"') && !ha.includes('data-l="en"') && ha.includes('data-fixe')
-    && he.includes('<html lang="en" dir="ltr"') && !he.includes('data-l="fr"') && !he.includes('data-l="ar"') && he.includes('data-fixe') && /<title>[^<]*Search trends in Tunisia/.test(he));
+    && he.includes('<html lang="en" dir="ltr"') && !he.includes('data-l="fr"') && !he.includes('data-l="ar"') && he.includes('data-fixe') && /<title>[^<]{10,}<\/title>/.test(he) && !/<title>[^<]*(Tendances de recherche|recherche en Tunisie)/.test(he));
   check(`${p || "accueil"} : scripts du site seulement (page.js, app.js, avis.js), ?v= identique`,
     ["page.js", "app.js", "avis.js"].every(s => h.includes(`assets/${s}?v=`)) && new Set([...h.matchAll(/\?v=([0-9a-f]{8})/g)].map(m => m[1])).size === 1);
 }
@@ -274,6 +274,32 @@ if (JSDOM) {
   check("DESIGN.1 : liens du pied de page à 44 px à toucher", /footer nav a\{min-height:44px/.test(st));
   check("DESIGN.1 : mot d'une tendance et étiquette de catégorie à 24 px au moins", /\.tendance \.mot a\{padding-block:3px\}/.test(st) && /\.tendance \.cat\{padding-block:4px\}/.test(st));
   check("DESIGN.1 : exemples d'une carte de catégorie sur 2 lignes, jamais coupés par « … »", /\.cat-carte small\{white-space:normal;text-overflow:clip[^}]*-webkit-line-clamp:2/.test(st));
+}
+
+// LANGUES.LIENS (10/12/2026) : Bing montrait une page d'une autre langue (vu sur Documents) ; chaque page servie (FR, ar/, en/) doit avoir,
+// SANS script : content-language = <html lang>, un vrai lien <a hreflang rel="alternate"> vers chaque autre version listée dans le <head>,
+// titre <= 60 (70 en arabe) sans « … », description 40-155 ; le plan du site a les xhtml:link des 3 langues + x-default (mêmes adresses).
+{ const ent = t => t.replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const fautes = [];
+  for (const p of pages) for (const l of ["fr", "ar", "en"]) {
+    const f = (l === "fr" ? "" : l + "/") + p + "index.html"; if (!existsSync(join(root, f))) continue;
+    const h = lire(f), lang = (h.match(/<html[^>]*\slang="([^"]+)"/) || [])[1];
+    if (!h.includes(`<meta http-equiv="content-language" content="${lang}">`)) fautes.push(f + " : content-language");
+    const alt = [...h.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].filter(m => m[1] !== "x-default" && m[1] !== lang);
+    if (!noidx(f) && alt.length !== 2) fautes.push(f + " : hreflang du <head> incomplet");
+    const corps = h.slice(h.indexOf("<body"));
+    for (const [, x, u] of alt) if (!corps.includes(`<a href="${u}" hreflang="${x}" rel="alternate">`)) fautes.push(`${f} : pas de lien <a> vers ${x}`);
+    if (!noidx(f) && !/<p class="autre-langue wrap">(<a [^>]+>[^<]+<\/a>( · )?){2}<\/p>\n<footer id="pied">/.test(h)) fautes.push(f + " : liens vers les autres langues absents avant le pied");
+    const t = ent((h.match(/<title>([^<]*)<\/title>/) || [, ""])[1]), d = ent((h.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1]);
+    if (t.length > (lang === "ar" ? 70 : 60) || /…|\.\.\./.test(t)) fautes.push(`${f} : titre ${t.length} car. « ${t} »`);
+    if (d.length > 155 || d.length < 40 || /…/.test(d)) fautes.push(`${f} : description ${d.length} car.`);
+  }
+  check(`LANGUES.LIENS : ${pages.length * 3} pages FR/AR/EN avec content-language, liens <a hreflang> vers les autres langues, titre <= 60 (70 ar) sans « … », description 40-155`
+    + (fautes.length ? ` — ${fautes.length} faute(s) : ${fautes.slice(0, 5).join(" ; ")}` : ""), fautes.length === 0);
+  const urls = [...plan.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => m[1]);
+  check("LANGUES.LIENS : plan du site avec xmlns:xhtml et, dans chaque <url>, xhtml:link fr/ar/en/x-default", plan.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"') && urls.length > 0
+    && urls.every(u => ["fr", "ar", "en", "x-default"].every(x => u.includes(`<xhtml:link rel="alternate" hreflang="${x}" href="`))));
+  check("LANGUES.LIENS : style du lien vers les autres langues (cible >= 44 px)", /\.autre-langue a\{[^}]*min-height:44px/.test(lire("assets/style.css")));
 }
 
 console.log(`${ok} vérifications réussies, ${ko} échec(s)`);

@@ -14,39 +14,48 @@ import html, json, os, posixpath, re
 from html.parser import HTMLParser
 
 
-def titre_seo(t, maxi=70):
-    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères : le suffixe « | nom du site »
-    (qui dit la langue) est gardé, la partie qui précède est coupée à un séparateur, sinon au dernier mot entier avec « … »."""
+def titre_seo(t, maxi=60):
+    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) ; LANGUES.LIENS (10/12/2026) : titre <= 60 caractères (70 en arabe), JAMAIS de « … ».
+    1) trop long avec le suffixe « | nom du site » : le suffixe est retiré ; 2) encore trop long : coupe à un séparateur (« : », « — »…),
+    sinon au dernier mot entier, sans « … ». Un mot cherché coupé garde son guillemet fermant (§ 73, 28/11/2026)."""
+    t = re.sub(r"\s+", " ", t).strip()
     if len(t) <= maxi:
         return t
     base, _, suffixe = t.rpartition(" | ")
     if not suffixe or len(suffixe) > 45:
-        base, suffixe = t, ""
-    place = maxi - (len(suffixe) + 3 if suffixe else 0)
-    if len(base) > place:
-        coupe = None
-        for sep in (" : ", ": ", " — ", " (", " – "):
-            i = base.rfind(sep, 0, place)
-            if i >= 25:
-                coupe = base[:i].rstrip(" ,;:—-")
-                break
-        base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
-        # 28/11/2026 (§ 73) : un mot cherché coupé reste ENTRE guillemets (sinon le reste du titre se lit comme du texte de la page)
-        for o, f in (("“", "”"), ("«", "»")):
-            if base.count(o) > base.count(f):
-                base = (base if len(base) < place else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…") + f
-    return base + (" | " + suffixe if suffixe else "")
+        base = t
+    if len(base) <= maxi:
+        return base
+    coupe = None
+    for sep in (" : ", ": ", " — ", " (", " – ", " ? "):
+        i = base.rfind(sep, 0, maxi)
+        if i >= 25:
+            coupe = base[:i + (2 if sep == " ? " else 0)].rstrip(" ,;:—-")
+            break
+    base = coupe if coupe else base[:maxi].rsplit(" ", 1)[0].rstrip(" ,;:—-(")
+    for o, f in (("“", "”"), ("«", "»")):
+        if base.count(o) > base.count(f):
+            if len(base) + 2 > maxi:
+                base = base[:maxi - 2].rsplit(" ", 1)[0].rstrip(" ,;:—-(")
+            base = base + (" " if o == "«" else "") + f
+    return base
 
 
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier + « … »."""
+def desc_seo(d, maxi=155):
+    """Description <= 155 caractères (LANGUES.LIENS, 10/12/2026 ; 165 avant) : fin de la dernière phrase entière si possible,
+    sinon dernier mot entier, sans « … »."""
+    d = re.sub(r"\s+", " ", d).strip()
     if len(d) <= maxi:
         return d
-    coupe = d[:maxi]
-    i = max(coupe.rfind(". "), coupe.rfind("۔ "))
+    coupe = d[:maxi + 1]
+    i = max(coupe.rfind(". "), coupe.rfind("۔ "), coupe.rfind(".\u00a0"))
     if i >= 60:
         return coupe[:i + 1]
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
+    j = max(coupe.rfind(", "), coupe.rfind("، "), coupe.rfind(" ; "), coupe.rfind("; "))
+    if j >= 60:
+        return coupe[:j].rstrip(" ,;:—-(،") + "."           # morceau de phrase entier
+    return d[:maxi].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "."
+
 
 LANGUES = ["fr", "ar", "en"]            # 03/11/2026 : + anglais (demande d'Ahmed)
 NOUVELLES = []
@@ -56,8 +65,8 @@ SITE = {"fr": "Tendances de recherche en Tunisie", "ar": "اتجاهات الب�
 ACCUEIL = {"ar": ("اتجاهات البحث في تونس: ماذا يبحث التونسيون على غوغل اليوم؟ (مجاني)",
                   "كل يوم: الكلمات والعبارات الأكثر صعودًا في بحث غوغل في تونس، بالعربية والفرنسية، حسب الفئة، مع تاريخها وفرص الأعمال. بيانات Google Trends، تُحيَّن آليًا.",
                   "اتجاهات البحث في تونس اليوم"),
-           "en": ("Search trends in Tunisia: what Tunisians are searching on Google today (free)",
-                  "Every day: the words and phrases rising fastest in Google searches in Tunisia, in Arabic and French, by category, with their history and business opportunities. Google Trends data, updated automatically.",
+           "en": ("Search trends in Tunisia: what Tunisians search on Google",
+                  "Every day: the Google searches rising fastest in Tunisia, in Arabic and French, by category, with history and business opportunities. Google Trends data.",
                   "Search trends in Tunisia today")}
 VIDES = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 ISOLES = re.compile("[⁦-⁩‎‏]")
@@ -297,7 +306,7 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     h1 = premier(racine, lambda e: e.balise == "h1")
     intro = premier(racine, lambda e: e.balise == "p" and "intro" in (e.get("class") or "").split())
     titre, desc, og = (tuple(meta or ()) + (None, None, None))[:3]
-    titre = titre_seo(titre or (texte_propre(h1) + " | " + SITE[l]))
+    titre = titre_seo(titre or (texte_propre(h1) + " | " + SITE[l]), 70 if l in DROITE else 60)
     desc = desc_seo(cle(desc or texte_propre(intro) or titre))
     og = og or titre
     for e in tete.tous():
@@ -319,4 +328,23 @@ def variante(page_fr, base, chemin, l, langues, trad, meta=None, indexer=True):
     # mêmes liens hreflang que la page française (déjà au bon format) : rien à changer ; version sans contenu propre : pas de lien
     if not indexer:
         sortie = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", sortie)
-    return sortie, manque
+    return langue_servie(sortie, base, chemin, l, langues), manque
+
+
+# LANGUES.LIENS (10/12/2026) : Bing montrait une page d'une autre langue (vu sur Documents) ; hreflang n'est pour lui qu'un indice faible.
+# Chaque page servie a donc <meta http-equiv="content-language"> = sa langue et, avant le pied de page, un VRAI lien <a hreflang> lisible
+# sans script vers la même page dans chaque autre langue (avant : seul le bouton de langue fabriqué par assets/page.js y menait).
+AUTRES = {"fr": {"ar": "Cette page en arabe", "en": "Cette page en anglais"},
+          "ar": {"fr": "هذه الصفحة بالفرنسية", "en": "هذه الصفحة بالإنجليزية"},
+          "en": {"fr": "This page in French", "ar": "This page in Arabic"}}
+
+
+def langue_servie(page, base, chemin, l, langues):
+    """Pose content-language et les liens visibles vers les autres langues (adresses exactes, celles des <link hreflang>)."""
+    page = re.sub(r'<meta http-equiv="content-language" content="[^"]*">\n?', "", page)
+    if '<meta charset="utf-8">' not in page or '<footer id="pied">' not in page:
+        raise SystemExit(f"{chemin or 'accueil'} ({l}) : <meta charset> ou <footer id=\"pied\"> manquant (LANGUES.LIENS)")
+    page = page.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta http-equiv="content-language" content="{l}">', 1)
+    liens = " · ".join(f'<a href="{adresse(base, chemin, x)}" hreflang="{x}" rel="alternate">{AUTRES[l][x]}</a>' for x in LANGUES if x in langues and x != l)
+    page = re.sub(r'<p class="autre-langue wrap">.*?</p>\n', "", page)
+    return page.replace('<footer id="pied">', f'<p class="autre-langue wrap">{liens}</p>\n<footer id="pied">', 1)

@@ -18,39 +18,8 @@ import pages_langues as PL  # noqa: E402
 import anglais as AN        # noqa: E402
 
 
-def titre_seo(t, maxi=70):
-    """SEO (08/11/2026, plan d'Ahmed pour tous les sites) : Google coupe les titres vers 60-70 caractères : le suffixe « | nom du site »
-    (qui dit la langue) est gardé, la partie qui précède est coupée à un séparateur, sinon au dernier mot entier avec « … »."""
-    if len(t) <= maxi:
-        return t
-    base, _, suffixe = t.rpartition(" | ")
-    if not suffixe or len(suffixe) > 45:
-        base, suffixe = t, ""
-    place = maxi - (len(suffixe) + 3 if suffixe else 0)
-    if len(base) > place:
-        coupe = None
-        for sep in (" : ", ": ", " — ", " (", " – "):
-            i = base.rfind(sep, 0, place)
-            if i >= 25:
-                coupe = base[:i].rstrip(" ,;:—-")
-                break
-        base = coupe if coupe else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…"
-        # 28/11/2026 (§ 73) : un mot cherché coupé reste ENTRE guillemets (sinon le reste du titre se lit comme du texte de la page)
-        for o, f in (("“", "”"), ("«", "»")):
-            if base.count(o) > base.count(f):
-                base = (base if len(base) < place else base[:place - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(") + "…") + f
-    return base + (" | " + suffixe if suffixe else "")
-
-
-def desc_seo(d, maxi=165):
-    """Description <= 165 caractères : fin de la dernière phrase entière si possible, sinon dernier mot entier + « … »."""
-    if len(d) <= maxi:
-        return d
-    coupe = d[:maxi]
-    i = max(coupe.rfind(". "), coupe.rfind("۔ "))
-    if i >= 60:
-        return coupe[:i + 1]
-    return coupe[:maxi - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(،") + "…"
+# titre <= 60 sans « … », description <= 155 : une seule règle, celle de tools/pages_langues.py (LANGUES.LIENS, 10/12/2026)
+titre_seo, desc_seo = PL.titre_seo, PL.desc_seo
 
 URL_SITE = "https://tendances.clicvia.com/"
 NOM = {"fr": "Tendances de recherche en Tunisie", "ar": "اتجاهات البحث في تونس", "en": "Search trends in Tunisia"}
@@ -360,9 +329,9 @@ def accueil(a, v, maj):
          "creator": {"@id": "https://clicvia.com/#organisation"}, "license": "https://tendances.clicvia.com/a-propos/#donnees", "isAccessibleForFree": True,
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": URL_SITE + "donnees/analyse.json"}]}]},
         ensure_ascii=False, indent=1) + "\n</script>\n")
-    titre = "Tendances de recherche en Tunisie : ce que cherchent les Tunisiens"
-    desc = ("Chaque jour : les mots et expressions en forte hausse dans les recherches Google en Tunisie, en français et en arabe, par catégorie, "
-            "avec leur historique et les opportunités pour les entrepreneurs. Données Google Trends, mises à jour automatiquement.")
+    titre = "Tendances Google en Tunisie : ce que cherchent les Tunisiens"   # <= 60 (LANGUES.LIENS, 10/12/2026)
+    desc = ("Chaque jour : les recherches Google en forte hausse en Tunisie, en français et en arabe, par catégorie, avec historique et "
+            "opportunités. Données Google Trends.")   # <= 155 (LANGUES.LIENS, 10/12/2026)
     return page("", titre, desc, hero, "\n".join(corps), v, maj, PL.ACCUEIL["ar"][0], PL.ACCUEIL["ar"][1], jsonld,
                 titre_en=PL.ACCUEIL["en"][0], desc_en=PL.ACCUEIL["en"][1])
 
@@ -435,7 +404,7 @@ def page_mots(a, v, maj):
     corps += carte("Expressions qui ont disparu", "عبارات اختفت", etiq(m.get("disparus", [])),
                    sous_fr="Proposées avant, plus proposées au dernier relevé : l’intérêt est retombé.", sous_ar="كانت مقترحة ولم تعد كذلك في آخر رصد: تراجع الاهتمام.") + source_bloc()
     return page("mots-tapes/", "Les mots que les Tunisiens tapent sur Google | " + NOM["fr"],
-                "Les expressions réellement tapées sur Google en Tunisie, d'après les suggestions de recherche : nouvelles expressions, par catégorie, expressions disparues.",
+                "Les expressions vraiment tapées sur Google en Tunisie (suggestions de recherche) : nouvelles expressions, par catégorie, expressions disparues.",
                 hero, corps, v, maj, "الكلمات التي يكتبها التونسيون على غوغل | " + NOM["ar"], "العبارات المكتوبة فعلًا على غوغل في تونس حسب اقتراحات البحث: عبارات جديدة، حسب الفئة، وعبارات اختفت.",
                 titre_en="The words Tunisians type on Google | " + NOM["en"], desc_en="The phrases actually typed on Google in Tunisia, from search suggestions: new phrases, by category, phrases that disappeared.")
 
@@ -468,9 +437,9 @@ def page_historique(a, memoire, v, maj):
         blocs.append(f'<details><summary>{L(MOIS_FR[int(m) - 1].capitalize() + " " + y, MOIS_AR[int(m) - 1] + " " + y, MOIS_EN[int(m) - 1] + " " + y)} — {ISO(b["n"])} {L("tendances", "اتجاهًا")}</summary>{barres(cats, r)}{liste(b["top"], r, "mois-" + k, limite=5)}</details>')
     corps += carte("Par mois", "حسب الشهر", '<div class="compact">' + "".join(blocs) + '</div>') + source_bloc()
     return page("historique/", "Historique des tendances de recherche en Tunisie | " + NOM["fr"],
-                "Semaine après semaine, mois après mois : le nombre de recherches en hausse en Tunisie, les catégories dominantes et les mots les plus forts, gardés depuis la première lecture.",
+                "Semaine après semaine : le nombre de recherches en hausse en Tunisie, les catégories dominantes et les mots les plus forts, gardés depuis la première lecture.",
                 hero, corps, v, maj, "سجل اتجاهات البحث في تونس | " + NOM["ar"], "أسبوعًا بعد أسبوع وشهرًا بعد شهر: عدد عمليات البحث الصاعدة في تونس والفئات الغالبة وأقوى الكلمات، محفوظة منذ أول قراءة.",
-                titre_en="History of search trends in Tunisia | " + NOM["en"], desc_en="Week after week, month after month: the number of rising searches in Tunisia, the dominant categories and the strongest words, kept since the first reading.")
+                titre_en="History of search trends in Tunisia | " + NOM["en"], desc_en="Week after week: the number of rising searches in Tunisia, the dominant categories and the strongest words, kept since the first reading.")
 
 
 def mot_maigre(pm):
@@ -509,10 +478,10 @@ def page_mot(a, pm, slugs, v, maj):
         {"@type": "ListItem", "position": 2, "name": fr, "item": URL_SITE + f"categorie/{pm['categorie']}/"},
         {"@type": "ListItem", "position": 3, "name": mot, "item": URL_SITE + f"mot/{pm['slug']}/"}]}, ensure_ascii=False) + "\n</script>\n")
     return page(f"mot/{pm['slug']}/", f"« {mot} » : tendance de recherche en Tunisie | {NOM['fr']}",
-                f"Le mot « {mot} » dans les recherches Google en Tunisie : {pm['jours']} jour(s) en forte hausse, jusqu'à {C.palier_texte(pm['volume_max'])} recherches, catégorie {fr.lower()}, dernière poussée le {dfr(dernier['jour'])}.",
-                hero, corps, v, maj, f"«{mot}»: اتجاه بحث في تونس | {NOM['ar']}", f"كلمة «{mot}» في عمليات بحث غوغل في تونس: {pm['jours']} يوم بصعود قوي، حتى {C.palier_texte(pm['volume_max'])} عملية بحث، فئة {ar}، آخر صعود في {dfr(dernier['jour'])}.",
+                f"« {mot} » sur Google en Tunisie : dernière poussée le {dfr(dernier['jour'])}, {pm['jours']} jour(s) en forte hausse, jusqu'à {C.palier_texte(pm['volume_max'])} recherches, catégorie {fr.lower()}.",
+                hero, corps, v, maj, f"«{mot}»: اتجاه بحث في تونس | {NOM['ar']}", f"«{mot}» على غوغل في تونس: آخر صعود في {dfr(dernier['jour'])}، {pm['jours']} يوم بصعود قوي، حتى {C.palier_texte(pm['volume_max'])} عملية بحث، فئة {ar}.",
                 jsonld, og_type="article", indexer=not mot_maigre(pm),
-                titre_en=f"“{mot}”: search trend in Tunisia | {NOM['en']}", desc_en=f"The word “{mot}” in Google searches in Tunisia: {pm['jours']} day(s) rising sharply, up to {C.palier_texte(pm['volume_max'])} searches, category {en.lower()}, last surge on {dfr(dernier['jour'])}.")
+                titre_en=f"“{mot}”: search trend in Tunisia | {NOM['en']}", desc_en=f"“{mot}” on Google in Tunisia: last surge on {dfr(dernier['jour'])}, {pm['jours']} day(s) rising sharply, up to {C.palier_texte(pm['volume_max'])} searches, category {en.lower()}.")
 
 
 # « Comment fonctionne le site ? » : chaque fonction visible a sa phrase (règle § 44) ; tools/test_site.mjs vérifie la liste FONCTIONS.
@@ -583,9 +552,9 @@ def page_a_propos(a, v, maj):
         {"@type": "Question", "name": "Pourquoi les recherches les plus courantes (facebook, youtube) n'apparaissent-elles pas ?", "acceptedAnswer": {"@type": "Answer", "text": "Google Trends montre les recherches qui montent, pas le palmarès absolu : les mots très stables n'y figurent jamais."}},
         {"@type": "Question", "name": "Y a-t-il des tendances par gouvernorat ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas pour le moment : Google ne publie pas de tendances régionales pour la Tunisie."}}]}, ensure_ascii=False, indent=1) + "\n</script>\n")
     return page("a-propos/", "Comment fonctionne le site ? Méthode, sources et limites | " + NOM["fr"],
-                "Comment Tendances de recherche en Tunisie lit Google Trends deux fois par jour, garde l'historique, classe par catégorie et repère les opportunités ; ce que les volumes veulent dire et leurs limites.",
+                "Comment le site lit Google Trends deux fois par jour, garde l'historique, classe par catégorie et repère les opportunités ; ce que veulent dire les volumes.",
                 hero, corps, v, maj, "كيف يعمل الموقع؟ الطريقة والمصادر والحدود | " + NOM["ar"], "كيف يقرأ الموقع Google Trends مرتين في اليوم، ويحفظ السجل، ويصنف حسب الفئة، ويرصد الفرص؛ ماذا تعني الأحجام وما حدودها.", jsonld,
-                titre_en="How does the site work? Method, sources and limits | " + NOM["en"], desc_en="How Search trends in Tunisia reads Google Trends twice a day, keeps the history, sorts by category and spots opportunities; what the volumes mean and their limits.")
+                titre_en="How does the site work? Method, sources and limits | " + NOM["en"], desc_en="How the site reads Google Trends twice a day, keeps the history, sorts by category and spots opportunities; what the volumes mean and their limits.")
 
 
 # ---------------------------------------------------------------- fichiers annexes
@@ -662,7 +631,7 @@ def main():
     trad = {}
     manques = 0
     for chemin, h in pages.items():
-        ecrire(chemin + "index.html", PL.page_seule(h, "fr"))   # page française : français SEUL (§ 73, 28/11/2026)
+        ecrire(chemin + "index.html", PL.langue_servie(PL.page_seule(h, "fr"), URL_SITE, chemin, "fr", LANGUES))   # page française : français SEUL (§ 73, 28/11/2026)
         for l in LANGUES[1:]:
             titre_l = re.search(r'data-titre-' + l + '="([^"]*)"', h).group(1)
             desc_l = re.search(r'data-desc-' + l + '="([^"]*)"', h).group(1)

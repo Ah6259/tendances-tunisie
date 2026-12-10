@@ -111,3 +111,15 @@ Adresse : https://tendances.clicvia.com/ (sous-domaine Cloudflare d'Ahmed, CNAME
 - Bloc « DESIGN.1 » de fin d'assets/style.css : liens du pied de page à 44 px à toucher (21 px avant) ; mot d'une tendance (19 px) et
   étiquette de catégorie (23 px) à 24 px au moins sans faire bouger la liste ; exemples d'une carte de catégorie sur 2 lignes, jamais coupés
   par « … ». Test « DESIGN.1 » de tools/test_site.mjs (vérifié par sabotage). Contrôle `audit_accueils.mjs` (projets-ahmed) : 0 défaut (FR et AR, 390 et 1280 px).
+
+## 10/12/2026 — LANGUES.LIENS (Bing montrait une page d'une autre langue, vu sur Documents)
+- Cause : aucun lien `<a>` lisible sans script vers les autres langues (seul le bouton de langue fabriqué par assets/page.js), pas de
+  `content-language`, titres jusqu'à 66 caractères coupés par « … », descriptions jusqu'à 164.
+- Réparé dans le générateur : `langue_servie()` de tools/pages_langues.py (appelée pour la page française dans robot/construire_site.py et à la fin
+  de `variante()`) pose `<meta http-equiv="content-language">` et, avant le pied de page, `<p class="autre-langue">` avec un vrai lien
+  `<a href="adresse exacte" hreflang rel="alternate">` vers chaque autre langue, texte dans la langue de la page (style .autre-langue, 44 px) ;
+  `titre_seo()` <= 60 (70 en arabe), retire d'abord « | nom du site », jamais « … » ; `desc_seo()` <= 155 (phrase ou morceau de phrase entier) ;
+  une seule règle (construire_site.py reprend celle de pages_langues.py) ; titres/descriptions de l'accueil, de mots-tapes, historique, a-propos et
+  des pages de mots raccourcis (la date de la dernière poussée d'un mot vient en premier) ; page vidéo sans ces liens (tools/page_video.py).
+- Test « LANGUES.LIENS » de tools/test_site.mjs (toutes les pages FR/AR/EN + plan avec xhtml:link + style), vérifié par 2 sabotages (liens retirés,
+  titres à 75). Contrôle commun : `python "outils visibilite/liens_langues.py" tendances --pages 4` (projets-ahmed).
