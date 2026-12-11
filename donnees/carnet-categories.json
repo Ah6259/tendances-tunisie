@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -34,6 +34,11 @@
   },
   {
    "mot": "مالية",
+   "fois": 3,
+   "volume": 1000
+  },
+  {
+   "mot": "condamné",
    "fois": 3,
    "volume": 1000
   },
@@ -74,11 +79,6 @@
   },
   {
    "mot": "موزاييك أف أم",
-   "fois": 2,
-   "volume": 1000
-  },
-  {
-   "mot": "condamné",
    "fois": 2,
    "volume": 1000
   },
@@ -134,6 +134,11 @@
   },
   {
    "mot": "économie",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "abir moussi",
    "fois": 2,
    "volume": 200
   },
@@ -408,6 +413,11 @@
    "volume": 1000
   },
   {
+   "mot": "قطاع عام",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
    "mot": "تهريب",
    "fois": 1,
    "volume": 500
@@ -673,11 +683,6 @@
    "volume": 200
   },
   {
-   "mot": "abir moussi",
-   "fois": 1,
-   "volume": 200
-  },
-  {
    "mot": "raphinha",
    "fois": 1,
    "volume": 200
@@ -873,6 +878,16 @@
    "volume": 200
   },
   {
+   "mot": "elche – séville",
+   "fois": 1,
+   "volume": 200
+  },
+  {
+   "mot": "al ittihad – al-ahli saudi",
+   "fois": 1,
+   "volume": 200
+  },
+  {
    "mot": "قطار",
    "fois": 1,
    "volume": 100
@@ -984,21 +999,6 @@
   },
   {
    "mot": "charles leclerc",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "سجن",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "mabrouk",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "meilleur patissier",
    "fois": 1,
    "volume": 100
   }
