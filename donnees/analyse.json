@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-12T00:54:36",
+ "maj": "2026-12-12T10:53:58",
  "jour": "2026-12-12",
  "totaux": {
-  "tendances": 836,
+  "tendances": 837,
   "mots_distincts": 627,
-  "aujourdhui": 11,
+  "aujourdhui": 9,
   "semaine": 105,
-  "mois": 468,
+  "mois": 465,
   "expressions_tapees": 4239,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -31,42 +31,6 @@
    "volume": 1000,
    "hausse": null,
    "debut": "2026-12-11T15:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-11"
-  },
-  {
-   "mot": "قطاع عام",
-   "slug": "قطاع-عام",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-11T10:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-11"
-  },
-  {
-   "mot": "classement ghazl el mahallah – al ahly",
-   "slug": "classement-ghazl-el-mahallah-al-ahly",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-11T05:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-11"
-  },
-  {
-   "mot": "كهرباء",
-   "slug": "كهرباء",
-   "langue": "ar",
-   "categorie": "energie",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-11T06:30:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
@@ -118,6 +82,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
+  },
+  {
+   "mot": "طقس",
+   "slug": "طقس",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-12T07:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-12"
   },
   {
    "mot": "al-kholood club – al-hilal",
@@ -1094,6 +1070,18 @@
    "jour": "2026-12-07"
   },
   {
+   "mot": "طقس",
+   "slug": "طقس",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-12T07:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-12"
+  },
+  {
    "mot": "عقوبة",
    "slug": "عقوبه",
    "langue": "ar",
@@ -1104,18 +1092,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-08"
-  },
-  {
-   "mot": "كأس الملك",
-   "slug": "كاس-الملك",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-05T08:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-05"
   },
   {
    "mot": "منخفض جوي",
@@ -1415,30 +1391,6 @@
    "volume": 1000,
    "hausse": null,
    "debut": "2026-12-11T15:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-11"
-  },
-  {
-   "mot": "قطاع عام",
-   "slug": "قطاع-عام",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-11T10:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-11"
-  },
-  {
-   "mot": "classement ghazl el mahallah – al ahly",
-   "slug": "classement-ghazl-el-mahallah-al-ahly",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-11T05:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
@@ -1878,18 +1830,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-02"
-  },
-  {
-   "mot": "طقس",
-   "slug": "طقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-01T18:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
   },
   {
    "mot": "مطار تونس قرطاج الدولي",
@@ -2334,6 +2274,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-01"
+  },
+  {
+   "mot": "rayan cherki",
+   "slug": "rayan-cherki",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-11-30T14:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-30"
   }
  ],
  "recurrents": [
@@ -2556,6 +2508,19 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-27",
+   "jours": 3
+  },
+  {
+   "mot": "طقس",
+   "slug": "طقس",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-01T18:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-01",
    "jours": 3
   },
   {
@@ -2845,19 +2810,6 @@
    "jours": 5
   },
   {
-   "mot": "ثعبان",
-   "slug": "ثعبان",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-11-12T05:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-12",
-   "jours": 3
-  },
-  {
    "mot": "lamine yamal",
    "slug": "lamine-yamal",
    "langue": "fr",
@@ -3104,8 +3056,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 53,
-   "n_mois": 174,
+   "n_semaine": 52,
+   "n_mois": 173,
    "top": [
     {
      "mot": "arsenal – real madrid",
@@ -3636,18 +3588,6 @@
      "jour": "2026-12-09"
     },
     {
-     "mot": "كأس الملك",
-     "slug": "كاس-الملك",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-05T08:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
      "mot": "نادي الاتحاد الليبي",
      "slug": "نادي-الاتحاد-الليبي",
      "langue": "ar",
@@ -3827,7 +3767,7 @@
   "meteo": {
    "fr": "Météo",
    "ar": "الطقس",
-   "n_semaine": 1,
+   "n_semaine": 2,
    "n_mois": 25,
    "top": [
     {
@@ -3841,9 +3781,34 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-10"
+    },
+    {
+     "mot": "طقس",
+     "slug": "طقس",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-12T07:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-12"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "طقس",
+     "slug": "طقس",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-12T07:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-12"
+    }
+   ]
   },
   "politique": {
    "fr": "Politique et actualité",
@@ -3915,7 +3880,7 @@
    "fr": "Autre",
    "ar": "أخرى",
    "n_semaine": 39,
-   "n_mois": 216,
+   "n_mois": 214,
    "top": [
     {
      "mot": "barcelone – celta vigo",
@@ -4495,7 +4460,7 @@
  "historique": {
   "semaines": {
    "2026-12-07": {
-    "n": 66,
+    "n": 67,
     "top": [
      {
       "mot": "arsenal – real madrid",
@@ -4628,6 +4593,10 @@
       "n": 26
      },
      {
+      "cle": "meteo",
+      "n": 2
+     },
+     {
       "cle": "politique",
       "n": 2
      },
@@ -4645,10 +4614,6 @@
      },
      {
       "cle": "immobilier",
-      "n": 1
-     },
-     {
-      "cle": "meteo",
       "n": 1
      },
      {
@@ -5932,7 +5897,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 165,
+    "n": 166,
     "top": [
      {
       "mot": "météo",
@@ -6066,7 +6031,7 @@
      },
      {
       "cle": "meteo",
-      "n": 8
+      "n": 9
      },
      {
       "cle": "administration",
@@ -14716,6 +14681,18 @@
      "slug": "طقس",
      "langue": "ar",
      "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-12T07:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-12"
+    },
+    {
+     "mot": "طقس",
+     "slug": "طقس",
+     "langue": "ar",
+     "categorie": "meteo",
      "volume": 1000,
      "hausse": null,
      "debut": "2026-12-03T14:30:00",
@@ -14736,7 +14713,7 @@
      "jour": "2026-12-01"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 1000,
    "liees": []
   },
@@ -18934,30 +18911,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-01"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "hossam hassan",
-   "mot_norm": "hossam hassan",
-   "slug": "hossam-hassan",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "hossam hassan",
-     "slug": "hossam-hassan",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-12T06:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-12"
     }
    ],
    "jours": 1,
