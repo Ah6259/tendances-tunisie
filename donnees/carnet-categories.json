@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -568,6 +568,11 @@
    "volume": 500
   },
   {
+   "mot": "suspension temporaire",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -994,11 +999,6 @@
   },
   {
    "mot": "طائرة",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "leïla jaffel",
    "fois": 1,
    "volume": 100
   }

@@ -18826,8 +18826,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-12T23:43:05",
-   "vu_dernier": "2026-12-12T23:43:05",
-   "releves": 1,
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18846,8 +18846,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-12T23:43:05",
-   "vu_dernier": "2026-12-12T23:43:05",
-   "releves": 1,
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18880,14 +18880,14 @@
    "debut": "2026-12-12T20:40:00",
    "debut_ts": 1797104400,
    "fin": null,
-   "volume": 2000,
+   "volume": 5000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-12T23:43:05",
-   "vu_dernier": "2026-12-12T23:43:05",
-   "releves": 1,
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -18906,8 +18906,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-12T23:43:05",
-   "vu_dernier": "2026-12-12T23:43:05",
-   "releves": 1,
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19012,7 +19012,127 @@
    "sources": [
     "rss"
    ]
+  },
+  "منتخب تونس لكره القدم|499206": {
+   "mot": "منتخب تونس لكرة القدم",
+   "mot_norm": "منتخب تونس لكره القدم",
+   "langue": "ar",
+   "debut": "2026-12-13T07:50:00",
+   "debut_ts": 1797144600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "suspension temporaire|499204": {
+   "mot": "suspension temporaire",
+   "mot_norm": "suspension temporaire",
+   "langue": "fr",
+   "debut": "2026-12-13T05:00:00",
+   "debut_ts": 1797134400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "ufc|499199": {
+   "mot": "ufc",
+   "mot_norm": "ufc",
+   "langue": "fr",
+   "debut": "2026-12-13T00:20:00",
+   "debut_ts": 1797117600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "sport",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "miss france 2027|499197": {
+   "mot": "miss france 2027",
+   "mot_norm": "miss france 2027",
+   "langue": "fr",
+   "debut": "2026-12-12T22:50:00",
+   "debut_ts": 1797112200,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "divertissement",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "manchester city|499196": {
+   "mot": "manchester city",
+   "mot_norm": "manchester city",
+   "langue": "fr",
+   "debut": "2026-12-12T21:00:00",
+   "debut_ts": 1797105600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "man city|499195": {
+   "mot": "man city",
+   "mot_norm": "man city",
+   "langue": "fr",
+   "debut": "2026-12-12T20:20:00",
+   "debut_ts": 1797103200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-13T08:42:30",
+   "vu_dernier": "2026-12-13T08:42:30",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-12T23:43:05"
+ "maj": "2026-12-13T08:42:30"
 }
