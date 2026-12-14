@@ -91,6 +91,8 @@
       fetch(ADRESSE, { method: "POST", body: donnees, headers: { "Accept": "application/json" } })
         .then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
+          // § 87 (14/12/2026) : chaque envoi au Formspree commun (limite de 50 par mois) compté dans GoatCounter (tableau de bord)
+          try { if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: "envoi-avis@tendances", title: "Avis envoyé (Formspree)", event: true }); } catch (x) {}
           merci(mail);
         })
         .catch(function () {
