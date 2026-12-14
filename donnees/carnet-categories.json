@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -903,6 +903,11 @@
    "volume": 200
   },
   {
+   "mot": "واتساب",
+   "fois": 1,
+   "volume": 200
+  },
+  {
    "mot": "قطار",
    "fois": 1,
    "volume": 100
@@ -994,11 +999,6 @@
   },
   {
    "mot": "شاحنة",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "boeing 747",
    "fois": 1,
    "volume": 100
   }
