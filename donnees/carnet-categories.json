@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -578,6 +578,11 @@
    "volume": 500
   },
   {
+   "mot": "espanyol – celta vigo",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -908,6 +913,16 @@
    "volume": 200
   },
   {
+   "mot": "journaliste",
+   "fois": 1,
+   "volume": 200
+  },
+  {
+   "mot": "محمد صلاح",
+   "fois": 1,
+   "volume": 200
+  },
+  {
    "mot": "قطار",
    "fois": 1,
    "volume": 100
@@ -984,21 +999,6 @@
   },
   {
    "mot": "tun vs libya",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "togo vs algeria",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "transport",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "شاحنة",
    "fois": 1,
    "volume": 100
   }
