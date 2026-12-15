@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-15T03:39:51",
+ "maj": "2026-12-15T15:23:06",
  "jour": "2026-12-15",
  "totaux": {
-  "tendances": 876,
-  "mots_distincts": 657,
-  "aujourdhui": 9,
-  "semaine": 97,
-  "mois": 456,
+  "tendances": 884,
+  "mots_distincts": 664,
+  "aujourdhui": 13,
+  "semaine": 100,
+  "mois": 459,
   "expressions_tapees": 4885,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -36,13 +36,49 @@
    "jour": "2026-12-14"
   },
   {
-   "mot": "pluie",
-   "slug": "pluie",
+   "mot": "rached ghannouchi",
+   "slug": "rached-ghannouchi",
    "langue": "fr",
-   "categorie": "meteo",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-14T15:10:00",
+   "debut": "2026-12-15T12:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "salaire",
+   "slug": "salaire",
+   "langue": "fr",
+   "categorie": "emploi",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T09:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "slim chiboub",
+   "slug": "slim-chiboub",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "investisseur",
+   "slug": "investisseur",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-14T22:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-14"
@@ -72,28 +108,40 @@
    "jour": "2026-12-14"
   },
   {
-   "mot": "محمد صلاح",
-   "slug": "محمد-صلاح",
-   "langue": "ar",
+   "mot": "taxe",
+   "slug": "taxe",
+   "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-14T08:10:00",
+   "debut": "2026-12-15T09:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
   },
   {
-   "mot": "واتساب",
-   "slug": "واتساب",
+   "mot": "راشد الغنوشي",
+   "slug": "راشد-الغنوشي",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-14T06:50:00",
+   "debut": "2026-12-15T13:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "لوموند ديبلوماتيك",
+   "slug": "لوموند-ديبلوماتيك",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T08:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
   },
   {
    "mot": "10",
@@ -108,16 +156,16 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "journalisme sportif",
-   "slug": "journalisme-sportif",
-   "langue": "fr",
-   "categorie": "autre",
+   "mot": "وزارة العدل",
+   "slug": "وزاره-العدل",
+   "langue": "ar",
+   "categorie": "administration",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-14T15:20:00",
+   "debut": "2026-12-15T09:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
   }
  ],
  "semaine": [
@@ -360,18 +408,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
-  },
-  {
-   "mot": "tunisie",
-   "slug": "tunisie",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-08T12:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "weather tomorrow",
@@ -626,6 +662,18 @@
    "jour": "2026-12-14"
   },
   {
+   "mot": "rached ghannouchi",
+   "slug": "rached-ghannouchi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T12:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "real",
    "slug": "real",
    "langue": "fr",
@@ -662,6 +710,30 @@
    "jour": "2026-12-09"
   },
   {
+   "mot": "salaire",
+   "slug": "salaire",
+   "langue": "fr",
+   "categorie": "emploi",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T09:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "slim chiboub",
+   "slug": "slim-chiboub",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "suspension temporaire",
    "slug": "suspension-temporaire",
    "langue": "fr",
@@ -684,18 +756,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
-  },
-  {
-   "mot": "ضريبة",
-   "slug": "ضريبه",
-   "langue": "ar",
-   "categorie": "administration",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-08T12:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "كهرباء",
@@ -866,6 +926,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "investisseur",
+   "slug": "investisseur",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-14T22:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-14"
+  },
+  {
    "mot": "journaliste",
    "slug": "journaliste",
    "langue": "fr",
@@ -962,6 +1034,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "taxe",
+   "slug": "taxe",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T09:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "uefa champions league",
    "slug": "uefa-champions-league",
    "langue": "fr",
@@ -998,18 +1082,6 @@
    "jour": "2026-12-09"
   },
   {
-   "mot": "الخطوط التونسية",
-   "slug": "الخطوط-التونسيه",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
    "mot": "رئاسة الحكومة",
    "slug": "رياسه-الحكومه",
    "langue": "ar",
@@ -1020,6 +1092,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
+  },
+  {
+   "mot": "راشد الغنوشي",
+   "slug": "راشد-الغنوشي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T13:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
   },
   {
    "mot": "طقس",
@@ -1044,6 +1128,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-08"
+  },
+  {
+   "mot": "لوموند ديبلوماتيك",
+   "slug": "لوموند-ديبلوماتيك",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T08:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
   },
   {
    "mot": "مالقا ضد برشلونة",
@@ -1080,30 +1176,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
-  },
-  {
-   "mot": "نادي الاتحاد الليبي",
-   "slug": "نادي-الاتحاد-الليبي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T13:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
-   "mot": "نقابة",
-   "slug": "نقابه",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T15:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "واتساب",
@@ -1284,6 +1356,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-10"
+  },
+  {
+   "mot": "وزارة العدل",
+   "slug": "وزاره-العدل",
+   "langue": "ar",
+   "categorie": "administration",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-15T09:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
   }
  ],
  "nouveautes": [
@@ -1307,6 +1391,42 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-14T21:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-14"
+  },
+  {
+   "mot": "rached ghannouchi",
+   "slug": "rached-ghannouchi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T12:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "slim chiboub",
+   "slug": "slim-chiboub",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "investisseur",
+   "slug": "investisseur",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-14T22:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-14"
@@ -1336,28 +1456,40 @@
    "jour": "2026-12-14"
   },
   {
-   "mot": "محمد صلاح",
-   "slug": "محمد-صلاح",
-   "langue": "ar",
+   "mot": "taxe",
+   "slug": "taxe",
+   "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-14T08:10:00",
+   "debut": "2026-12-15T09:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
   },
   {
-   "mot": "واتساب",
-   "slug": "واتساب",
+   "mot": "راشد الغنوشي",
+   "slug": "راشد-الغنوشي",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-14T06:50:00",
+   "debut": "2026-12-15T13:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "لوموند ديبلوماتيك",
+   "slug": "لوموند-ديبلوماتيك",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T08:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
   },
   {
    "mot": "10",
@@ -1372,16 +1504,16 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "journalisme sportif",
-   "slug": "journalisme-sportif",
-   "langue": "fr",
-   "categorie": "autre",
+   "mot": "وزارة العدل",
+   "slug": "وزاره-العدل",
+   "langue": "ar",
+   "categorie": "administration",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-14T15:20:00",
+   "debut": "2026-12-15T09:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-14"
+   "jour": "2026-12-15"
   }
  ],
  "hausses": [
@@ -1483,18 +1615,6 @@
   }
  ],
  "retombees": [
-  {
-   "mot": "météo",
-   "slug": "meteo",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-12-01T06:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
   {
    "mot": "barcelone – celta vigo",
    "slug": "barcelone-celta-vigo",
@@ -1640,16 +1760,16 @@
    "jour": "2026-12-04"
   },
   {
-   "mot": "weather",
-   "slug": "weather",
+   "mot": "visa",
+   "slug": "visa",
    "langue": "fr",
-   "categorie": "autre",
+   "categorie": "tourisme",
    "volume": 2000,
    "hausse": null,
-   "debut": "2026-12-01T06:40:00",
+   "debut": "2026-12-06T06:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-01"
+   "jour": "2026-12-06"
   },
   {
    "mot": "الترجي الرياضي التونسي",
@@ -1772,16 +1892,16 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "visa",
-   "slug": "visa",
+   "mot": "tunisie",
+   "slug": "tunisie",
    "langue": "fr",
-   "categorie": "tourisme",
+   "categorie": "autre",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-01T14:20:00",
+   "debut": "2026-12-08T12:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-01"
+   "jour": "2026-12-08"
   },
   {
    "mot": "اجتماعية",
@@ -2000,18 +2120,6 @@
    "jour": "2026-12-04"
   },
   {
-   "mot": "الطقس",
-   "slug": "الطقس",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-01T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
-  },
-  {
    "mot": "برشلونة ضد سلتا فيغو",
    "slug": "برشلونه-ضد-سلتا-فيغو",
    "langue": "ar",
@@ -2036,16 +2144,16 @@
    "jour": "2026-12-04"
   },
   {
-   "mot": "طقس اليوم",
-   "slug": "طقس-اليوم",
+   "mot": "ضريبة",
+   "slug": "ضريبه",
    "langue": "ar",
-   "categorie": "meteo",
+   "categorie": "administration",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-01T07:20:00",
+   "debut": "2026-12-08T12:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-01"
+   "jour": "2026-12-08"
   },
   {
    "mot": "قانون المالية",
@@ -2082,18 +2190,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-06"
-  },
-  {
-   "mot": "نبيلة عبيد",
-   "slug": "نبيله-عبيد",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-01T13:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01"
   },
   {
    "mot": "babnet",
@@ -2199,6 +2295,42 @@
    "volume": 200,
    "hausse": null,
    "debut": "2026-12-03T19:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "elina svitolina",
+   "slug": "elina-svitolina",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-04T16:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-04"
+  },
+  {
+   "mot": "ess",
+   "slug": "ess",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-05T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05"
+  },
+  {
+   "mot": "grêle",
+   "slug": "grele",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-03T16:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-03"
@@ -2824,10 +2956,36 @@
   "emploi": {
    "fr": "Emploi et concours",
    "ar": "الشغل والمناظرات",
-   "n_semaine": 0,
-   "n_mois": 5,
-   "top": [],
-   "top24": []
+   "n_semaine": 1,
+   "n_mois": 6,
+   "top": [
+    {
+     "mot": "salaire",
+     "slug": "salaire",
+     "langue": "fr",
+     "categorie": "emploi",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T09:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ],
+   "top24": [
+    {
+     "mot": "salaire",
+     "slug": "salaire",
+     "langue": "fr",
+     "categorie": "emploi",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T09:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ]
   },
   "education": {
    "fr": "Éducation",
@@ -2889,19 +3047,32 @@
    "n_mois": 10,
    "top": [
     {
-     "mot": "ضريبة",
-     "slug": "ضريبه",
+     "mot": "وزارة العدل",
+     "slug": "وزاره-العدل",
      "langue": "ar",
      "categorie": "administration",
-     "volume": 500,
+     "volume": 100,
      "hausse": null,
-     "debut": "2026-12-08T12:00:00",
+     "debut": "2026-12-15T09:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-08"
+     "jour": "2026-12-15"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "وزارة العدل",
+     "slug": "وزاره-العدل",
+     "langue": "ar",
+     "categorie": "administration",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-15T09:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ]
   },
   "energie": {
    "fr": "Énergie",
@@ -2935,8 +3106,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 56,
-   "n_mois": 194,
+   "n_semaine": 55,
+   "n_mois": 193,
    "top": [
     {
      "mot": "arsenal – real madrid",
@@ -3527,18 +3698,6 @@
      "jour": "2026-12-13"
     },
     {
-     "mot": "نادي الاتحاد الليبي",
-     "slug": "نادي-الاتحاد-الليبي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-08T13:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-08"
-    },
-    {
      "mot": "al-kholood club – al-hilal",
      "slug": "al-kholood-club-al-hilal",
      "langue": "fr",
@@ -3782,8 +3941,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 30,
-   "n_mois": 188,
+   "n_semaine": 33,
+   "n_mois": 191,
    "top": [
     {
      "mot": "barcelona",
@@ -3834,18 +3993,6 @@
      "jour": "2026-12-13"
     },
     {
-     "mot": "tunisie",
-     "slug": "tunisie",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-08T12:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-08"
-    },
-    {
      "mot": "weather tomorrow",
      "slug": "weather-tomorrow",
      "langue": "fr",
@@ -3894,6 +4041,18 @@
      "jour": "2026-12-14"
     },
     {
+     "mot": "rached ghannouchi",
+     "slug": "rached-ghannouchi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T12:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
      "mot": "retraite",
      "slug": "retraite",
      "langue": "fr",
@@ -3904,6 +4063,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-09"
+    },
+    {
+     "mot": "slim chiboub",
+     "slug": "slim-chiboub",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     },
     {
      "mot": "suspension temporaire",
@@ -3966,6 +4137,18 @@
      "jour": "2026-12-11"
     },
     {
+     "mot": "investisseur",
+     "slug": "investisseur",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-14T22:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-14"
+    },
+    {
      "mot": "journaliste",
      "slug": "journaliste",
      "langue": "fr",
@@ -3990,16 +4173,28 @@
      "jour": "2026-12-11"
     },
     {
-     "mot": "الخطوط التونسية",
-     "slug": "الخطوط-التونسيه",
+     "mot": "taxe",
+     "slug": "taxe",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T09:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "راشد الغنوشي",
+     "slug": "راشد-الغنوشي",
      "langue": "ar",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-08T06:40:00",
+     "debut": "2026-12-15T13:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-08"
+     "jour": "2026-12-15"
     },
     {
      "mot": "عقوبة",
@@ -4014,6 +4209,18 @@
      "jour": "2026-12-08"
     },
     {
+     "mot": "لوموند ديبلوماتيك",
+     "slug": "لوموند-ديبلوماتيك",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T08:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
      "mot": "محمد صلاح",
      "slug": "محمد-صلاح",
      "langue": "ar",
@@ -4024,18 +4231,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-14"
-    },
-    {
-     "mot": "نقابة",
-     "slug": "نقابه",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-08T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-08"
     },
     {
      "mot": "واتساب",
@@ -4160,6 +4355,42 @@
      "jour": "2026-12-14"
     },
     {
+     "mot": "rached ghannouchi",
+     "slug": "rached-ghannouchi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T12:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "slim chiboub",
+     "slug": "slim-chiboub",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "investisseur",
+     "slug": "investisseur",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-14T22:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-14"
+    },
+    {
      "mot": "journaliste",
      "slug": "journaliste",
      "langue": "fr",
@@ -4170,6 +4401,42 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-14"
+    },
+    {
+     "mot": "taxe",
+     "slug": "taxe",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T09:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "راشد الغنوشي",
+     "slug": "راشد-الغنوشي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T13:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "لوموند ديبلوماتيك",
+     "slug": "لوموند-ديبلوماتيك",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T08:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     },
     {
      "mot": "محمد صلاح",
@@ -4194,30 +4461,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-14"
-    },
-    {
-     "mot": "10",
-     "slug": "10",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T00:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
-     "mot": "journalisme sportif",
-     "slug": "journalisme-sportif",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-14T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-14"
     }
    ]
   }
@@ -4226,7 +4469,7 @@
  "historique": {
   "semaines": {
    "2026-12-14": {
-    "n": 9,
+    "n": 17,
     "top": [
      {
       "mot": "espanyol – celta vigo",
@@ -4265,6 +4508,54 @@
       "jour": "2026-12-14"
      },
      {
+      "mot": "rached ghannouchi",
+      "slug": "rached-ghannouchi",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-15T12:40:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-15"
+     },
+     {
+      "mot": "salaire",
+      "slug": "salaire",
+      "langue": "fr",
+      "categorie": "emploi",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-15T09:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-15"
+     },
+     {
+      "mot": "slim chiboub",
+      "slug": "slim-chiboub",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-15T14:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-15"
+     },
+     {
+      "mot": "investisseur",
+      "slug": "investisseur",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 200,
+      "hausse": null,
+      "debut": "2026-12-14T22:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-14"
+     },
+     {
       "mot": "journaliste",
       "slug": "journaliste",
       "langue": "fr",
@@ -4289,58 +4580,22 @@
       "jour": "2026-12-14"
      },
      {
-      "mot": "محمد صلاح",
-      "slug": "محمد-صلاح",
-      "langue": "ar",
-      "categorie": "autre",
-      "volume": 200,
-      "hausse": null,
-      "debut": "2026-12-14T08:10:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-14"
-     },
-     {
-      "mot": "واتساب",
-      "slug": "واتساب",
-      "langue": "ar",
-      "categorie": "autre",
-      "volume": 200,
-      "hausse": null,
-      "debut": "2026-12-14T06:50:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-14"
-     },
-     {
-      "mot": "10",
-      "slug": "10",
+      "mot": "taxe",
+      "slug": "taxe",
       "langue": "fr",
       "categorie": "autre",
-      "volume": 100,
+      "volume": 200,
       "hausse": null,
-      "debut": "2026-12-15T00:50:00",
+      "debut": "2026-12-15T09:30:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-15"
-     },
-     {
-      "mot": "journalisme sportif",
-      "slug": "journalisme-sportif",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 100,
-      "hausse": null,
-      "debut": "2026-12-14T15:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-14"
      }
     ],
     "categories": [
      {
       "cle": "autre",
-      "n": 6
+      "n": 12
      },
      {
       "cle": "football",
@@ -4348,6 +4603,14 @@
      },
      {
       "cle": "meteo",
+      "n": 1
+     },
+     {
+      "cle": "administration",
+      "n": 1
+     },
+     {
+      "cle": "emploi",
       "n": 1
      }
     ]
@@ -5802,7 +6065,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 205,
+    "n": 213,
     "top": [
      {
       "mot": "météo",
@@ -5932,18 +6195,18 @@
      },
      {
       "cle": "autre",
-      "n": 75
+      "n": 81
      },
      {
       "cle": "meteo",
       "n": 10
      },
      {
-      "cle": "tourisme",
-      "n": 3
+      "cle": "administration",
+      "n": 4
      },
      {
-      "cle": "administration",
+      "cle": "tourisme",
       "n": 3
      },
      {
@@ -5963,11 +6226,11 @@
       "n": 2
      },
      {
-      "cle": "finance",
-      "n": 1
+      "cle": "emploi",
+      "n": 2
      },
      {
-      "cle": "emploi",
+      "cle": "finance",
       "n": 1
      },
      {
@@ -13859,6 +14122,42 @@
    "liees": []
   },
   {
+   "mot": "salaire",
+   "mot_norm": "salaire",
+   "slug": "salaire",
+   "langue": "fr",
+   "categorie": "emploi",
+   "episodes": [
+    {
+     "mot": "salaire",
+     "slug": "salaire",
+     "langue": "fr",
+     "categorie": "emploi",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T09:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "salaire",
+     "slug": "salaire",
+     "langue": "fr",
+     "categorie": "emploi",
+     "volume": 1000,
+     "hausse": 1000,
+     "debut": "2026-11-04T15:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-04"
+    }
+   ],
+   "jours": 2,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
    "mot": "spain vs england",
    "mot_norm": "spain vs england",
    "slug": "spain-vs-england",
@@ -16103,42 +16402,6 @@
    "liees": []
   },
   {
-   "mot": "passeport",
-   "mot_norm": "passeport",
-   "slug": "passeport",
-   "langue": "fr",
-   "categorie": "administration",
-   "episodes": [
-    {
-     "mot": "passeport",
-     "slug": "passeport",
-     "langue": "fr",
-     "categorie": "administration",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-15T08:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-15"
-    },
-    {
-     "mot": "passeport",
-     "slug": "passeport",
-     "langue": "fr",
-     "categorie": "administration",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-10T14:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-10"
-    }
-   ],
-   "jours": 2,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "pluie",
    "mot_norm": "pluie",
    "slug": "pluie",
@@ -16240,6 +16503,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-25"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "rached ghannouchi",
+   "mot_norm": "rached ghannouchi",
+   "slug": "rached-ghannouchi",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "rached ghannouchi",
+     "slug": "rached-ghannouchi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T12:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     }
    ],
    "jours": 1,
@@ -16528,6 +16815,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-20"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "slim chiboub",
+   "mot_norm": "slim chiboub",
+   "slug": "slim-chiboub",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "slim chiboub",
+     "slug": "slim-chiboub",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-15T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     }
    ],
    "jours": 1,
@@ -17516,30 +17827,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-06"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "منتخب المغرب لكرة القدم",
-   "mot_norm": "منتخب المغرب لكره القدم",
-   "slug": "منتخب-المغرب-لكره-القدم",
-   "langue": "ar",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "منتخب المغرب لكرة القدم",
-     "slug": "منتخب-المغرب-لكره-القدم",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-15T07:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-15"
     }
    ],
    "jours": 1,
@@ -18879,6 +19166,30 @@
    "liees": []
   },
   {
+   "mot": "investisseur",
+   "mot_norm": "investisseur",
+   "slug": "investisseur",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "investisseur",
+     "slug": "investisseur",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-14T22:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-14"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "journaliste",
    "mot_norm": "journaliste",
    "slug": "journaliste",
@@ -19653,6 +19964,30 @@
    "liees": []
   },
   {
+   "mot": "taxe",
+   "mot_norm": "taxe",
+   "slug": "taxe",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "taxe",
+     "slug": "taxe",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T09:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "uefa champions league",
    "mot_norm": "uefa champions league",
    "slug": "uefa-champions-league",
@@ -20169,6 +20504,30 @@
    "liees": []
   },
   {
+   "mot": "راشد الغنوشي",
+   "mot_norm": "راشد الغنوشي",
+   "slug": "راشد-الغنوشي",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "راشد الغنوشي",
+     "slug": "راشد-الغنوشي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T13:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "سهام بن سدرين",
    "mot_norm": "سهام بن سدرين",
    "slug": "سهام-بن-سدرين",
@@ -20306,6 +20665,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-22"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "لوموند ديبلوماتيك",
+   "mot_norm": "لوموند ديبلوماتيك",
+   "slug": "لوموند-ديبلوماتيك",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "لوموند ديبلوماتيك",
+     "slug": "لوموند-ديبلوماتيك",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T08:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     }
    ],
    "jours": 1,
@@ -20750,30 +21133,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-12"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "ao3",
-   "mot_norm": "ao3",
-   "slug": "ao3",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "ao3",
-     "slug": "ao3",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-15T12:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-15"
     }
    ],
    "jours": 1,
@@ -21405,30 +21764,6 @@
    "liees": []
   },
   {
-   "mot": "ronaldinho",
-   "mot_norm": "ronaldinho",
-   "slug": "ronaldinho",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "ronaldinho",
-     "slug": "ronaldinho",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-15T08:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-15"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "ronaldinho ravenna",
    "mot_norm": "ronaldinho ravenna",
    "slug": "ronaldinho-ravenna",
@@ -21854,6 +22189,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-18"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "وزارة العدل",
+   "mot_norm": "وزاره العدل",
+   "slug": "وزاره-العدل",
+   "langue": "ar",
+   "categorie": "administration",
+   "episodes": [
+    {
+     "mot": "وزارة العدل",
+     "slug": "وزاره-العدل",
+     "langue": "ar",
+     "categorie": "administration",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-15T09:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
     }
    ],
    "jours": 1,
