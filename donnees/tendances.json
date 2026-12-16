@@ -19446,8 +19446,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-15T03:39:42",
-   "vu_dernier": "2026-12-15T15:22:58",
-   "releves": 2,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 3,
    "periodes": [],
    "sources": [
     "rss"
@@ -19760,14 +19760,14 @@
    "debut": "2026-12-15T22:30:00",
    "debut_ts": 1797370200,
    "fin": null,
-   "volume": 100,
+   "volume": 200,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19806,8 +19806,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19826,8 +19826,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19846,8 +19846,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19866,8 +19866,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19886,8 +19886,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-16T03:38:00",
-   "vu_dernier": "2026-12-16T03:38:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -19952,7 +19952,67 @@
    "sources": [
     "rss"
    ]
+  },
+  "النادي الافريقي|499277": {
+   "mot": "النادي الإفريقي",
+   "mot_norm": "النادي الافريقي",
+   "langue": "ar",
+   "debut": "2026-12-16T06:30:00",
+   "debut_ts": 1797399000,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-16T09:47:22",
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "tunisie|499277": {
+   "mot": "tunisie",
+   "mot_norm": "tunisie",
+   "langue": "fr",
+   "debut": "2026-12-16T06:10:00",
+   "debut_ts": 1797397800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-16T09:47:22",
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "fc barcelona|499268": {
+   "mot": "fc barcelona",
+   "mot_norm": "fc barcelona",
+   "langue": "fr",
+   "debut": "2026-12-15T21:50:00",
+   "debut_ts": 1797367800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-16T09:47:22",
+   "vu_dernier": "2026-12-16T09:47:22",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-16T03:38:00"
+ "maj": "2026-12-16T09:47:22"
 }
