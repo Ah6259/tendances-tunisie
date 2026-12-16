@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -48,6 +48,11 @@
    "volume": 500
   },
   {
+   "mot": "fcb",
+   "fois": 3,
+   "volume": 500
+  },
+  {
    "mot": "babnet",
    "fois": 3,
    "volume": 200
@@ -89,11 +94,6 @@
   },
   {
    "mot": "طماطم",
-   "fois": 2,
-   "volume": 500
-  },
-  {
-   "mot": "fcb",
    "fois": 2,
    "volume": 500
   },
@@ -593,6 +593,11 @@
    "volume": 500
   },
   {
+   "mot": "politique",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -994,11 +999,6 @@
   },
   {
    "mot": "flight radar",
-   "fois": 1,
-   "volume": 100
-  },
-  {
-   "mot": "ao3",
    "fois": 1,
    "volume": 100
   }
