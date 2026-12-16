@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-16T03:38:09",
+ "maj": "2026-12-16T09:47:31",
  "jour": "2026-12-16",
  "totaux": {
-  "tendances": 894,
+  "tendances": 897,
   "mots_distincts": 673,
   "aujourdhui": 17,
-  "semaine": 95,
-  "mois": 457,
+  "semaine": 98,
+  "mois": 456,
   "expressions_tapees": 4885,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -60,18 +60,6 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "salaire",
-   "slug": "salaire",
-   "langue": "fr",
-   "categorie": "emploi",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T09:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "slim chiboub",
    "slug": "slim-chiboub",
    "langue": "fr",
@@ -108,6 +96,18 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "antequera club de fútbol – villarreal",
+   "slug": "antequera-club-de-futbol-villarreal",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T22:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "man city vs bradford city",
    "slug": "man-city-vs-bradford-city",
    "langue": "fr",
@@ -120,16 +120,28 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "taxe",
-   "slug": "taxe",
+   "mot": "tunisie",
+   "slug": "tunisie",
    "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-15T09:30:00",
+   "debut": "2026-12-16T06:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "النادي الإفريقي",
+   "slug": "النادي-الافريقي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T06:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "راشد الغنوشي",
@@ -144,30 +156,6 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "لوموند ديبلوماتيك",
-   "slug": "لوموند-ديبلوماتيك",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-15T08:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "antequera club de fútbol – villarreal",
-   "slug": "antequera-club-de-futbol-villarreal",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T22:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "ethan mbappé",
    "slug": "ethan-mbappe",
    "langue": "fr",
@@ -175,6 +163,18 @@
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-15T18:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "fc barcelona",
+   "slug": "fc-barcelona",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-15T21:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
@@ -842,6 +842,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "antequera club de fútbol – villarreal",
+   "slug": "antequera-club-de-futbol-villarreal",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T22:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "aéroport de paris-charles de gaulle",
    "slug": "aeroport-de-paris-charles-de-gaulle",
    "langue": "fr",
@@ -1022,6 +1034,18 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "tunisie",
+   "slug": "tunisie",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T06:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "ufc",
    "slug": "ufc",
    "langue": "fr",
@@ -1044,6 +1068,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
+  },
+  {
+   "mot": "النادي الإفريقي",
+   "slug": "النادي-الافريقي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T06:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "رئاسة الحكومة",
@@ -1178,18 +1214,6 @@
    "jour": "2026-12-12"
   },
   {
-   "mot": "antequera club de fútbol – villarreal",
-   "slug": "antequera-club-de-futbol-villarreal",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T22:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "classement olympique de marseille – celta vigo",
    "slug": "classement-olympique-de-marseille-celta-vigo",
    "langue": "fr",
@@ -1209,6 +1233,18 @@
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-15T18:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "fc barcelona",
+   "slug": "fc-barcelona",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-15T21:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
@@ -1444,6 +1480,18 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "antequera club de fútbol – villarreal",
+   "slug": "antequera-club-de-futbol-villarreal",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T22:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "man city vs bradford city",
    "slug": "man-city-vs-bradford-city",
    "langue": "fr",
@@ -1456,18 +1504,6 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "taxe",
-   "slug": "taxe",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-15T09:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "راشد الغنوشي",
    "slug": "راشد-الغنوشي",
    "langue": "ar",
@@ -1475,30 +1511,6 @@
    "volume": 200,
    "hausse": null,
    "debut": "2026-12-15T13:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "لوموند ديبلوماتيك",
-   "slug": "لوموند-ديبلوماتيك",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-15T08:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "antequera club de fútbol – villarreal",
-   "slug": "antequera-club-de-futbol-villarreal",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T22:30:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
@@ -1952,18 +1964,6 @@
    "jour": "2026-12-02"
   },
   {
-   "mot": "tunisie",
-   "slug": "tunisie",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-08T12:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
    "mot": "اجتماعية",
    "slug": "اجتماعيه",
    "langue": "ar",
@@ -1974,18 +1974,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-07"
-  },
-  {
-   "mot": "خالد بن يحيى",
-   "slug": "خالد-بن-يحيي",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-02T08:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
   },
   {
    "mot": "مطار تونس قرطاج الدولي",
@@ -2300,18 +2288,6 @@
    "jour": "2026-12-08"
   },
   {
-   "mot": "babnet",
-   "slug": "babnet",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-02T08:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
    "mot": "barca match",
    "slug": "barca-match",
    "langue": "fr",
@@ -2370,6 +2346,42 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
+  },
+  {
+   "mot": "ca vs young african",
+   "slug": "ca-vs-young-african",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-05T18:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05"
+  },
+  {
+   "mot": "caf champions league",
+   "slug": "caf-champions-league",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-05T18:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05"
+  },
+  {
+   "mot": "champions league",
+   "slug": "champions-league",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-08T19:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-08"
   }
  ],
  "recurrents": [
@@ -2426,19 +2438,6 @@
    "jours": 3
   },
   {
-   "mot": "كرة القدم",
-   "slug": "كره-القدم",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-11-16T05:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-16",
-   "jours": 4
-  },
-  {
    "mot": "twitch",
    "slug": "twitch",
    "langue": "fr",
@@ -2449,6 +2448,19 @@
    "fin": null,
    "liees": [],
    "jour": "2026-11-18",
+   "jours": 3
+  },
+  {
+   "mot": "النادي الإفريقي",
+   "slug": "النادي-الافريقي",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-11-24T12:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-11-24",
    "jours": 3
   },
   {
@@ -2634,6 +2646,19 @@
    "jours": 3
   },
   {
+   "mot": "tunisie",
+   "slug": "tunisie",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-08T12:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-08",
+   "jours": 3
+  },
+  {
    "mot": "برشلونة",
    "slug": "برشلونه",
    "langue": "ar",
@@ -2749,6 +2774,19 @@
    "liees": [],
    "jour": "2026-12-03",
    "jours": 3
+  },
+  {
+   "mot": "كرة القدم",
+   "slug": "كره-القدم",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-06T10:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06",
+   "jours": 4
   },
   {
    "mot": "real",
@@ -2944,6 +2982,19 @@
    "liees": [],
    "jour": "2026-11-29",
    "jours": 4
+  },
+  {
+   "mot": "fc barcelona",
+   "slug": "fc-barcelona",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-02T22:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-02",
+   "jours": 3
   }
  ],
  "categories": {
@@ -3116,7 +3167,7 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 53,
+   "n_semaine": 55,
    "n_mois": 198,
    "top": [
     {
@@ -3504,6 +3555,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "antequera club de fútbol – villarreal",
+     "slug": "antequera-club-de-futbol-villarreal",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T22:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
      "mot": "betis – santander",
      "slug": "betis-santander",
      "langue": "fr",
@@ -3624,6 +3687,18 @@
      "jour": "2026-12-09"
     },
     {
+     "mot": "النادي الإفريقي",
+     "slug": "النادي-الافريقي",
+     "langue": "ar",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T06:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "مالقا ضد برشلونة",
      "slug": "مالقا-ضد-برشلونه",
      "langue": "ar",
@@ -3660,18 +3735,6 @@
      "jour": "2026-12-11"
     },
     {
-     "mot": "antequera club de fútbol – villarreal",
-     "slug": "antequera-club-de-futbol-villarreal",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T22:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
      "mot": "classement olympique de marseille – celta vigo",
      "slug": "classement-olympique-de-marseille-celta-vigo",
      "langue": "fr",
@@ -3691,6 +3754,18 @@
      "volume": 100,
      "hausse": null,
      "debut": "2026-12-15T18:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "fc barcelona",
+     "slug": "fc-barcelona",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-15T21:50:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
@@ -3806,6 +3881,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "antequera club de fútbol – villarreal",
+     "slug": "antequera-club-de-futbol-villarreal",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T22:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
      "mot": "man city vs bradford city",
      "slug": "man-city-vs-bradford-city",
      "langue": "fr",
@@ -3818,16 +3905,16 @@
      "jour": "2026-12-15"
     },
     {
-     "mot": "antequera club de fútbol – villarreal",
-     "slug": "antequera-club-de-futbol-villarreal",
-     "langue": "fr",
+     "mot": "النادي الإفريقي",
+     "slug": "النادي-الافريقي",
+     "langue": "ar",
      "categorie": "football",
-     "volume": 100,
+     "volume": 200,
      "hausse": null,
-     "debut": "2026-12-15T22:30:00",
+     "debut": "2026-12-16T06:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-15"
+     "jour": "2026-12-16"
     },
     {
      "mot": "ethan mbappé",
@@ -3837,6 +3924,18 @@
      "volume": 100,
      "hausse": null,
      "debut": "2026-12-15T18:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "fc barcelona",
+     "slug": "fc-barcelona",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-15T21:50:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
@@ -3986,8 +4085,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 31,
-   "n_mois": 185,
+   "n_semaine": 32,
+   "n_mois": 184,
    "top": [
     {
      "mot": "málaga vs barcelona",
@@ -4218,6 +4317,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "tunisie",
+     "slug": "tunisie",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T06:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "راشد الغنوشي",
      "slug": "راشد-الغنوشي",
      "langue": "ar",
@@ -4412,6 +4523,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "tunisie",
+     "slug": "tunisie",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T06:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "راشد الغنوشي",
      "slug": "راشد-الغنوشي",
      "langue": "ar",
@@ -4466,7 +4589,7 @@
  "historique": {
   "semaines": {
    "2026-12-14": {
-    "n": 27,
+    "n": 30,
     "top": [
      {
       "mot": "real saragosse – barcelone",
@@ -4592,11 +4715,11 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 14
+      "n": 15
      },
      {
       "cle": "football",
-      "n": 10
+      "n": 12
      },
      {
       "cle": "meteo",
@@ -6062,7 +6185,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 223,
+    "n": 226,
     "top": [
      {
       "mot": "météo",
@@ -6188,11 +6311,11 @@
     "categories": [
      {
       "cle": "football",
-      "n": 107
+      "n": 109
      },
      {
       "cle": "autre",
-      "n": 83
+      "n": 84
      },
      {
       "cle": "meteo",
@@ -12538,6 +12661,18 @@
      "slug": "النادي-الافريقي",
      "langue": "ar",
      "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T06:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "النادي الإفريقي",
+     "slug": "النادي-الافريقي",
+     "langue": "ar",
+     "categorie": "football",
      "volume": 2000,
      "hausse": null,
      "debut": "2026-11-24T12:20:00",
@@ -12558,7 +12693,7 @@
      "jour": "2026-11-12"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 2000,
    "liees": []
   },
@@ -14166,6 +14301,18 @@
      "slug": "tunisie",
      "langue": "fr",
      "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T06:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "tunisie",
+     "slug": "tunisie",
+     "langue": "fr",
+     "categorie": "autre",
      "volume": 1000,
      "hausse": null,
      "debut": "2026-12-08T12:20:00",
@@ -14186,7 +14333,7 @@
      "jour": "2026-11-11"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 1000,
    "liees": []
   },
@@ -15536,30 +15683,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-12"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "coupe d'afrique des nations de football 2027",
-   "mot_norm": "coupe d'afrique des nations de football 2027",
-   "slug": "coupe-d-afrique-des-nations-de-football-2027",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "coupe d'afrique des nations de football 2027",
-     "slug": "coupe-d-afrique-des-nations-de-football-2027",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-16T06:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
     }
    ],
    "jours": 1,
@@ -17999,6 +18122,30 @@
    "liees": []
   },
   {
+   "mot": "antequera club de fútbol – villarreal",
+   "mot_norm": "antequera club de futbol - villarreal",
+   "slug": "antequera-club-de-futbol-villarreal",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "antequera club de fútbol – villarreal",
+     "slug": "antequera-club-de-futbol-villarreal",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-15T22:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "ariana",
    "mot_norm": "ariana",
    "slug": "ariana",
@@ -18900,6 +19047,18 @@
      "categorie": "football",
      "volume": 100,
      "hausse": null,
+     "debut": "2026-12-15T21:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    },
+    {
+     "mot": "fc barcelona",
+     "slug": "fc-barcelona",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
      "debut": "2026-12-02T22:10:00",
      "fin": null,
      "liees": [],
@@ -18918,7 +19077,7 @@
      "jour": "2026-11-08"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 200,
    "liees": []
   },
@@ -21041,30 +21200,6 @@
    "liees": []
   },
   {
-   "mot": "antequera club de fútbol – villarreal",
-   "mot_norm": "antequera club de futbol - villarreal",
-   "slug": "antequera-club-de-futbol-villarreal",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "antequera club de fútbol – villarreal",
-     "slug": "antequera-club-de-futbol-villarreal",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T22:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "arsenal",
    "mot_norm": "arsenal",
    "slug": "arsenal",
@@ -21737,30 +21872,6 @@
    "liees": []
   },
   {
-   "mot": "suspect",
-   "mot_norm": "suspect",
-   "slug": "suspect",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "suspect",
-     "slug": "suspect",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-16T06:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "séville – málaga",
    "mot_norm": "seville - malaga",
    "slug": "seville-malaga",
@@ -22018,30 +22129,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-10"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "رحمة حسن",
-   "mot_norm": "رحمه حسن",
-   "slug": "رحمه-حسن",
-   "langue": "ar",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "رحمة حسن",
-     "slug": "رحمه-حسن",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-16T06:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
     }
    ],
    "jours": 1,
