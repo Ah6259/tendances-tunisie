@@ -276,7 +276,7 @@ def accueil(a, v, maj):
     premiere = t.get("premiere_lecture") or ""
     jeune = premiere and (dt.date.fromisoformat(a["jour"]) - dt.date.fromisoformat(premiere[:10])).days < 14
     hero = (f'    <h1>{L("Ce que les Tunisiens cherchent sur Google, aujourd’hui", "ماذا يبحث التونسيون على غوغل اليوم")}</h1>\n'
-            f'    <p class="intro une-ligne">{L("Les recherches en forte hausse en Tunisie, en français et en arabe, mises à jour deux fois par jour.", "عمليات البحث الأكثر صعودًا في تونس، بالعربية والفرنسية، تُحيَّن مرتين في اليوم.")}</p>\n'
+            f'    <p class="intro une-ligne">{L("Les recherches en forte hausse en Tunisie, mises à jour deux fois par jour.", "عمليات البحث الأكثر صعودًا في تونس، تُحيَّن مرتين في اليوم.")}</p>\n'
             f'    <div class="chiffres">'
             f'<a class="chiffre" href="#aujourdhui"><b>{ISO(t["aujourdhui"])}</b><span>{L("tendances aujourd’hui", "اتجاهًا اليوم")}</span></a>'
             f'<a class="chiffre" href="semaine/"><b>{ISO(t["semaine"])}</b><span>{L("cette semaine", "هذا الأسبوع")}</span></a>'

@@ -21,7 +21,7 @@ EN = {
         "Data source: <a href=https://www.google.com/trends rel=noopener target=_blank>Google Trends</a> (Tunisia) — volumes in tiers, orders of magnitude given by Google.",
     # ---- accueil
     "Ce que les Tunisiens cherchent sur Google, aujourd’hui": "What Tunisians are searching on Google, today",
-    "Les recherches en forte hausse en Tunisie, en français et en arabe, mises à jour deux fois par jour.": "The fastest-rising searches in Tunisia, in French and Arabic, updated twice a day.",
+    "Les recherches en forte hausse en Tunisie, mises à jour deux fois par jour.": "The fastest-rising searches in Tunisia, updated twice a day.",   # 16/12/2026 TITRES.COURTS (§ 93)
     "tendances aujourd’hui": "trends today",
     "nouveautés (jamais vues)": "new (never seen before)",
     "mots suivis depuis le début": "words tracked since the start",
