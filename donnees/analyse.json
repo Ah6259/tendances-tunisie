@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-16T09:47:31",
+ "maj": "2026-12-16T18:33:59",
  "jour": "2026-12-16",
  "totaux": {
-  "tendances": 897,
-  "mots_distincts": 673,
-  "aujourdhui": 17,
-  "semaine": 98,
-  "mois": 456,
+  "tendances": 907,
+  "mots_distincts": 681,
+  "aujourdhui": 21,
+  "semaine": 108,
+  "mois": 459,
   "expressions_tapees": 4885,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -24,6 +24,30 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "paris-sg – sundowns",
+   "slug": "paris-sg-sundowns",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-16T16:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "al feiha – al-nassr fc",
+   "slug": "al-feiha-al-nassr-fc",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-16T16:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "real zaragoza vs barcelona",
    "slug": "real-zaragoza-vs-barcelona",
    "langue": "fr",
@@ -36,6 +60,42 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "psg",
+   "slug": "psg",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T16:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "حوالات",
+   "slug": "حوالات",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "كمال الجندوبي",
+   "slug": "كمال-الجندوبي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "politique",
    "slug": "politique",
    "langue": "fr",
@@ -43,30 +103,6 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-15T18:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "rached ghannouchi",
-   "slug": "rached-ghannouchi",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T12:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "slim chiboub",
-   "slug": "slim-chiboub",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T14:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
@@ -108,6 +144,30 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "huile d'olive",
+   "slug": "huile-d-olive",
+   "langue": "fr",
+   "categorie": "commerce",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T15:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "kamel jendoubi",
+   "slug": "kamel-jendoubi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T16:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "man city vs bradford city",
    "slug": "man-city-vs-bradford-city",
    "langue": "fr",
@@ -144,28 +204,16 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "راشد الغنوشي",
-   "slug": "راشد-الغنوشي",
+   "mot": "عدي بلحاج",
+   "slug": "عدي-بلحاج",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-15T13:50:00",
+   "debut": "2026-12-16T17:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "ethan mbappé",
-   "slug": "ethan-mbappe",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T18:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
   },
   {
    "mot": "fc barcelona",
@@ -192,28 +240,28 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "الترجي الرياضي الجرجيسي",
-   "slug": "الترجي-الرياضي-الجرجيسي",
+   "mot": "باريس سان جيرمان",
+   "slug": "باريس-سان-جيرمان",
    "langue": "ar",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-15T17:50:00",
+   "debut": "2026-12-16T18:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
   },
   {
-   "mot": "وزارة العدل",
-   "slug": "وزاره-العدل",
+   "mot": "قيس سعيد",
+   "slug": "قيس-سعيد",
    "langue": "ar",
-   "categorie": "administration",
+   "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-15T09:50:00",
+   "debut": "2026-12-16T14:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
   }
  ],
  "semaine": [
@@ -314,6 +362,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "paris-sg – sundowns",
+   "slug": "paris-sg-sundowns",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-16T16:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "real madrid",
    "slug": "real-madrid",
    "langue": "fr",
@@ -324,6 +384,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
+  },
+  {
+   "mot": "al feiha – al-nassr fc",
+   "slug": "al-feiha-al-nassr-fc",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-16T16:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "classement arsenal – real madrid",
@@ -434,6 +506,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "psg",
+   "slug": "psg",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T16:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "psv eindhoven – atlético madrid",
    "slug": "psv-eindhoven-atletico-madrid",
    "langue": "fr",
@@ -482,6 +566,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "حوالات",
+   "slug": "حوالات",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "ريال مدريد",
    "slug": "ريال-مدريد",
    "langue": "ar",
@@ -504,6 +600,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
+  },
+  {
+   "mot": "كمال الجندوبي",
+   "slug": "كمال-الجندوبي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "ac milan – sunderland",
@@ -902,6 +1010,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "huile d'olive",
+   "slug": "huile-d-olive",
+   "langue": "fr",
+   "categorie": "commerce",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T15:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "investisseur",
    "slug": "investisseur",
    "langue": "fr",
@@ -936,6 +1056,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-14"
+  },
+  {
+   "mot": "kamel jendoubi",
+   "slug": "kamel-jendoubi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T16:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "la liga",
@@ -1116,6 +1248,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-12"
+  },
+  {
+   "mot": "عدي بلحاج",
+   "slug": "عدي-بلحاج",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T17:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "لوموند ديبلوماتيك",
@@ -1358,6 +1502,18 @@
    "jour": "2026-12-11"
   },
   {
+   "mot": "باريس سان جيرمان",
+   "slug": "باريس-سان-جيرمان",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-16T18:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "تونس",
    "slug": "تونس",
    "langue": "ar",
@@ -1380,6 +1536,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-10"
+  },
+  {
+   "mot": "قيس سعيد",
+   "slug": "قيس-سعيد",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-16T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   },
   {
    "mot": "وزارة العدل",
@@ -1408,6 +1576,30 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "paris-sg – sundowns",
+   "slug": "paris-sg-sundowns",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-16T16:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "al feiha – al-nassr fc",
+   "slug": "al-feiha-al-nassr-fc",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-16T16:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "real zaragoza vs barcelona",
    "slug": "real-zaragoza-vs-barcelona",
    "langue": "fr",
@@ -1420,6 +1612,42 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "psg",
+   "slug": "psg",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T16:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "حوالات",
+   "slug": "حوالات",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "كمال الجندوبي",
+   "slug": "كمال-الجندوبي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-16T14:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "politique",
    "slug": "politique",
    "langue": "fr",
@@ -1427,30 +1655,6 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-15T18:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "rached ghannouchi",
-   "slug": "rached-ghannouchi",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T12:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "slim chiboub",
-   "slug": "slim-chiboub",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T14:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
@@ -1492,6 +1696,18 @@
    "jour": "2026-12-15"
   },
   {
+   "mot": "kamel jendoubi",
+   "slug": "kamel-jendoubi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T16:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
    "mot": "man city vs bradford city",
    "slug": "man-city-vs-bradford-city",
    "langue": "fr",
@@ -1504,52 +1720,28 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "راشد الغنوشي",
-   "slug": "راشد-الغنوشي",
+   "mot": "عدي بلحاج",
+   "slug": "عدي-بلحاج",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-15T13:50:00",
+   "debut": "2026-12-16T17:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
   },
   {
-   "mot": "ethan mbappé",
-   "slug": "ethan-mbappe",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T18:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "الترجي الرياضي الجرجيسي",
-   "slug": "الترجي-الرياضي-الجرجيسي",
+   "mot": "باريس سان جيرمان",
+   "slug": "باريس-سان-جيرمان",
    "langue": "ar",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-15T17:50:00",
+   "debut": "2026-12-16T18:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "وزارة العدل",
-   "slug": "وزاره-العدل",
-   "langue": "ar",
-   "categorie": "administration",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T09:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-16"
   }
  ],
  "hausses": [
@@ -1660,6 +1852,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
+  },
+  {
+   "mot": "paris-sg – sundowns",
+   "slug": "paris-sg-sundowns",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 5000,
+   "hausse": null,
+   "debut": "2026-12-16T16:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
   }
  ],
  "retombees": [
@@ -1988,30 +2192,6 @@
    "jour": "2026-12-03"
   },
   {
-   "mot": "موزاييك أف أم",
-   "slug": "موزاييك-اف-ام",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-02T15:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
-   "mot": "2027",
-   "slug": "2027",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-02T13:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
    "mot": "barca vs",
    "slug": "barca-vs",
    "langue": "fr",
@@ -2324,18 +2504,6 @@
    "jour": "2026-12-08"
   },
   {
-   "mot": "blanchiment d'argent",
-   "slug": "blanchiment-d-argent",
-   "langue": "fr",
-   "categorie": "finance",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-02T13:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-02"
-  },
-  {
    "mot": "ca vs",
    "slug": "ca-vs",
    "langue": "fr",
@@ -2382,6 +2550,42 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-08"
+  },
+  {
+   "mot": "classement chelsea – liverpool",
+   "slug": "classement-chelsea-liverpool",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-05T15:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05"
+  },
+  {
+   "mot": "classement manchester city – leeds united",
+   "slug": "classement-manchester-city-leeds-united",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-03T00:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
+  },
+  {
+   "mot": "club deportivo atlético paso – séville",
+   "slug": "club-deportivo-atletico-paso-seville",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-03T19:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-03"
   }
  ],
  "recurrents": [
@@ -2958,6 +3162,19 @@
    "jours": 3
   },
   {
+   "mot": "huile d'olive",
+   "slug": "huile-d-olive",
+   "langue": "fr",
+   "categorie": "commerce",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T15:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16",
+   "jours": 3
+  },
+  {
    "mot": "real madrid club de fútbol",
    "slug": "real-madrid-club-de-futbol",
    "langue": "fr",
@@ -3088,10 +3305,36 @@
   "commerce": {
    "fr": "Commerce et consommation",
    "ar": "التجارة والاستهلاك",
-   "n_semaine": 0,
-   "n_mois": 3,
-   "top": [],
-   "top24": []
+   "n_semaine": 1,
+   "n_mois": 4,
+   "top": [
+    {
+     "mot": "huile d'olive",
+     "slug": "huile-d-olive",
+     "langue": "fr",
+     "categorie": "commerce",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T15:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "top24": [
+    {
+     "mot": "huile d'olive",
+     "slug": "huile-d-olive",
+     "langue": "fr",
+     "categorie": "commerce",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T15:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ]
   },
   "technologie": {
    "fr": "Technologie",
@@ -3167,8 +3410,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 55,
-   "n_mois": 198,
+   "n_semaine": 57,
+   "n_mois": 199,
    "top": [
     {
      "mot": "arsenal – real madrid",
@@ -3267,6 +3510,18 @@
      "jour": "2026-12-09"
     },
     {
+     "mot": "al feiha – al-nassr fc",
+     "slug": "al-feiha-al-nassr-fc",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-16T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "classement arsenal – real madrid",
      "slug": "classement-arsenal-real-madrid",
      "langue": "fr",
@@ -3337,6 +3592,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-12"
+    },
+    {
+     "mot": "psg",
+     "slug": "psg",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T16:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     },
     {
      "mot": "psv eindhoven – atlético madrid",
@@ -3845,6 +4112,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "al feiha – al-nassr fc",
+     "slug": "al-feiha-al-nassr-fc",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-16T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "real zaragoza vs barcelona",
      "slug": "real-zaragoza-vs-barcelona",
      "langue": "fr",
@@ -3855,6 +4134,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
+    },
+    {
+     "mot": "psg",
+     "slug": "psg",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T16:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     },
     {
      "mot": "zamora – betis",
@@ -3927,30 +4218,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
-    },
-    {
-     "mot": "fc barcelona",
-     "slug": "fc-barcelona",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T21:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
-     "mot": "الترجي الرياضي الجرجيسي",
-     "slug": "الترجي-الرياضي-الجرجيسي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T17:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     }
    ]
   },
@@ -4000,7 +4267,7 @@
    "fr": "Météo",
    "ar": "الطقس",
    "n_semaine": 3,
-   "n_mois": 25,
+   "n_mois": 24,
    "top": [
     {
      "mot": "météo demain",
@@ -4085,9 +4352,21 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 32,
-   "n_mois": 184,
+   "n_semaine": 39,
+   "n_mois": 186,
    "top": [
+    {
+     "mot": "paris-sg – sundowns",
+     "slug": "paris-sg-sundowns",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-16T16:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
     {
      "mot": "málaga vs barcelona",
      "slug": "malaga-vs-barcelona",
@@ -4137,6 +4416,18 @@
      "jour": "2026-12-10"
     },
     {
+     "mot": "حوالات",
+     "slug": "حوالات",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "قطاع عام",
      "slug": "قطاع-عام",
      "langue": "ar",
@@ -4147,6 +4438,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-11"
+    },
+    {
+     "mot": "كمال الجندوبي",
+     "slug": "كمال-الجندوبي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     },
     {
      "mot": "espanyol – celta vigo",
@@ -4293,6 +4596,18 @@
      "jour": "2026-12-14"
     },
     {
+     "mot": "kamel jendoubi",
+     "slug": "kamel-jendoubi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T16:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "spotify",
      "slug": "spotify",
      "langue": "fr",
@@ -4339,6 +4654,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
+    },
+    {
+     "mot": "عدي بلحاج",
+     "slug": "عدي-بلحاج",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T17:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     },
     {
      "mot": "لوموند ديبلوماتيك",
@@ -4449,6 +4776,18 @@
      "jour": "2026-12-10"
     },
     {
+     "mot": "باريس سان جيرمان",
+     "slug": "باريس-سان-جيرمان",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-16T18:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "تونس",
      "slug": "تونس",
      "langue": "ar",
@@ -4471,9 +4810,57 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-10"
+    },
+    {
+     "mot": "قيس سعيد",
+     "slug": "قيس-سعيد",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-16T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     }
    ],
    "top24": [
+    {
+     "mot": "paris-sg – sundowns",
+     "slug": "paris-sg-sundowns",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-16T16:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "حوالات",
+     "slug": "حوالات",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "كمال الجندوبي",
+     "slug": "كمال-الجندوبي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
     {
      "mot": "politique",
      "slug": "politique",
@@ -4511,6 +4898,18 @@
      "jour": "2026-12-15"
     },
     {
+     "mot": "kamel jendoubi",
+     "slug": "kamel-jendoubi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T16:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "taxe",
      "slug": "taxe",
      "langue": "fr",
@@ -4545,42 +4944,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
-    },
-    {
-     "mot": "لوموند ديبلوماتيك",
-     "slug": "لوموند-ديبلوماتيك",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-15T08:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
-     "mot": "10",
-     "slug": "10",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T00:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
-     "mot": "fcb",
-     "slug": "fcb",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T21:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     }
    ]
   }
@@ -4589,7 +4952,7 @@
  "historique": {
   "semaines": {
    "2026-12-14": {
-    "n": 30,
+    "n": 40,
     "top": [
      {
       "mot": "real saragosse – barcelone",
@@ -4604,6 +4967,30 @@
       "jour": "2026-12-15"
      },
      {
+      "mot": "paris-sg – sundowns",
+      "slug": "paris-sg-sundowns",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 5000,
+      "hausse": null,
+      "debut": "2026-12-16T16:10:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-16"
+     },
+     {
+      "mot": "al feiha – al-nassr fc",
+      "slug": "al-feiha-al-nassr-fc",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-16T16:40:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-16"
+     },
+     {
       "mot": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
       "langue": "fr",
@@ -4614,6 +5001,42 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-15"
+     },
+     {
+      "mot": "psg",
+      "slug": "psg",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 1000,
+      "hausse": null,
+      "debut": "2026-12-16T16:50:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-16"
+     },
+     {
+      "mot": "حوالات",
+      "slug": "حوالات",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 1000,
+      "hausse": null,
+      "debut": "2026-12-16T14:30:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-16"
+     },
+     {
+      "mot": "كمال الجندوبي",
+      "slug": "كمال-الجندوبي",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 1000,
+      "hausse": null,
+      "debut": "2026-12-16T14:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-16"
      },
      {
       "mot": "espanyol – celta vigo",
@@ -4650,76 +5073,16 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-14"
-     },
-     {
-      "mot": "politique",
-      "slug": "politique",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-15T18:50:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-15"
-     },
-     {
-      "mot": "rached ghannouchi",
-      "slug": "rached-ghannouchi",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-15T12:40:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-15"
-     },
-     {
-      "mot": "salaire",
-      "slug": "salaire",
-      "langue": "fr",
-      "categorie": "emploi",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-15T09:20:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-15"
-     },
-     {
-      "mot": "slim chiboub",
-      "slug": "slim-chiboub",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-15T14:00:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-15"
-     },
-     {
-      "mot": "zamora – betis",
-      "slug": "zamora-betis",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-15T19:10:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-15"
      }
     ],
     "categories": [
      {
       "cle": "autre",
-      "n": 15
+      "n": 22
      },
      {
       "cle": "football",
-      "n": 12
+      "n": 14
      },
      {
       "cle": "meteo",
@@ -4731,6 +5094,10 @@
      },
      {
       "cle": "emploi",
+      "n": 1
+     },
+     {
+      "cle": "commerce",
       "n": 1
      }
     ]
@@ -6185,7 +6552,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 226,
+    "n": 236,
     "top": [
      {
       "mot": "météo",
@@ -6311,11 +6678,11 @@
     "categories": [
      {
       "cle": "football",
-      "n": 109
+      "n": 111
      },
      {
       "cle": "autre",
-      "n": 84
+      "n": 91
      },
      {
       "cle": "meteo",
@@ -6338,12 +6705,12 @@
       "n": 3
      },
      {
-      "cle": "sport",
+      "cle": "commerce",
       "n": 3
      },
      {
-      "cle": "commerce",
-      "n": 2
+      "cle": "sport",
+      "n": 3
      },
      {
       "cle": "emploi",
@@ -11341,6 +11708,30 @@
    "liees": []
   },
   {
+   "mot": "paris-sg – sundowns",
+   "mot_norm": "paris-sg - sundowns",
+   "slug": "paris-sg-sundowns",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "paris-sg – sundowns",
+     "slug": "paris-sg-sundowns",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 5000,
+     "hausse": null,
+     "debut": "2026-12-16T16:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 5000,
+   "liees": []
+  },
+  {
    "mot": "أجر",
    "mot_norm": "اجر",
    "slug": "اجر",
@@ -11520,6 +11911,30 @@
     "مباراة برشلونة",
     "نادي برشلونة"
    ]
+  },
+  {
+   "mot": "al feiha – al-nassr fc",
+   "mot_norm": "al feiha - al-nassr fc",
+   "slug": "al-feiha-al-nassr-fc",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "al feiha – al-nassr fc",
+     "slug": "al-feiha-al-nassr-fc",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-16T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 2000,
+   "liees": []
   },
   {
    "mot": "al-ahli saudi – al-nassr fc",
@@ -12854,30 +13269,6 @@
    "liees": []
   },
   {
-   "mot": "صحراء",
-   "mot_norm": "صحراء",
-   "slug": "صحراء",
-   "langue": "ar",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "صحراء",
-     "slug": "صحراء",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-11-16T12:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 2000,
-   "liees": []
-  },
-  {
    "mot": "كرة القدم",
    "mot_norm": "كره القدم",
    "slug": "كره-القدم",
@@ -14206,6 +14597,30 @@
    "liees": []
   },
   {
+   "mot": "psg",
+   "mot_norm": "psg",
+   "slug": "psg",
+   "langue": "fr",
+   "categorie": "football",
+   "episodes": [
+    {
+     "mot": "psg",
+     "slug": "psg",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T16:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
    "mot": "psv eindhoven – atlético madrid",
    "mot_norm": "psv eindhoven - atletico madrid",
    "slug": "psv-eindhoven-atletico-madrid",
@@ -14762,6 +15177,30 @@
    "liees": []
   },
   {
+   "mot": "حوالات",
+   "mot_norm": "حوالات",
+   "slug": "حوالات",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "حوالات",
+     "slug": "حوالات",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
    "mot": "خالد بن يحيى",
    "mot_norm": "خالد بن يحيي",
    "slug": "خالد-بن-يحيي",
@@ -14899,6 +15338,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-11"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
+   "mot": "كمال الجندوبي",
+   "mot_norm": "كمال الجندوبي",
+   "slug": "كمال-الجندوبي",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "كمال الجندوبي",
+     "slug": "كمال-الجندوبي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     }
    ],
    "jours": 1,
@@ -16582,30 +17045,6 @@
    "liees": []
   },
   {
-   "mot": "ravenna fc ronaldinho",
-   "mot_norm": "ravenna fc ronaldinho",
-   "slug": "ravenna-fc-ronaldinho",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "ravenna fc ronaldinho",
-     "slug": "ravenna-fc-ronaldinho",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-16T14:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "real",
    "mot_norm": "real",
    "slug": "real",
@@ -16911,30 +17350,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-05"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "soudan – sénégal",
-   "mot_norm": "soudan - senegal",
-   "slug": "soudan-senegal",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "soudan – sénégal",
-     "slug": "soudan-senegal",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-16T14:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
     }
    ],
    "jours": 1,
@@ -17951,30 +18366,6 @@
    ],
    "jours": 1,
    "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "abdelmadjid tebboune",
-   "mot_norm": "abdelmadjid tebboune",
-   "slug": "abdelmadjid-tebboune",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "abdelmadjid tebboune",
-     "slug": "abdelmadjid-tebboune",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-16T11:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
    "liees": []
   },
   {
@@ -19202,6 +19593,54 @@
    "liees": []
   },
   {
+   "mot": "huile d'olive",
+   "mot_norm": "huile d'olive",
+   "slug": "huile-d-olive",
+   "langue": "fr",
+   "categorie": "commerce",
+   "episodes": [
+    {
+     "mot": "huile d'olive",
+     "slug": "huile-d-olive",
+     "langue": "fr",
+     "categorie": "commerce",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T15:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "huile d'olive",
+     "slug": "huile-d-olive",
+     "langue": "fr",
+     "categorie": "commerce",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-05T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-05"
+    },
+    {
+     "mot": "huile d'olive",
+     "slug": "huile-d-olive",
+     "langue": "fr",
+     "categorie": "commerce",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-11-09T06:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-09"
+    }
+   ],
+   "jours": 3,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "investisseur",
    "mot_norm": "investisseur",
    "slug": "investisseur",
@@ -19267,6 +19706,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-14"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "kamel jendoubi",
+   "mot_norm": "kamel jendoubi",
+   "slug": "kamel-jendoubi",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "kamel jendoubi",
+     "slug": "kamel-jendoubi",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T16:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     }
    ],
    "jours": 1,
@@ -19592,30 +20055,6 @@
    "liees": []
   },
   {
-   "mot": "raphinha",
-   "mot_norm": "raphinha",
-   "slug": "raphinha",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "raphinha",
-     "slug": "raphinha",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-16T18:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "rayan cherki",
    "mot_norm": "rayan cherki",
    "slug": "rayan-cherki",
@@ -19741,30 +20180,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-30"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "robert pattinson",
-   "mot_norm": "robert pattinson",
-   "slug": "robert-pattinson",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "robert pattinson",
-     "slug": "robert-pattinson",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-16T18:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-16"
     }
    ],
    "jours": 1,
@@ -20636,6 +21051,30 @@
    "liees": []
   },
   {
+   "mot": "عدي بلحاج",
+   "mot_norm": "عدي بلحاج",
+   "slug": "عدي-بلحاج",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "عدي بلحاج",
+     "slug": "عدي-بلحاج",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T17:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "فساد",
    "mot_norm": "فساد",
    "slug": "فساد",
@@ -20671,6 +21110,18 @@
      "slug": "قيس-سعيد",
      "langue": "ar",
      "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-16T14:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "قيس سعيد",
+     "slug": "قيس-سعيد",
+     "langue": "ar",
+     "categorie": "autre",
      "volume": 200,
      "hausse": null,
      "debut": "2026-11-17T14:10:00",
@@ -20679,7 +21130,7 @@
      "jour": "2026-11-17"
     }
    ],
-   "jours": 1,
+   "jours": 2,
    "volume_max": 200,
    "liees": []
   },
@@ -21476,42 +21927,6 @@
    "liees": []
   },
   {
-   "mot": "huile d'olive",
-   "mot_norm": "huile d'olive",
-   "slug": "huile-d-olive",
-   "langue": "fr",
-   "categorie": "commerce",
-   "episodes": [
-    {
-     "mot": "huile d'olive",
-     "slug": "huile-d-olive",
-     "langue": "fr",
-     "categorie": "commerce",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-05T16:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-05"
-    },
-    {
-     "mot": "huile d'olive",
-     "slug": "huile-d-olive",
-     "langue": "fr",
-     "categorie": "commerce",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-09T06:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-09"
-    }
-   ],
-   "jours": 2,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "journalisme sportif",
    "mot_norm": "journalisme sportif",
    "slug": "journalisme-sportif",
@@ -22105,6 +22520,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-11"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "باريس سان جيرمان",
+   "mot_norm": "باريس سان جيرمان",
+   "slug": "باريس-سان-جيرمان",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "باريس سان جيرمان",
+     "slug": "باريس-سان-جيرمان",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-16T18:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
     }
    ],
    "jours": 1,
