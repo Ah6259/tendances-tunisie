@@ -20400,14 +20400,14 @@
    "debut": "2026-12-17T14:20:00",
    "debut_ts": 1797513600,
    "fin": null,
-   "volume": 200,
+   "volume": 500,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "emploi",
    "vu_premier": "2026-12-17T14:44:27",
-   "vu_dernier": "2026-12-17T14:44:27",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20492,7 +20492,187 @@
    "sources": [
     "rss"
    ]
+  },
+  "ثلج|499317": {
+   "mot": "ثلج",
+   "mot_norm": "ثلج",
+   "langue": "ar",
+   "debut": "2026-12-17T22:30:00",
+   "debut_ts": 1797543000,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "ريال مدريد|499316": {
+   "mot": "ريال مدريد",
+   "mot_norm": "ريال مدريد",
+   "langue": "ar",
+   "debut": "2026-12-17T21:30:00",
+   "debut_ts": 1797539400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "coupe du roi|499316": {
+   "mot": "coupe du roi",
+   "mot_norm": "coupe du roi",
+   "langue": "fr",
+   "debut": "2026-12-17T21:10:00",
+   "debut_ts": 1797538200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "real avila vs real madrid|499315": {
+   "mot": "real ávila vs real madrid",
+   "mot_norm": "real avila vs real madrid",
+   "langue": "fr",
+   "debut": "2026-12-17T20:40:00",
+   "debut_ts": 1797536400,
+   "fin": null,
+   "volume": 5000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "real avila cf - real madrid|499315": {
+   "mot": "real ávila cf – real madrid",
+   "mot_norm": "real avila cf - real madrid",
+   "langue": "fr",
+   "debut": "2026-12-17T20:10:00",
+   "debut_ts": 1797534600,
+   "fin": null,
+   "volume": 10000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "محكمه|499314": {
+   "mot": "محكمة",
+   "mot_norm": "محكمه",
+   "langue": "ar",
+   "debut": "2026-12-17T19:40:00",
+   "debut_ts": 1797532800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "administration",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الرابطه التونسيه المحترفه الاولي|499312": {
+   "mot": "الرابطة التونسية المحترفة الأولى",
+   "mot_norm": "الرابطه التونسيه المحترفه الاولي",
+   "langue": "ar",
+   "debut": "2026-12-17T17:40:00",
+   "debut_ts": 1797525600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "visa|499312": {
+   "mot": "visa",
+   "mot_norm": "visa",
+   "langue": "fr",
+   "debut": "2026-12-17T17:30:00",
+   "debut_ts": 1797525000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "tourisme",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "tunisair|499310": {
+   "mot": "tunisair",
+   "mot_norm": "tunisair",
+   "langue": "fr",
+   "debut": "2026-12-17T15:30:00",
+   "debut_ts": 1797517800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "tourisme",
+   "vu_premier": "2026-12-17T23:26:08",
+   "vu_dernier": "2026-12-17T23:26:08",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-17T14:44:27"
+ "maj": "2026-12-17T23:26:08"
 }
