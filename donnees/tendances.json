@@ -20226,8 +20226,8 @@
    "codes": [],
    "categorie": "meteo",
    "vu_premier": "2026-12-17T01:34:53",
-   "vu_dernier": "2026-12-17T01:34:53",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20246,8 +20246,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-17T01:34:53",
-   "vu_dernier": "2026-12-17T01:34:53",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20266,8 +20266,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-17T01:34:53",
-   "vu_dernier": "2026-12-17T01:34:53",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20286,8 +20286,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-17T01:34:53",
-   "vu_dernier": "2026-12-17T01:34:53",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20306,8 +20306,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-17T01:34:53",
-   "vu_dernier": "2026-12-17T01:34:53",
-   "releves": 1,
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20392,7 +20392,107 @@
    "sources": [
     "rss"
    ]
+  },
+  "الاتحاد العام التونسي للشغل|499309": {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "mot_norm": "الاتحاد العام التونسي للشغل",
+   "langue": "ar",
+   "debut": "2026-12-17T14:20:00",
+   "debut_ts": 1797513600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "emploi",
+   "vu_premier": "2026-12-17T14:44:27",
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "محام|499306": {
+   "mot": "محام",
+   "mot_norm": "محام",
+   "langue": "ar",
+   "debut": "2026-12-17T11:50:00",
+   "debut_ts": 1797504600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-17T14:44:27",
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "prisonnier politique|499301": {
+   "mot": "prisonnier politique",
+   "mot_norm": "prisonnier politique",
+   "langue": "fr",
+   "debut": "2026-12-17T06:50:00",
+   "debut_ts": 1797486600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-17T14:44:27",
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "taekwondo|499301": {
+   "mot": "taekwondo",
+   "mot_norm": "taekwondo",
+   "langue": "fr",
+   "debut": "2026-12-17T06:10:00",
+   "debut_ts": 1797484200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-17T14:44:27",
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "10|499294": {
+   "mot": "10",
+   "mot_norm": "10",
+   "langue": "fr",
+   "debut": "2026-12-16T23:50:00",
+   "debut_ts": 1797461400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-17T14:44:27",
+   "vu_dernier": "2026-12-17T14:44:27",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-17T01:34:53"
+ "maj": "2026-12-17T14:44:27"
 }
