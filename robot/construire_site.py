@@ -27,8 +27,8 @@ LANGUES = ["fr", "ar", "en"]      # 03/11/2026 : + anglais (demande d'Ahmed « t
 COMPTEUR = "https://prix-eaux-tunisie.goatcounter.com"
 FORMSPREE = "https://formspree.io"
 TRENDS = "https://trends.google.com/trending?geo=TN"
-CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-       f"font-src 'self' https://fonts.gstatic.com; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE}; "
+CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; "
+       f"font-src 'self'; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE}; "
        f"form-action 'self' {FORMSPREE}; frame-src 'none'; object-src 'none'; base-uri 'self'")
 E = lambda t: html.escape(str(t if t is not None else ""), quote=True)
 ISO = lambda t: "⁦" + str(t) + "⁩"
@@ -72,6 +72,50 @@ def version(*fichiers):
     return h.hexdigest()[:8]
 
 
+# ---- clicvia-ds (§ 91, lot 2 du 17/12/2026) : design system COMMUN de tous les sites Clicvia (outils communs/design-system/ de
+# projets-ahmed, copié TEL QUEL dans assets/clicvia-ds/ par synchroniser.py, jamais modifié ici). Police hébergée dans le site
+# (plus de Google Fonts : page + CSP font-src 'self'), module chargé AVANT style.css (même ?v=), <html class="ds">, pied signé Clicvia.
+# Une page arabe précharge Noto Kufi Arabic au lieu de Figtree.
+def tete_ds(racine, v, police="figtree-latin"):
+    return (f'<!-- clicvia-ds (§ 91) : design system commun de tous les sites Clicvia, police hébergée dans le site -->\n'
+            f'<link rel="preload" href="{racine}assets/clicvia-ds/fonts/{police}.woff2" as="font" type="font/woff2" crossorigin>\n'
+            f'<link rel="stylesheet" href="{racine}assets/clicvia-ds/clicvia-ds.css?v={v}">')
+
+
+def brancher_ds(h):
+    """Page DÉJÀ sur le disque (ancienne page jamais refaite) : même en-tête clicvia-ds que les pages du jour (idempotent)."""
+    m = re.search(r'<link rel="stylesheet" href="([^"]*)assets/style\.css\?v=([0-9a-f]+)">', h)
+    if not m:
+        return h
+    if "clicvia-ds.css" not in h:
+        t = tete_ds(m.group(1), m.group(2), "noto-kufi-arabic" if re.search(r'<html lang="ar"', h) else "figtree-latin")
+        h = h.replace(m.group(0), t + "\n" + m.group(0), 1)
+    h = re.sub(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">(<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin>)?\n?', "", h)
+    h = re.sub(r'<link href="https://fonts\.googleapis\.com/css2[^"]*" rel="stylesheet">\n?', "", h)
+    h = h.replace(" https://fonts.googleapis.com", "").replace(" https://fonts.gstatic.com", "")
+    h = re.sub(r"<html ([^>]*)>", lambda x: x.group(0) if 'class="ds"' in x.group(1) else f'<html {x.group(1)} class="ds">', h, count=1)
+    if 'name="color-scheme"' not in h:
+        h = re.sub(r'<meta name="theme-color" content="(#[0-9A-Fa-f]{6})">',
+                   lambda x: f'<meta name="color-scheme" content="light dark">\n<meta name="theme-color" content="{x.group(1)}" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0A111A" media="(prefers-color-scheme: dark)">', h, count=1)
+    return h.replace('<footer id="pied">', '<footer id="pied" class="ds-pied">', 1)
+
+
+def brancher_ds_disque(racine):
+    """Toutes les pages du disque (anciennes pages comprises) : clicvia-ds. Renvoie le nombre de pages changées."""
+    n = 0
+    for dossier, sous, fichiers in os.walk(racine):
+        sous[:] = [x for x in sous if x not in ("node_modules", ".git", "donnees", "tools", "robot")]
+        for f in fichiers:
+            if f.endswith(".html"):
+                c = os.path.join(dossier, f)
+                h0 = open(c, encoding="utf-8").read()
+                h = brancher_ds(h0)
+                if h != h0:
+                    open(c, "w", encoding="utf-8", newline="\n").write(h)
+                    n += 1
+    return n
+
+
 # ---------------------------------------------------------------- gabarit
 def page(chemin, titre, description, hero, contenu, v, maj, titre_ar="", desc_ar="", jsonld="", og_type="website", indexer=True, categorie="",
          titre_en="", desc_en=""):
@@ -79,7 +123,7 @@ def page(chemin, titre, description, hero, contenu, v, maj, titre_ar="", desc_ar
     canon = URL_SITE + chemin
     hreflang = PL.liens_hreflang(URL_SITE, chemin, LANGUES, defaut="fr")
     return f"""<!doctype html>
-<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-fixe data-chemin="{chemin}">
+<html lang="fr" dir="ltr" translate="no" data-racine="{racine}" data-fixe data-chemin="{chemin}" class="ds">
 <head>
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
@@ -97,7 +141,8 @@ def page(chemin, titre, description, hero, contenu, v, maj, titre_ar="", desc_ar
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tendances Tunisie">
 <link rel="manifest" href="{racine}manifest.webmanifest">
-<meta name="theme-color" content="#5B21B6">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#5B21B6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0A111A" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="{E(titre.split(' | ')[0])}">
 <meta property="og:description" content="{E(description)}">
 <meta property="og:url" content="{canon}">
@@ -106,8 +151,7 @@ def page(chemin, titre, description, hero, contenu, v, maj, titre_ar="", desc_ar
 <meta property="og:type" content="{og_type}">
 <meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="ar_AR"><meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700;800&display=swap" rel="stylesheet">
+{tete_ds(racine, v)}
 <link rel="stylesheet" href="{racine}assets/style.css?v={v}">
 {jsonld}<script src="{racine}assets/page.js?v={v}"></script>
 <script src="{racine}assets/app.js?v={v}"></script>
@@ -124,7 +168,7 @@ def page(chemin, titre, description, hero, contenu, v, maj, titre_ar="", desc_ar
 <main class="wrap chevauche">
 {contenu}
 </main>
-<footer id="pied"><div class="wrap"><p>Source des données : <a href="https://www.google.com/trends" rel="noopener">Google Trends</a> (tendances de recherche en Tunisie) et suggestions de recherche Google · Site indépendant, non officiel · © 2026 Tendances de recherche en Tunisie — tous droits réservés.</p></div></footer>
+<footer id="pied" class="ds-pied"><div class="wrap"><p>Source des données : <a href="https://www.google.com/trends" rel="noopener">Google Trends</a> (tendances de recherche en Tunisie) et suggestions de recherche Google · Site indépendant, non officiel · © 2026 Tendances de recherche en Tunisie — tous droits réservés.</p></div></footer>
 <script data-goatcounter="{COMPTEUR}/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -609,7 +653,7 @@ def main():
     memoire = C.lire_json(os.path.join(C.DONNEES, "tendances.json"))
     if not a or not memoire:
         sys.exit("ÉCHEC : donnees/analyse.json ou tendances.json absent (lancer collecte.py puis analyse.py)")
-    v = version("assets/style.css", "assets/page.js", "assets/app.js", "assets/avis.js", "robot/construire_site.py")
+    v = version("assets/clicvia-ds/clicvia-ds.css", "assets/style.css", "assets/page.js", "assets/app.js", "assets/avis.js", "robot/construire_site.py")
     maj = a["maj"][:10]
     slugs = {pm["mot_norm"]: pm["slug"] for pm in a["pages_mots"]}
     global SLUGS_PAGES
@@ -645,7 +689,10 @@ def main():
             desc_l = re.search(r'data-desc-' + l + '="([^"]*)"', h).group(1)
             h_l, manque = PL.variante(h, URL_SITE, chemin, l, LANGUES, trad, meta=(html.unescape(titre_l), html.unescape(desc_l), None))
             manques += manque
+            if l == "ar":   # clicvia-ds (§ 91) : la page arabe précharge Noto Kufi Arabic
+                h_l = h_l.replace('fonts/figtree-latin.woff2" as="font"', 'fonts/noto-kufi-arabic.woff2" as="font"', 1)
             ecrire(l + "/" + chemin + "index.html", h_l)
+    brancher_ds_disque(RACINE)   # clicvia-ds (§ 91) : anciennes pages du disque comprises
     # sitemap (lastmod VRAI : date des données pour les pages vivantes, date du dernier épisode pour un mot) ;
     # une page de mot maigre (noindex, plan Google B.1 du 25/11/2026) n'y est jamais
     # PLAN DU SITE RÉDUIT (VIS.3 point 2, 27/11/2026 ; « fais l'ordre 3 → 1 → 2 → 4 » d'Ahmed ; règle commune § 72) : Google n'avait pris

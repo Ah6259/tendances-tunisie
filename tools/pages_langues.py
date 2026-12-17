@@ -342,9 +342,9 @@ AUTRES = {"fr": {"ar": "Cette page en arabe", "en": "Cette page en anglais"},
 def langue_servie(page, base, chemin, l, langues):
     """Pose content-language et les liens visibles vers les autres langues (adresses exactes, celles des <link hreflang>)."""
     page = re.sub(r'<meta http-equiv="content-language" content="[^"]*">\n?', "", page)
-    if '<meta charset="utf-8">' not in page or '<footer id="pied">' not in page:
+    if '<meta charset="utf-8">' not in page or '<footer id="pied"' not in page:
         raise SystemExit(f"{chemin or 'accueil'} ({l}) : <meta charset> ou <footer id=\"pied\"> manquant (LANGUES.LIENS)")
     page = page.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<meta http-equiv="content-language" content="{l}">', 1)
     liens = " · ".join(f'<a href="{adresse(base, chemin, x)}" hreflang="{x}" rel="alternate">{AUTRES[l][x]}</a>' for x in LANGUES if x in langues and x != l)
     page = re.sub(r'<p class="autre-langue wrap">.*?</p>\n', "", page)
-    return page.replace('<footer id="pied">', f'<p class="autre-langue wrap">{liens}</p>\n<footer id="pied">', 1)
+    return page.replace('<footer id="pied"', f'<p class="autre-langue wrap">{liens}</p>\n<footer id="pied"', 1)
