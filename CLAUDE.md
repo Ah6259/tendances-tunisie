@@ -123,3 +123,8 @@ Adresse : https://tendances.clicvia.com/ (sous-domaine Cloudflare d'Ahmed, CNAME
   des pages de mots raccourcis (la date de la dernière poussée d'un mot vient en premier) ; page vidéo sans ces liens (tools/page_video.py).
 - Test « LANGUES.LIENS » de tools/test_site.mjs (toutes les pages FR/AR/EN + plan avec xhtml:link + style), vérifié par 2 sabotages (liens retirés,
   titres à 75). Contrôle commun : `python "outils visibilite/liens_langues.py" tendances --pages 4` (projets-ahmed).
+
+## 17/12/2026 — FILTRES.UTILES (défaut vu par le contrôle complet sur ar/opportunites/)
+- La liste « الفئة » ne faisait rien : la liste des opportunités de la semaine était VIDE, le filtre restait affiché. Réparé dans le générateur :
+  `zone_filtre()` de robot/construire_site.py = pas de filtre sur une liste vide, et le filtre ne propose que les catégories présentes dans
+  la liste (avant : 17 catégories, la plupart sans ligne). Test « FILTRES.UTILES » de tools/test_site.mjs (FR/AR/EN), vérifié par sabotage.

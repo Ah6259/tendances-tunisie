@@ -186,14 +186,22 @@ def liste(items, racine, ident, limite=10, opp=False, vide_fr="Rien pour le mome
             + f'<p class="liste-vide" hidden>{L("Aucune tendance ne correspond.", "لا توجد نتيجة مطابقة.")}</p>')
 
 
-def filtres(racine, avec_cat=True):
+def zone_filtre(items, racine, ident, avec_cat=True, **kw):
+    """Liste + ses filtres (17/12/2026, défaut vu par le contrôle complet : sur une liste vide, la liste « Catégorie » ne faisait
+    rien). Liste vide = pas de filtres ; liste pleine = seulement les catégories présentes dans la liste."""
+    cats = {x.get("categorie") for x in items} if items else set()
+    f = filtres(racine, avec_cat=avec_cat and len(cats) > 1, cats=cats) if items else ""
+    return f'<div data-zone-filtre>{f}{liste(items, racine, ident, **kw)}</div>'
+
+
+def filtres(racine, avec_cat=True, cats=None):
     """Un sélecteur et un champ PAR LANGUE (data-l : la page arabe et la page anglaise ne gardent que les leurs ; sur la page
     française, app.js prend le premier = français, les autres sont cachés par le style)."""
     out = []
     for l, toutes, chercher, cat_lib in (("fr", "Toutes les catégories", "Chercher un mot", "Catégorie"), ("ar", "كل الفئات", "ابحث عن كلمة", "الفئة"),
                                          ("en", "All categories", "Search a word", "Category")):
         if avec_cat:
-            opts = "".join(f'<option value="{c}">{E(K.EN[c] if l == "en" else ar if l == "ar" else fr)}</option>' for c, fr, ar in K.CATEGORIES)
+            opts = "".join(f'<option value="{c}">{E(K.EN[c] if l == "en" else ar if l == "ar" else fr)}</option>' for c, fr, ar in K.CATEGORIES if cats is None or c in cats)
             out.append(f'<select data-l="{l}" data-filtre-cat aria-label="{cat_lib}"><option value="">{toutes}</option>{opts}</select>')
         out.append(f'<input data-l="{l}" type="search" data-recherche placeholder="{chercher}" aria-label="{chercher}">')
     return f'<div class="filtres">{"".join(out)}<span class="compte" data-compte></span></div>'
@@ -342,7 +350,7 @@ def page_semaine(a, v, maj):
                        f"{a['totaux']['semaine']} recherches en hausse sur 7 jours, à filtrer par catégorie ou par mot.", f"{a['totaux']['semaine']} عملية بحث صاعدة خلال 7 أيام، يمكن تصفيتها حسب الفئة أو الكلمة.",
                        intro_en=f"{a['totaux']['semaine']} rising searches over 7 days, filter by category or by word.")
     corps = carte("Les 7 derniers jours", "الأيام السبعة الأخيرة",
-                  f'<div data-zone-filtre>{filtres(r)}{liste(a["semaine"], r, "semaine", limite=25)}</div>' + source_bloc(),
+                  zone_filtre(a["semaine"], r, "semaine", limite=25) + source_bloc(),
                   sous_fr="Triées par volume puis par progression. Un mot peut apparaître plusieurs fois s’il est reparti à la hausse un autre jour.",
                   sous_ar="مرتبة حسب الحجم ثم نسبة الصعود. قد تتكرر الكلمة إن عادت للصعود في يوم آخر.")
     return page("semaine/", "Tendances de recherche de la semaine en Tunisie | " + NOM["fr"], f"Les {a['totaux']['semaine']} recherches Google en forte hausse en Tunisie ces 7 derniers jours, par catégorie, avec volume et progression.",
@@ -359,7 +367,7 @@ def page_categorie(a, cle, v, maj):
     hero = hero_simple(r, fr, ar, f"{fr} : les recherches qui montent en Tunisie", f"{ar}: عمليات البحث الصاعدة في تونس",
                        f"{d['n_semaine']} tendances cette semaine, {d['n_mois']} ce mois-ci.", f"{d['n_semaine']} اتجاهًا هذا الأسبوع، {d['n_mois']} هذا الشهر.",
                        fil_en=en, h1_en=f"{en}: rising searches in Tunisia", intro_en=f"{d['n_semaine']} trends this week, {d['n_mois']} this month.")
-    corps = carte("Cette semaine", "هذا الأسبوع", f'<div data-zone-filtre>{filtres(r, avec_cat=False)}{liste(d["top"], r, "cat-semaine", limite=15, vide_fr="Aucune tendance dans cette catégorie cette semaine.", vide_ar="لا اتجاه في هذه الفئة هذا الأسبوع.")}</div>')
+    corps = carte("Cette semaine", "هذا الأسبوع", zone_filtre(d["top"], r, "cat-semaine", avec_cat=False, limite=15, vide_fr="Aucune tendance dans cette catégorie cette semaine.", vide_ar="لا اتجاه في هذه الفئة هذا الأسبوع."))
     if mots:
         corps += carte("Ce que les gens tapent dans cette catégorie", "ما يكتبه الناس في هذه الفئة",
                        '<div class="etiquettes">' + "".join(f'<span dir="{"rtl" if m["langue"] == "ar" else "ltr"}">{E(m["mot"])}</span>' for m in mots[:40]) + '</div>'
@@ -377,7 +385,7 @@ def page_opportunites(a, v, maj):
     hero = hero_simple(r, "Opportunités", "الفرص", "Opportunités commerciales repérées dans les recherches", "فرص تجارية مرصودة في عمليات البحث",
                        "Ce que les Tunisiens commencent à chercher, et qui peut devenir un produit, un service ou un site.", "ما بدأ التونسيون يبحثون عنه، وقد يصبح منتجًا أو خدمة أو موقعًا.")
     expl = (f'<div class="explication">{L("<b>Comment on les repère :</b> une recherche en hausse dans un secteur utile (immobilier, automobile, emploi, éducation, tourisme, santé, commerce, technologie, énergie, argent) <b>et</b> une intention (prix, acheter, louer, كراء, شراء, formation…) ou un gros volume. Ce sont des signaux, pas des certitudes : vérifiez toujours sur le terrain.", "<b>كيف نرصدها:</b> بحث صاعد في قطاع مفيد (عقارات، سيارات، شغل، تعليم، سياحة، صحة، تجارة، تكنولوجيا، طاقة، مال) <b>مع</b> نية (سعر، شراء، كراء، تكوين…) أو حجم كبير. هذه إشارات لا يقين: تثبّت دائمًا على أرض الواقع.")}</div>')
-    corps = carte("Cette semaine", "هذا الأسبوع", expl + f'<div data-zone-filtre>{filtres(r)}{liste(a["opportunites"], r, "opportunites", limite=15, opp=True, vide_fr="Pas d’opportunité repérée cette semaine : les listes se remplissent avec le temps.", vide_ar="لم تُرصد فرصة هذا الأسبوع: تمتلئ القوائم مع الوقت.")}</div>')
+    corps = carte("Cette semaine", "هذا الأسبوع", expl + zone_filtre(a["opportunites"], r, "opportunites", limite=15, opp=True, vide_fr="Pas d’opportunité repérée cette semaine : les listes se remplissent avec le temps.", vide_ar="لم تُرصد فرصة هذا الأسبوع: تمتلئ القوائم مع الوقت."))
     corps += carte("Idées de sites et de services", "أفكار مواقع وخدمات",
                    f'<p>{L("Un mot qui revient plusieurs semaines de suite dans « Opportunités » mérite une page dédiée sur un site, une offre ou une formation. Les mots tapés par catégorie (page « Mots tapés ») donnent les expressions exactes à employer.", "الكلمة التي تتكرر عدة أسابيع في «الفرص» تستحق صفحة خاصة في موقع أو عرضًا أو تكوينًا. صفحة «الكلمات المكتوبة» تعطي العبارات الدقيقة التي يجب استعمالها.")}</p>'
                    f'<p><a class="btn-second" href="{r}mots-tapes/">{L("Voir les mots tapés →", "عرض الكلمات المكتوبة ←")}</a></p>') + source_bloc()

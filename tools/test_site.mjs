@@ -83,7 +83,7 @@ const acc = lire("index.html");
 check("accueil : 4 cases de chiffres, toutes CLIQUABLES (01/11/2026, Ahmed) vers aujourd'hui, semaine, nouveautés, historique", (acc.match(/<a class="chiffre" href="/g) || []).length === 4 && ["#aujourdhui", "semaine/", "#nouveautes", "historique/"].every(h => acc.includes(`<a class="chiffre" href="${h}"`)));
 check("barre Masquer : 5 catégories masquables dont la météo, en 3 langues", lire("assets/app.js").includes('["meteo", "🌦️", "Météo", "الطقس", "Weather"]'));
 check("accueil anglais : titre, h1 et barre de filtres en anglais, sélecteur de catégories en anglais seulement", (() => { const e = lire("en/index.html"), s = lire("en/semaine/index.html");
-  return e.includes("What Tunisians are searching on Google") && s.includes('<select data-l="en"') && !s.includes('<select data-l="fr"') && s.includes("<option value=\"immobilier\">Real estate</option>"); })());
+  return e.includes("What Tunisians are searching on Google") && s.includes('<select data-l="en"') && !s.includes('<select data-l="fr"') && s.includes('<option value="">All categories</option>'); })());
 check("accueil : listes Aujourd'hui, Nouveautés, Hausses, Opportunités (aperçu), Qui redescend / revient", ["aujourdhui", "nouveautes", "hausses", "opportunites-apercu", "retombees", "recurrents"].every(i => acc.includes(`id="${i}"`)));
 check("accueil : grille des 17 catégories, chacune vers sa page", CATS.every(c => acc.includes(`href="categorie/${c}/"`)) && acc.includes('id="categories"'));
 check("accueil : chaque ligne = mot (lien vers sa page), catégorie, nombres ; limite de 10 lignes", /<li class="tendance" data-cat="[a-z]+" data-mot="[^"]+"><span class="rang">1<\/span><span class="mot" dir="(ltr|rtl)"><a href="mot\/[^"]+\/">/.test(acc) && acc.includes('data-limite="10"'));
@@ -102,7 +102,7 @@ check("accueil : site tout neuf expliqué OU plus de 14 jours de relevés", acc.
 // ---- 4. pages spéciales
 const sem = lire("semaine/index.html");
 check("semaine : filtre catégorie + recherche + compte + liste limitée", sem.includes("data-filtre-cat") && sem.includes("data-recherche") && sem.includes("data-compte") && sem.includes('id="semaine"'));
-check("semaine : les 17 catégories dans le filtre", CATS.every(c => sem.includes(`<option value="${c}">`)));
+check("semaine : le filtre propose chaque catégorie présente dans la liste de la semaine (17/12 : seulement elles)", [...new Set(A.semaine.map(x => x.categorie))].every(c => sem.includes(`<option value="${c}">`)));
 const opp = lire("opportunites/index.html");
 check("opportunités : méthode expliquée + liste (ou texte « pas d'opportunité ») + lien mots tapés", opp.includes("Comment on les repère") && (opp.includes('id="opportunites"') || opp.includes("Pas d’opportunité")) && opp.includes('href="../mots-tapes/"'));
 const mt = lire("mots-tapes/index.html");
@@ -226,7 +226,7 @@ if (JSDOM) {
   check("jsdom : liens « Confidentialité » et « Conditions d'utilisation » dans le pied de chaque sorte de page, dans sa langue" + (sansLiens.length ? " — manque : " + sansLiens.join(", ") : ""), sansLiens.length === 0);
   const wes = await ouvrir("en/semaine/index.html");
   check("jsdom : page anglaise de la semaine : le filtre de catégories est celui en anglais, compteur en anglais", wes.document.querySelectorAll("[data-filtre-cat]").length === 1
-    && wes.document.querySelector("[data-filtre-cat] option[value=immobilier]").textContent === "Real estate" && /\d+ results?/.test(wes.document.querySelector("[data-compte]").textContent));
+    && wes.document.querySelector('[data-filtre-cat] option[value=""]').textContent === "All categories" && /\d+ results?/.test(wes.document.querySelector("[data-compte]").textContent));
   const ws = await ouvrir("semaine/index.html");
   const sel = ws.document.querySelector("[data-filtre-cat]");
   sel.value = "sport"; sel.dispatchEvent(new ws.window.Event("change"));
@@ -300,6 +300,23 @@ if (JSDOM) {
   check("LANGUES.LIENS : plan du site avec xmlns:xhtml et, dans chaque <url>, xhtml:link fr/ar/en/x-default", plan.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"') && urls.length > 0
     && urls.every(u => ["fr", "ar", "en", "x-default"].every(x => u.includes(`<xhtml:link rel="alternate" hreflang="${x}" href="`))));
   check("LANGUES.LIENS : style du lien vers les autres langues (cible >= 44 px)", /\.autre-langue a\{[^}]*min-height:44px/.test(lire("assets/style.css")));
+}
+
+// FILTRES.UTILES (17/12/2026, défaut vu par le contrôle complet sur ar/opportunites/ : la liste « الفئة » ne faisait rien, la liste était
+// vide) : sur toutes les pages FR/AR/EN, un filtre n'apparaît qu'au-dessus d'une liste pleine, et chaque catégorie proposée y a au moins une ligne.
+{ const fautes = [];
+  for (const p of pages) for (const l of ["", "ar/", "en/"]) {
+    const f = l + p + "index.html"; if (!existsSync(join(root, f))) continue;
+    for (const z of lire(f).split("<div data-zone-filtre>").slice(1)) {
+      const zone = z.slice(0, z.indexOf("</section>"));
+      const lis = [...zone.matchAll(/<li[^>]*data-cat="([a-z]+)"/g)].map(m => m[1]);
+      if (zone.includes('class="filtres"') && !lis.length) fautes.push(f + " : filtre sur une liste vide");
+      const sel = zone.match(/<select[^>]*data-filtre-cat[^>]*>([\s\S]*?)<\/select>/);
+      if (sel) for (const [, v] of sel[1].matchAll(/<option value="([a-z]+)">/g)) if (!lis.includes(v)) fautes.push(`${f} : catégorie « ${v} » sans ligne`);
+    }
+  }
+  check("FILTRES.UTILES : filtres seulement sur une liste pleine, chaque catégorie proposée a au moins une ligne"
+    + (fautes.length ? ` — ${fautes.length} faute(s) : ${fautes.slice(0, 5).join(" ; ")}` : ""), fautes.length === 0);
 }
 
 console.log(`${ok} vérifications réussies, ${ko} échec(s)`);
