@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-17T01:35:03",
+ "maj": "2026-12-17T14:44:36",
  "jour": "2026-12-17",
  "totaux": {
-  "tendances": 916,
-  "mots_distincts": 688,
+  "tendances": 921,
+  "mots_distincts": 692,
   "aujourdhui": 21,
-  "semaine": 105,
-  "mois": 465,
+  "semaine": 107,
+  "mois": 467,
   "expressions_tapees": 4885,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -96,30 +96,6 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "حوالات",
-   "slug": "حوالات",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-16T14:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-16"
-  },
-  {
-   "mot": "كمال الجندوبي",
-   "slug": "كمال-الجندوبي",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-16T14:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-16"
-  },
-  {
    "mot": "al-fayha vs al-nassr",
    "slug": "al-fayha-vs-al-nassr",
    "langue": "fr",
@@ -127,6 +103,18 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-16T17:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-16"
+  },
+  {
+   "mot": "10",
+   "slug": "10",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-16T23:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
@@ -180,16 +168,40 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "tunisie",
-   "slug": "tunisie",
+   "mot": "prisonnier politique",
+   "slug": "prisonnier-politique",
    "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-16T06:10:00",
+   "debut": "2026-12-17T06:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-16"
+   "jour": "2026-12-17"
+  },
+  {
+   "mot": "taekwondo",
+   "slug": "taekwondo",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T06:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
+  },
+  {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "slug": "الاتحاد-العام-التونسي-للشغل",
+   "langue": "ar",
+   "categorie": "emploi",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T14:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
   },
   {
    "mot": "الطقس غدًا",
@@ -199,18 +211,6 @@
    "volume": 200,
    "hausse": null,
    "debut": "2026-12-16T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-16"
-  },
-  {
-   "mot": "النادي الإفريقي",
-   "slug": "النادي-الافريقي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-16T06:30:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
@@ -252,16 +252,16 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "قيس سعيد",
-   "slug": "قيس-سعيد",
+   "mot": "محام",
+   "slug": "محام",
    "langue": "ar",
    "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-16T14:00:00",
+   "debut": "2026-12-17T11:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-16"
+   "jour": "2026-12-17"
   }
  ],
  "semaine": [
@@ -878,16 +878,16 @@
    "jour": "2026-12-11"
   },
   {
-   "mot": "مالية",
-   "slug": "ماليه",
-   "langue": "ar",
+   "mot": "10",
+   "slug": "10",
+   "langue": "fr",
    "categorie": "autre",
-   "volume": 500,
+   "volume": 200,
    "hausse": null,
-   "debut": "2026-12-10T06:20:00",
+   "debut": "2026-12-16T23:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-10"
+   "jour": "2026-12-16"
   },
   {
    "mot": "abir moussi",
@@ -1094,6 +1094,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "prisonnier politique",
+   "slug": "prisonnier-politique",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T06:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
+  },
+  {
    "mot": "real sociedad – sport clube união torreense",
    "slug": "real-sociedad-sport-clube-uniao-torreense",
    "langue": "fr",
@@ -1116,6 +1128,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
+  },
+  {
+   "mot": "taekwondo",
+   "slug": "taekwondo",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T06:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
   },
   {
    "mot": "taxe",
@@ -1152,6 +1176,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
+  },
+  {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "slug": "الاتحاد-العام-التونسي-للشغل",
+   "langue": "ar",
+   "categorie": "emploi",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T14:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
   },
   {
    "mot": "الطقس غدًا",
@@ -1466,18 +1502,6 @@
    "jour": "2026-12-15"
   },
   {
-   "mot": "الفجر",
-   "slug": "الفجر",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-10T05:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-10"
-  },
-  {
    "mot": "النادي الرياضي البنزرتي",
    "slug": "النادي-الرياضي-البنزرتي",
    "langue": "ar",
@@ -1490,18 +1514,6 @@
    "jour": "2026-12-11"
   },
   {
-   "mot": "تونس",
-   "slug": "تونس",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-10T06:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-10"
-  },
-  {
    "mot": "قيس سعيد",
    "slug": "قيس-سعيد",
    "langue": "ar",
@@ -1512,6 +1524,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
+  },
+  {
+   "mot": "محام",
+   "slug": "محام",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-17T11:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
   },
   {
    "mot": "وزارة العدل",
@@ -1600,30 +1624,6 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "حوالات",
-   "slug": "حوالات",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-16T14:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-16"
-  },
-  {
-   "mot": "كمال الجندوبي",
-   "slug": "كمال-الجندوبي",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-16T14:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-16"
-  },
-  {
    "mot": "al-fayha vs al-nassr",
    "slug": "al-fayha-vs-al-nassr",
    "langue": "fr",
@@ -1672,6 +1672,42 @@
    "jour": "2026-12-16"
   },
   {
+   "mot": "prisonnier politique",
+   "slug": "prisonnier-politique",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T06:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
+  },
+  {
+   "mot": "taekwondo",
+   "slug": "taekwondo",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T06:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
+  },
+  {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "slug": "الاتحاد-العام-التونسي-للشغل",
+   "langue": "ar",
+   "categorie": "emploi",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-17T14:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
+  },
+  {
    "mot": "باريس سان جيرمان",
    "slug": "باريس-سان-جيرمان",
    "langue": "ar",
@@ -1706,6 +1742,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
+  },
+  {
+   "mot": "محام",
+   "slug": "محام",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-17T11:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-17"
   }
  ],
  "hausses": [
@@ -1988,6 +2036,18 @@
    "jour": "2026-12-06"
   },
   {
+   "mot": "تونس",
+   "slug": "تونس",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-06T06:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06"
+  },
+  {
    "mot": "مطر",
    "slug": "مطر",
    "langue": "ar",
@@ -2130,18 +2190,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
-  },
-  {
-   "mot": "مطار تونس قرطاج الدولي",
-   "slug": "مطار-تونس-قرطاج-الدولي",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-03T06:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   },
   {
    "mot": "bet365",
@@ -2396,6 +2444,18 @@
    "jour": "2026-12-08"
   },
   {
+   "mot": "مالية",
+   "slug": "ماليه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T06:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
+  },
+  {
    "mot": "محمد منير",
    "slug": "محمد-منير",
    "langue": "ar",
@@ -2514,18 +2574,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-05"
-  },
-  {
-   "mot": "club deportivo atlético paso – séville",
-   "slug": "club-deportivo-atletico-paso-seville",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-03T19:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-03"
   }
  ],
  "recurrents": [
@@ -3187,8 +3235,8 @@
   "emploi": {
    "fr": "Emploi et concours",
    "ar": "الشغل والمناظرات",
-   "n_semaine": 1,
-   "n_mois": 6,
+   "n_semaine": 2,
+   "n_mois": 7,
    "top": [
     {
      "mot": "salaire",
@@ -3201,9 +3249,34 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-15"
+    },
+    {
+     "mot": "الاتحاد العام التونسي للشغل",
+     "slug": "الاتحاد-العام-التونسي-للشغل",
+     "langue": "ar",
+     "categorie": "emploi",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T14:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "الاتحاد العام التونسي للشغل",
+     "slug": "الاتحاد-العام-التونسي-للشغل",
+     "langue": "ar",
+     "categorie": "emploi",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T14:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
+    }
+   ]
   },
   "education": {
    "fr": "Éducation",
@@ -4196,8 +4269,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 41,
-   "n_mois": 187,
+   "n_semaine": 42,
+   "n_mois": 188,
    "top": [
     {
      "mot": "paris-sg – sundowns",
@@ -4380,16 +4453,16 @@
      "jour": "2026-12-13"
     },
     {
-     "mot": "مالية",
-     "slug": "ماليه",
-     "langue": "ar",
+     "mot": "10",
+     "slug": "10",
+     "langue": "fr",
      "categorie": "autre",
-     "volume": 500,
+     "volume": 200,
      "hausse": null,
-     "debut": "2026-12-10T06:20:00",
+     "debut": "2026-12-16T23:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-10"
+     "jour": "2026-12-16"
     },
     {
      "mot": "abir moussi",
@@ -4476,6 +4549,18 @@
      "jour": "2026-12-16"
     },
     {
+     "mot": "prisonnier politique",
+     "slug": "prisonnier-politique",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T06:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
+    },
+    {
      "mot": "spotify",
      "slug": "spotify",
      "langue": "fr",
@@ -4486,6 +4571,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-11"
+    },
+    {
+     "mot": "taekwondo",
+     "slug": "taekwondo",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T06:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
     },
     {
      "mot": "taxe",
@@ -4656,30 +4753,6 @@
      "jour": "2026-12-10"
     },
     {
-     "mot": "الفجر",
-     "slug": "الفجر",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-10T05:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-10"
-    },
-    {
-     "mot": "تونس",
-     "slug": "تونس",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-10T06:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-10"
-    },
-    {
      "mot": "قيس سعيد",
      "slug": "قيس-سعيد",
      "langue": "ar",
@@ -4690,6 +4763,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-16"
+    },
+    {
+     "mot": "محام",
+     "slug": "محام",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-17T11:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
     }
    ],
    "top24": [
@@ -4754,6 +4839,18 @@
      "jour": "2026-12-16"
     },
     {
+     "mot": "10",
+     "slug": "10",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T23:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
      "mot": "crystal palace – sunderland",
      "slug": "crystal-palace-sunderland",
      "langue": "fr",
@@ -4778,40 +4875,28 @@
      "jour": "2026-12-16"
     },
     {
-     "mot": "tunisie",
-     "slug": "tunisie",
+     "mot": "prisonnier politique",
+     "slug": "prisonnier-politique",
      "langue": "fr",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-16T06:10:00",
+     "debut": "2026-12-17T06:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-16"
+     "jour": "2026-12-17"
     },
     {
-     "mot": "باريس سان جيرمان",
-     "slug": "باريس-سان-جيرمان",
-     "langue": "ar",
+     "mot": "taekwondo",
+     "slug": "taekwondo",
+     "langue": "fr",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-16T18:10:00",
+     "debut": "2026-12-17T06:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-16"
-    },
-    {
-     "mot": "عدي بلحاج",
-     "slug": "عدي-بلحاج",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-16T17:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-16"
+     "jour": "2026-12-17"
     }
    ]
   }
@@ -4820,7 +4905,7 @@
  "historique": {
   "semaines": {
    "2026-12-14": {
-    "n": 49,
+    "n": 54,
     "top": [
      {
       "mot": "real saragosse – barcelone",
@@ -4946,7 +5031,7 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 26
+      "n": 30
      },
      {
       "cle": "football",
@@ -4957,11 +5042,11 @@
       "n": 2
      },
      {
-      "cle": "administration",
-      "n": 1
+      "cle": "emploi",
+      "n": 2
      },
      {
-      "cle": "emploi",
+      "cle": "administration",
       "n": 1
      },
      {
@@ -6420,7 +6505,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 245,
+    "n": 250,
     "top": [
      {
       "mot": "météo",
@@ -6550,7 +6635,7 @@
      },
      {
       "cle": "autre",
-      "n": 95
+      "n": 99
      },
      {
       "cle": "meteo",
@@ -6582,7 +6667,7 @@
      },
      {
       "cle": "emploi",
-      "n": 2
+      "n": 3
      },
      {
       "cle": "finance",
@@ -18333,6 +18418,42 @@
    "liees": []
   },
   {
+   "mot": "10",
+   "mot_norm": "10",
+   "slug": "10",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "10",
+     "slug": "10",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T23:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "10",
+     "slug": "10",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-15T00:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-15"
+    }
+   ],
+   "jours": 2,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "abir moussi",
    "mot_norm": "abir moussi",
    "slug": "abir-moussi",
@@ -18449,30 +18570,6 @@
     }
    ],
    "jours": 2,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "anne cecile mailfert",
-   "mot_norm": "anne cecile mailfert",
-   "slug": "anne-cecile-mailfert",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "anne cecile mailfert",
-     "slug": "anne-cecile-mailfert",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-17T14:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-17"
-    }
-   ],
-   "jours": 1,
    "volume_max": 200,
    "liees": []
   },
@@ -20019,6 +20116,30 @@
    "liees": []
   },
   {
+   "mot": "prisonnier politique",
+   "mot_norm": "prisonnier politique",
+   "slug": "prisonnier-politique",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "prisonnier politique",
+     "slug": "prisonnier-politique",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T06:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "psv",
    "mot_norm": "psv",
    "slug": "psv",
@@ -20403,6 +20524,30 @@
    "liees": []
   },
   {
+   "mot": "taekwondo",
+   "mot_norm": "taekwondo",
+   "slug": "taekwondo",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "taekwondo",
+     "slug": "taekwondo",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T06:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "tas",
    "mot_norm": "tas",
    "slug": "tas",
@@ -20583,30 +20728,6 @@
    "liees": []
   },
   {
-   "mot": "إبراهيم بودربالة",
-   "mot_norm": "ابراهيم بودرباله",
-   "slug": "ابراهيم-بودرباله",
-   "langue": "ar",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "إبراهيم بودربالة",
-     "slug": "ابراهيم-بودرباله",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-17T14:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-17"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "إضراب",
    "mot_norm": "اضراب",
    "slug": "اضراب",
@@ -20648,6 +20769,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-20"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "الاتحاد العام التونسي للشغل",
+   "mot_norm": "الاتحاد العام التونسي للشغل",
+   "slug": "الاتحاد-العام-التونسي-للشغل",
+   "langue": "ar",
+   "categorie": "emploi",
+   "episodes": [
+    {
+     "mot": "الاتحاد العام التونسي للشغل",
+     "slug": "الاتحاد-العام-التونسي-للشغل",
+     "langue": "ar",
+     "categorie": "emploi",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-17T14:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
     }
    ],
    "jours": 1,
@@ -21564,30 +21709,6 @@
    ],
    "jours": 1,
    "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "10",
-   "mot_norm": "10",
-   "slug": "10",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "10",
-     "slug": "10",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T00:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
    "liees": []
   },
   {
@@ -22700,6 +22821,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-18"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "محام",
+   "mot_norm": "محام",
+   "slug": "محام",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "محام",
+     "slug": "محام",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-17T11:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-17"
     }
    ],
    "jours": 1,
