@@ -20486,8 +20486,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-17T14:44:27",
-   "vu_dernier": "2026-12-17T14:44:27",
-   "releves": 1,
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20500,14 +20500,14 @@
    "debut": "2026-12-17T22:30:00",
    "debut_ts": 1797543000,
    "fin": null,
-   "volume": 100,
+   "volume": 2000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "meteo",
    "vu_premier": "2026-12-17T23:26:08",
-   "vu_dernier": "2026-12-17T23:26:08",
-   "releves": 1,
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20526,8 +20526,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-17T23:26:08",
-   "vu_dernier": "2026-12-17T23:26:08",
-   "releves": 1,
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20546,8 +20546,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-17T23:26:08",
-   "vu_dernier": "2026-12-17T23:26:08",
-   "releves": 1,
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -20672,7 +20672,127 @@
    "sources": [
     "rss"
    ]
+  },
+  "الترجي الرياضي التونسي|499332": {
+   "mot": "الترجي الرياضي التونسي",
+   "mot_norm": "الترجي الرياضي التونسي",
+   "langue": "ar",
+   "debut": "2026-12-18T13:40:00",
+   "debut_ts": 1797597600,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "كاس العالم للانديه|499332": {
+   "mot": "كأس العالم للأندية",
+   "mot_norm": "كاس العالم للانديه",
+   "langue": "ar",
+   "debut": "2026-12-18T13:30:00",
+   "debut_ts": 1797597000,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "libye|499326": {
+   "mot": "libye",
+   "mot_norm": "libye",
+   "langue": "fr",
+   "debut": "2026-12-18T07:00:00",
+   "debut_ts": 1797573600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "politique",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "real madrid vs|499316": {
+   "mot": "real madrid vs",
+   "mot_norm": "real madrid vs",
+   "langue": "fr",
+   "debut": "2026-12-17T21:50:00",
+   "debut_ts": 1797540600,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "real madrid|499316": {
+   "mot": "real madrid",
+   "mot_norm": "real madrid",
+   "langue": "fr",
+   "debut": "2026-12-17T21:40:00",
+   "debut_ts": 1797540000,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "didier deschamps|499316": {
+   "mot": "didier deschamps",
+   "mot_norm": "didier deschamps",
+   "langue": "fr",
+   "debut": "2026-12-17T21:20:00",
+   "debut_ts": 1797538800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-18T14:20:17",
+   "vu_dernier": "2026-12-18T14:20:17",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-17T23:26:08"
+ "maj": "2026-12-18T14:20:17"
 }
