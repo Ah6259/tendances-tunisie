@@ -8,14 +8,14 @@
    "volume": 1000
   },
   {
+   "mot": "flashscore",
+   "fois": 4,
+   "volume": 5000
+  },
+  {
    "mot": "weather",
    "fois": 4,
    "volume": 2000
-  },
-  {
-   "mot": "flashscore",
-   "fois": 3,
-   "volume": 5000
   },
   {
    "mot": "ثعبان",
@@ -43,6 +43,11 @@
    "volume": 1000
   },
   {
+   "mot": "bet365",
+   "fois": 3,
+   "volume": 1000
+  },
+  {
    "mot": "condamné",
    "fois": 3,
    "volume": 1000
@@ -58,12 +63,22 @@
    "volume": 500
   },
   {
+   "mot": "sports",
+   "fois": 3,
+   "volume": 200
+  },
+  {
    "mot": "babnet",
    "fois": 3,
    "volume": 200
   },
   {
    "mot": "gta 6",
+   "fois": 2,
+   "volume": 2000
+  },
+  {
+   "mot": "taraji",
    "fois": 2,
    "volume": 2000
   },
@@ -113,11 +128,6 @@
    "volume": 500
   },
   {
-   "mot": "bet365",
-   "fois": 2,
-   "volume": 500
-  },
-  {
    "mot": "الشروق",
    "fois": 2,
    "volume": 200
@@ -148,12 +158,12 @@
    "volume": 200
   },
   {
-   "mot": "ess",
+   "mot": "مباريات اليوم",
    "fois": 2,
    "volume": 200
   },
   {
-   "mot": "sports",
+   "mot": "ess",
    "fois": 2,
    "volume": 200
   },
@@ -176,6 +186,11 @@
    "mot": "10",
    "fois": 2,
    "volume": 200
+  },
+  {
+   "mot": "kawarji live",
+   "fois": 2,
+   "volume": 100
   },
   {
    "mot": "barcelone – celta vigo",
@@ -274,11 +289,6 @@
   },
   {
    "mot": "toulouse – paris-sg",
-   "fois": 1,
-   "volume": 2000
-  },
-  {
-   "mot": "taraji",
    "fois": 1,
    "volume": 2000
   },
@@ -773,11 +783,6 @@
    "volume": 200
   },
   {
-   "mot": "مباريات اليوم",
-   "fois": 1,
-   "volume": 200
-  },
-  {
    "mot": "بنتاغون",
    "fois": 1,
    "volume": 200
@@ -994,11 +999,6 @@
   },
   {
    "mot": "kamel jendoubi",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "crystal palace – sunderland",
    "fois": 1,
    "volume": 200
   }
