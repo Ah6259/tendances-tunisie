@@ -4,6 +4,16 @@
 Règles communes : un seul module réseau (User-Agent clair, pause entre deux demandes, limite de temps totale, règle § 36 : ne jamais
 fatiguer les sites lus) ; fichiers écrits en UTF-8 avec fins de ligne Unix (§ 20) ; dates de Tunis (UTC+1, pas d'heure d'été)."""
 import datetime as dt, json, os, re, time, unicodedata, urllib.request, urllib.error
+# § 94 (19/12/2026) : adresse avec accents / arabe / espaces encodée avant la lecture (urllib refuse le non-ASCII).
+# Bloc commun : outils communs/envoi-robot/porte94.py ; vérifié par controle_robots.py --local.
+import urllib.request as _ur94  # noqa: E402
+if not getattr(_ur94.Request, "_ascii94", False):
+    from urllib.parse import quote as _q94
+
+    def _req94(self, url, *a, _init=_ur94.Request.__init__, **k):
+        _init(self, url if not isinstance(url, str) or url.isascii() else _q94(url, safe=":/?&=%#+,;~()!*@$[]'"), *a, **k)
+    _ur94.Request.__init__ = _req94
+    _ur94.Request._ascii94 = True
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
