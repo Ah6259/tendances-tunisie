@@ -4,7 +4,7 @@
  "mots": [
   {
    "mot": "weather tomorrow",
-   "fois": 8,
+   "fois": 9,
    "volume": 1000
   },
   {
@@ -16,6 +16,11 @@
    "mot": "weather",
    "fois": 4,
    "volume": 2000
+  },
+  {
+   "mot": "fcb",
+   "fois": 4,
+   "volume": 500
   },
   {
    "mot": "ثعبان",
@@ -58,11 +63,6 @@
    "volume": 500
   },
   {
-   "mot": "fcb",
-   "fois": 3,
-   "volume": 500
-  },
-  {
    "mot": "sports",
    "fois": 3,
    "volume": 200
@@ -71,6 +71,11 @@
    "mot": "babnet",
    "fois": 3,
    "volume": 200
+  },
+  {
+   "mot": "kick",
+   "fois": 2,
+   "volume": 5000
   },
   {
    "mot": "gta 6",
@@ -199,11 +204,6 @@
   },
   {
    "mot": "espagne – angleterre",
-   "fois": 1,
-   "volume": 5000
-  },
-  {
-   "mot": "kick",
    "fois": 1,
    "volume": 5000
   },
@@ -459,6 +459,11 @@
   },
   {
    "mot": "كمال الجندوبي",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "saint-pierre milizac – paris-sg",
    "fois": 1,
    "volume": 1000
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "عدي بلحاج",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "kamel jendoubi",
    "fois": 1,
    "volume": 200
   }

@@ -21112,7 +21112,207 @@
    "sources": [
     "rss"
    ]
+  },
+  "kick|499365": {
+   "mot": "kick",
+   "mot_norm": "kick",
+   "langue": "fr",
+   "debut": "2026-12-19T22:30:00",
+   "debut_ts": 1797715800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "barca|499364": {
+   "mot": "barca",
+   "mot_norm": "barca",
+   "langue": "fr",
+   "debut": "2026-12-19T21:40:00",
+   "debut_ts": 1797712800,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "برشلونه|499364": {
+   "mot": "برشلونة",
+   "mot_norm": "برشلونه",
+   "langue": "ar",
+   "debut": "2026-12-19T21:30:00",
+   "debut_ts": 1797712200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "fcb|499364": {
+   "mot": "fcb",
+   "mot_norm": "fcb",
+   "langue": "fr",
+   "debut": "2026-12-19T21:30:00",
+   "debut_ts": 1797712200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "saint-pierre milizac - paris-sg|499363": {
+   "mot": "saint-pierre milizac – paris-sg",
+   "mot_norm": "saint-pierre milizac - paris-sg",
+   "langue": "fr",
+   "debut": "2026-12-19T20:50:00",
+   "debut_ts": 1797709800,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "roma - juventus|499363": {
+   "mot": "roma – juventus",
+   "mot_norm": "roma - juventus",
+   "langue": "fr",
+   "debut": "2026-12-19T20:50:00",
+   "debut_ts": 1797709800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الطقس غدا|499363": {
+   "mot": "الطقس غدًا",
+   "mot_norm": "الطقس غدا",
+   "langue": "ar",
+   "debut": "2026-12-19T20:50:00",
+   "debut_ts": 1797709800,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "meteo demain|499363": {
+   "mot": "météo demain",
+   "mot_norm": "meteo demain",
+   "langue": "fr",
+   "debut": "2026-12-19T20:40:00",
+   "debut_ts": 1797709200,
+   "fin": null,
+   "volume": 20000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "barcelona vs real sociedad|499363": {
+   "mot": "barcelona vs real sociedad",
+   "mot_norm": "barcelona vs real sociedad",
+   "langue": "fr",
+   "debut": "2026-12-19T20:30:00",
+   "debut_ts": 1797708600,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "weather tomorrow|499363": {
+   "mot": "weather tomorrow",
+   "mot_norm": "weather tomorrow",
+   "langue": "fr",
+   "debut": "2026-12-19T20:30:00",
+   "debut_ts": 1797708600,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-19T22:38:43",
+   "vu_dernier": "2026-12-19T22:38:43",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-19T13:44:38"
+ "maj": "2026-12-19T22:38:43"
 }
