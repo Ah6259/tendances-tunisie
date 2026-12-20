@@ -344,5 +344,9 @@ if (JSDOM) {
   const mod = jn(root, "..", "..", "outils communs", "design-system", "clicvia-ds.css");
   if (ex(mod)) check("clicvia-ds (§ 91) : copie identique au module de projets-ahmed (sinon : python \"outils communs/design-system/synchroniser.py\")",
     rf(mod).equals(rf(jn(root, "assets/clicvia-ds/clicvia-ds.css")))); }
+// § 86.5 (20/12/2026, règle générale d'Ahmed) : « Votre avis » -> service d'e-mails Clicvia (tendances@clicvia.com), Formspree en secours
+check("§ 86.5 : « Votre avis » envoyé d'abord au service d'e-mails Clicvia (CSP connect-src api-email), Formspree en secours",
+  /var API_EMAIL = "https:\/\/api-email\.clicvia\.com\/message"/.test(lire("assets/avis.js")) && /envoyerAvis\(donnees, texte, mail\)/.test(lire("assets/avis.js"))
+  && /connect-src[^;"]*https:\/\/api-email\.clicvia\.com/.test(lire("index.html")) && /connect-src 'self' \{COMPTEUR\} \{FORMSPREE\} https:\/\/api-email\.clicvia\.com/.test(lire("robot/construire_site.py")));
 console.log(`${ok} vérifications réussies, ${ko} échec(s)`);
 process.exit(ko ? 1 : 0);

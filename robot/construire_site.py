@@ -28,7 +28,7 @@ COMPTEUR = "https://prix-eaux-tunisie.goatcounter.com"
 FORMSPREE = "https://formspree.io"
 TRENDS = "https://trends.google.com/trending?geo=TN"
 CSP = ("default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; "
-       f"font-src 'self'; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE}; "
+       f"font-src 'self'; img-src 'self' data: {COMPTEUR}; connect-src 'self' {COMPTEUR} {FORMSPREE} https://api-email.clicvia.com; "
        f"form-action 'self' {FORMSPREE}; frame-src 'none'; object-src 'none'; base-uri 'self'")
 E = lambda t: html.escape(str(t if t is not None else ""), quote=True)
 ISO = lambda t: "⁦" + str(t) + "⁩"
