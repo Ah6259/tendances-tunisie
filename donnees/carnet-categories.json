@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -8,14 +8,14 @@
    "volume": 1000
   },
   {
+   "mot": "weather",
+   "fois": 5,
+   "volume": 2000
+  },
+  {
    "mot": "flashscore",
    "fois": 4,
    "volume": 5000
-  },
-  {
-   "mot": "weather",
-   "fois": 4,
-   "volume": 2000
   },
   {
    "mot": "fcb",
@@ -89,6 +89,11 @@
   },
   {
    "mot": "خصم",
+   "fois": 2,
+   "volume": 1000
+  },
+  {
+   "mot": "إصابة",
    "fois": 2,
    "volume": 1000
   },
@@ -184,6 +189,11 @@
   },
   {
    "mot": "شتاء",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "kaïs saïed",
    "fois": 2,
    "volume": 200
   },
@@ -301,11 +311,6 @@
    "mot": "málaga vs barcelona",
    "fois": 1,
    "volume": 2000
-  },
-  {
-   "mot": "إصابة",
-   "fois": 1,
-   "volume": 1000
   },
   {
    "mot": "sonia mabrouk",
@@ -994,11 +999,6 @@
   },
   {
    "mot": "باريس سان جيرمان",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "عدي بلحاج",
    "fois": 1,
    "volume": 200
   }

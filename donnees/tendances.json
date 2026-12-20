@@ -21120,14 +21120,14 @@
    "debut": "2026-12-19T22:30:00",
    "debut_ts": 1797715800,
    "fin": null,
-   "volume": 100,
+   "volume": 200,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-19T22:38:43",
-   "vu_dernier": "2026-12-19T22:38:43",
-   "releves": 1,
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -21312,7 +21312,187 @@
    "sources": [
     "rss"
    ]
+  },
+  "اصابه|499379": {
+   "mot": "إصابة",
+   "mot_norm": "اصابه",
+   "langue": "ar",
+   "debut": "2026-12-20T12:40:00",
+   "debut_ts": 1797766800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "وزاره التربيه الوطنيه|499375": {
+   "mot": "وزارة التربية الوطنية",
+   "mot_norm": "وزاره التربيه الوطنيه",
+   "langue": "ar",
+   "debut": "2026-12-20T08:40:00",
+   "debut_ts": 1797752400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "administration",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "رييس الجمهوريه التونسيه|499375": {
+   "mot": "رئيس الجمهورية التونسية",
+   "mot_norm": "رييس الجمهوريه التونسيه",
+   "langue": "ar",
+   "debut": "2026-12-20T08:10:00",
+   "debut_ts": 1797750600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "weather|499373": {
+   "mot": "weather",
+   "mot_norm": "weather",
+   "langue": "fr",
+   "debut": "2026-12-20T06:50:00",
+   "debut_ts": 1797745800,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "meteo|499373": {
+   "mot": "météo",
+   "mot_norm": "meteo",
+   "langue": "fr",
+   "debut": "2026-12-20T06:40:00",
+   "debut_ts": 1797745200,
+   "fin": null,
+   "volume": 20000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الطقس|499373": {
+   "mot": "الطقس",
+   "mot_norm": "الطقس",
+   "langue": "ar",
+   "debut": "2026-12-20T06:40:00",
+   "debut_ts": 1797745200,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "tunisair|499373": {
+   "mot": "tunisair",
+   "mot_norm": "tunisair",
+   "langue": "fr",
+   "debut": "2026-12-20T06:20:00",
+   "debut_ts": 1797744000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "tourisme",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "kais saied|499373": {
+   "mot": "kaïs saïed",
+   "mot_norm": "kais saied",
+   "langue": "fr",
+   "debut": "2026-12-20T06:20:00",
+   "debut_ts": 1797744000,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "classement fc barcelone - real sociedad|499366": {
+   "mot": "classement fc barcelone – real sociedad",
+   "mot_norm": "classement fc barcelone - real sociedad",
+   "langue": "fr",
+   "debut": "2026-12-19T23:20:00",
+   "debut_ts": 1797718800,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-20T13:50:48",
+   "vu_dernier": "2026-12-20T13:50:48",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-19T22:38:43"
+ "maj": "2026-12-20T13:50:48"
 }
