@@ -229,9 +229,12 @@ if (JSDOM) {
     && wes.document.querySelector('[data-filtre-cat] option[value=""]').textContent === "All categories" && /\d+ results?/.test(wes.document.querySelector("[data-compte]").textContent));
   const ws = await ouvrir("semaine/index.html");
   const sel = ws.document.querySelector("[data-filtre-cat]");
-  sel.value = "sport"; sel.dispatchEvent(new ws.window.Event("change"));
+  // 20/12/2026 : le filtre ne propose que les catégories PRÉSENTES (FILTRES.UTILES) ; « sport » absent de la semaine = valeur refusée,
+  // toute la liste restait visible et le robot maj échouait. On filtre donc sur une catégorie réellement proposée (la dernière).
+  const catTest = [...sel.options].map(o => o.value).filter(Boolean).pop();
+  sel.value = catTest; sel.dispatchEvent(new ws.window.Event("change"));
   const vis = [...ws.document.querySelectorAll("#semaine > li:not(.cachee-filtre)")];
-  check("jsdom : le filtre « sport » ne laisse que des lignes sport (ou aucune)", vis.every(li => li.getAttribute("data-cat") === "sport"));
+  check(`jsdom : le filtre « ${catTest} » (catégorie proposée) ne laisse que ses lignes, au moins une`, sel.value === catTest && vis.length > 0 && vis.every(li => li.getAttribute("data-cat") === catTest));
   const q = ws.document.querySelector("[data-recherche]");
   q.value = "zzzz-introuvable"; q.dispatchEvent(new ws.window.Event("input"));
   check("jsdom : une recherche sans résultat montre le texte « Aucune tendance »", ws.document.querySelectorAll("#semaine > li:not(.cachee-filtre)").length === 0 && !ws.document.querySelector("#semaine ~ .liste-vide").hidden);
