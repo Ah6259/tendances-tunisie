@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -18,14 +18,14 @@
    "volume": 5000
   },
   {
+   "mot": "ثعبان",
+   "fois": 4,
+   "volume": 2000
+  },
+  {
    "mot": "fcb",
    "fois": 4,
    "volume": 500
-  },
-  {
-   "mot": "ثعبان",
-   "fois": 3,
-   "volume": 2000
   },
   {
    "mot": "تونس",
@@ -469,6 +469,11 @@
   },
   {
    "mot": "saint-pierre milizac – paris-sg",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "مولودية الجزائر",
    "fois": 1,
    "volume": 1000
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "investisseur",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "باريس سان جيرمان",
    "fois": 1,
    "volume": 200
   }
