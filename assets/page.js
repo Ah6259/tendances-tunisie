@@ -34,7 +34,7 @@
           <span class="logo-nom">${T("Tendances Tunisie", "اتجاهات تونس", "Trends Tunisia")}
             <small>${T("ce que les Tunisiens cherchent sur Google", "ماذا يبحث التونسيون على غوغل", "what Tunisians search on Google")}</small></span>
         </a>
-        <div class="entete-boutons">
+        <div class="entete-boutons" data-theme-place>
           <a class="entete-pro" href="${rp}opportunites/">${T("Opportunités", "الفرص", "Opportunities")}</a>
           <button class="partager" type="button" aria-label="${T("Partager cette page", "شارك هذه الصفحة", "Share this page")}" title="${T("Partager", "شارك", "Share")}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
           ${langues()}
