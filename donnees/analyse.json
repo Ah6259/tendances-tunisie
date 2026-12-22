@@ -1,12 +1,12 @@
 {
- "maj": "2026-12-22T15:36:08",
- "jour": "2026-12-22",
+ "maj": "2026-12-23T00:30:19",
+ "jour": "2026-12-23",
  "totaux": {
-  "tendances": 1007,
-  "mots_distincts": 733,
-  "aujourdhui": 22,
-  "semaine": 123,
-  "mois": 469,
+  "tendances": 1013,
+  "mots_distincts": 738,
+  "aujourdhui": 16,
+  "semaine": 118,
+  "mois": 466,
   "expressions_tapees": 5341,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
@@ -24,28 +24,16 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "météo demain",
-   "slug": "meteo-demain",
+   "mot": "weather tomorrow",
+   "slug": "weather-tomorrow",
    "langue": "fr",
-   "categorie": "meteo",
-   "volume": 10000,
+   "categorie": "autre",
+   "volume": 2000,
    "hausse": null,
-   "debut": "2026-12-21T21:00:00",
+   "debut": "2026-12-22T20:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "chelsea – aston villa",
-   "slug": "chelsea-aston-villa",
-   "langue": "fr",
-   "categorie": "immobilier",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-21T20:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-22"
   },
   {
    "mot": "es tunis vs zarzis",
@@ -55,6 +43,18 @@
    "volume": 1000,
    "hausse": null,
    "debut": "2026-12-22T13:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "inter – lazio",
+   "slug": "inter-lazio",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-22T20:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
@@ -84,40 +84,28 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "ath. bilbao – betis",
-   "slug": "ath-bilbao-betis",
+   "mot": "mehdi ben gharbia",
+   "slug": "mehdi-ben-gharbia",
    "langue": "fr",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-21T20:40:00",
+   "debut": "2026-12-22T19:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-22"
   },
   {
-   "mot": "نجلاء بدر",
-   "slug": "نجلاء-بدر",
+   "mot": "ليبيا",
+   "slug": "ليبيا",
    "langue": "ar",
-   "categorie": "autre",
+   "categorie": "politique",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-21T19:20:00",
+   "debut": "2026-12-22T15:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "kick",
-   "slug": "kick",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T23:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-22"
   },
   {
    "mot": "ligue 1 tunisienne",
@@ -127,6 +115,30 @@
    "volume": 200,
    "hausse": null,
    "debut": "2026-12-22T14:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "meteo di domani",
+   "slug": "meteo-di-domani",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-22T21:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "précipitations",
+   "slug": "precipitations",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-22T17:40:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
@@ -144,30 +156,6 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "temps",
-   "slug": "temps",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T17:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "titre de séjour",
-   "slug": "titre-de-sejour",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T20:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "yalla kora",
    "slug": "yalla-kora",
    "langue": "fr",
@@ -178,30 +166,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
-  },
-  {
-   "mot": "الطقس غدًا",
-   "slug": "الطقس-غدا",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "مباراة النادي الإفريقي",
-   "slug": "مباراه-النادي-الافريقي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "مطر",
@@ -228,42 +192,6 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "2027",
-   "slug": "2027",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T16:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "ثعبان",
-   "slug": "ثعبان",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T15:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "موعد اذان المغرب",
-   "slug": "موعد-اذان-المغرب",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T17:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "وزارة التربية والتعليم",
    "slug": "وزاره-التربيه-والتعليم",
    "langue": "ar",
@@ -277,6 +205,18 @@
   }
  ],
  "semaine": [
+  {
+   "mot": "météo demain",
+   "slug": "meteo-demain",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 50000,
+   "hausse": null,
+   "debut": "2026-12-21T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
+  },
   {
    "mot": "es tunis – zarzis",
    "slug": "es-tunis-zarzis",
@@ -336,30 +276,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-18"
-  },
-  {
-   "mot": "météo demain",
-   "slug": "meteo-demain",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 10000,
-   "hausse": null,
-   "debut": "2026-12-21T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "real saragosse – barcelone",
-   "slug": "real-saragosse-barcelone",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 10000,
-   "hausse": null,
-   "debut": "2026-12-15T20:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
   },
   {
    "mot": "real ávila cf – real madrid",
@@ -446,18 +362,6 @@
    "jour": "2026-12-17"
   },
   {
-   "mot": "real zaragoza vs barcelona",
-   "slug": "real-zaragoza-vs-barcelona",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-15T20:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "taraji",
    "slug": "taraji",
    "langue": "fr",
@@ -480,6 +384,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-20"
+  },
+  {
+   "mot": "weather tomorrow",
+   "slug": "weather-tomorrow",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-22T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
   },
   {
    "mot": "ثلج",
@@ -602,6 +518,18 @@
    "jour": "2026-12-22"
   },
   {
+   "mot": "inter – lazio",
+   "slug": "inter-lazio",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-22T20:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
    "mot": "liverpool – bournemouth",
    "slug": "liverpool-bournemouth",
    "langue": "fr",
@@ -708,6 +636,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-20"
+  },
+  {
+   "mot": "الطقس غدًا",
+   "slug": "الطقس-غدا",
+   "langue": "ar",
+   "categorie": "meteo",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-21T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
   },
   {
    "mot": "حوالات",
@@ -818,16 +758,16 @@
    "jour": "2026-12-20"
   },
   {
-   "mot": "politique",
-   "slug": "politique",
+   "mot": "mehdi ben gharbia",
+   "slug": "mehdi-ben-gharbia",
    "langue": "fr",
    "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-15T18:50:00",
+   "debut": "2026-12-22T19:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-22"
   },
   {
    "mot": "tunisair",
@@ -852,18 +792,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-17"
-  },
-  {
-   "mot": "zamora – betis",
-   "slug": "zamora-betis",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T19:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
   },
   {
    "mot": "الاتحاد العام التونسي للشغل",
@@ -902,18 +830,6 @@
    "jour": "2026-12-19"
   },
   {
-   "mot": "ريال سرقسطة ضد برشلونة",
-   "slug": "ريال-سرقسطه-ضد-برشلونه",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-15T21:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "ريال مدريد",
    "slug": "ريال-مدريد",
    "langue": "ar",
@@ -924,6 +840,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-17"
+  },
+  {
+   "mot": "ليبيا",
+   "slug": "ليبيا",
+   "langue": "ar",
+   "categorie": "politique",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-22T15:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
   },
   {
    "mot": "نادي الزمالك",
@@ -972,18 +900,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
-  },
-  {
-   "mot": "antequera club de fútbol – villarreal",
-   "slug": "antequera-club-de-futbol-villarreal",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-15T22:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
   },
   {
    "mot": "brentford – newcastle",
@@ -1154,16 +1070,16 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "man city vs bradford city",
-   "slug": "man-city-vs-bradford-city",
+   "mot": "meteo di domani",
+   "slug": "meteo-di-domani",
    "langue": "fr",
-   "categorie": "football",
+   "categorie": "meteo",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-15T21:20:00",
+   "debut": "2026-12-22T21:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-15"
+   "jour": "2026-12-22"
   },
   {
    "mot": "prisonnier politique",
@@ -1176,6 +1092,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-17"
+  },
+  {
+   "mot": "précipitations",
+   "slug": "precipitations",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-22T17:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
   },
   {
    "mot": "roma – juventus",
@@ -1310,18 +1238,6 @@
    "jour": "2026-12-16"
   },
   {
-   "mot": "الطقس غدًا",
-   "slug": "الطقس-غدا",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "النادي الإفريقي",
    "slug": "النادي-الافريقي",
    "langue": "ar",
@@ -1442,6 +1358,18 @@
    "jour": "2026-12-22"
   },
   {
+   "mot": "موعد اذان المغرب",
+   "slug": "موعد-اذان-المغرب",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-21T17:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
+  },
+  {
    "mot": "وزارة الدفاع الوطني",
    "slug": "وزاره-الدفاع-الوطني",
    "langue": "ar",
@@ -1538,42 +1466,6 @@
    "jour": "2026-12-18"
   },
   {
-   "mot": "ethan mbappé",
-   "slug": "ethan-mbappe",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T18:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "fc barcelona",
-   "slug": "fc-barcelona",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T21:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
-   "mot": "fcb",
-   "slug": "fcb",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T21:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "kawarji live",
    "slug": "kawarji-live",
    "langue": "fr",
@@ -1644,18 +1536,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-20"
-  },
-  {
-   "mot": "الترجي الرياضي الجرجيسي",
-   "slug": "الترجي-الرياضي-الجرجيسي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-15T17:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
   },
   {
    "mot": "ثعبان",
@@ -1730,18 +1610,6 @@
    "jour": "2026-12-17"
   },
   {
-   "mot": "موعد اذان المغرب",
-   "slug": "موعد-اذان-المغرب",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T17:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "وزارة التربية والتعليم",
    "slug": "وزاره-التربيه-والتعليم",
    "langue": "ar",
@@ -1768,18 +1636,6 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "chelsea – aston villa",
-   "slug": "chelsea-aston-villa",
-   "langue": "fr",
-   "categorie": "immobilier",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-21T20:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "es tunis vs zarzis",
    "slug": "es-tunis-vs-zarzis",
    "langue": "fr",
@@ -1792,28 +1648,40 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "ath. bilbao – betis",
-   "slug": "ath-bilbao-betis",
+   "mot": "inter – lazio",
+   "slug": "inter-lazio",
    "langue": "fr",
    "categorie": "football",
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-21T20:40:00",
+   "debut": "2026-12-22T20:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-22"
   },
   {
-   "mot": "نجلاء بدر",
-   "slug": "نجلاء-بدر",
-   "langue": "ar",
+   "mot": "mehdi ben gharbia",
+   "slug": "mehdi-ben-gharbia",
+   "langue": "fr",
    "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-21T19:20:00",
+   "debut": "2026-12-22T19:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "ليبيا",
+   "slug": "ليبيا",
+   "langue": "ar",
+   "categorie": "politique",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-22T15:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
   },
   {
    "mot": "ligue 1 tunisienne",
@@ -1823,6 +1691,30 @@
    "volume": 200,
    "hausse": null,
    "debut": "2026-12-22T14:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "meteo di domani",
+   "slug": "meteo-di-domani",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-22T21:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-22"
+  },
+  {
+   "mot": "précipitations",
+   "slug": "precipitations",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-22T17:40:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
@@ -1840,30 +1732,6 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "مباراة النادي الإفريقي",
-   "slug": "مباراه-النادي-الافريقي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "موعد اذان المغرب",
-   "slug": "موعد-اذان-المغرب",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T17:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "وزارة التربية والتعليم",
    "slug": "وزاره-التربيه-والتعليم",
    "langue": "ar",
@@ -1877,6 +1745,18 @@
   }
  ],
  "hausses": [
+  {
+   "mot": "météo demain",
+   "slug": "meteo-demain",
+   "langue": "fr",
+   "categorie": "meteo",
+   "volume": 50000,
+   "hausse": null,
+   "debut": "2026-12-21T21:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
+  },
   {
    "mot": "météo demain",
    "slug": "meteo-demain",
@@ -1914,18 +1794,6 @@
    "jour": "2026-12-22"
   },
   {
-   "mot": "real saragosse – barcelone",
-   "slug": "real-saragosse-barcelone",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 10000,
-   "hausse": null,
-   "debut": "2026-12-15T20:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-15"
-  },
-  {
    "mot": "real ávila cf – real madrid",
    "slug": "real-avila-cf-real-madrid",
    "langue": "fr",
@@ -1960,18 +1828,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-20"
-  },
-  {
-   "mot": "météo demain",
-   "slug": "meteo-demain",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 10000,
-   "hausse": null,
-   "debut": "2026-12-21T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "paris-sg – sundowns",
@@ -2048,6 +1904,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "real saragosse – barcelone",
+   "slug": "real-saragosse-barcelone",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-15T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "classement avenir sportif de la marsa – cs sfaxien",
    "slug": "classement-avenir-sportif-de-la-marsa-cs-sfaxien",
    "langue": "fr",
@@ -2082,18 +1950,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
-  },
-  {
-   "mot": "barcelona",
-   "slug": "barcelona",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-08T21:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "classement arsenal – real madrid",
@@ -2144,16 +2000,16 @@
    "jour": "2026-12-13"
   },
   {
-   "mot": "al gharafa – al-nassr fc",
-   "slug": "al-gharafa-al-nassr-fc",
+   "mot": "real zaragoza vs barcelona",
+   "slug": "real-zaragoza-vs-barcelona",
    "langue": "fr",
    "categorie": "football",
-   "volume": 1000,
+   "volume": 2000,
    "hausse": null,
-   "debut": "2026-12-08T16:50:00",
+   "debut": "2026-12-15T20:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-08"
+   "jour": "2026-12-15"
   },
   {
    "mot": "al-nassr fc – al shabab",
@@ -2190,18 +2046,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-13"
-  },
-  {
-   "mot": "ligue des champions",
-   "slug": "ligue-des-champions",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-08T21:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "psv eindhoven – atlético madrid",
@@ -2250,18 +2094,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-10"
-  },
-  {
-   "mot": "classement al gharafa – al-nassr fc",
-   "slug": "classement-al-gharafa-al-nassr-fc",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-08T19:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "classement ghazl el mahallah – al ahly",
@@ -2408,6 +2240,18 @@
    "jour": "2026-12-14"
   },
   {
+   "mot": "politique",
+   "slug": "politique",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T18:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "rached ghannouchi",
    "slug": "rached-ghannouchi",
    "langue": "fr",
@@ -2492,6 +2336,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "zamora – betis",
+   "slug": "zamora-betis",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T19:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "الريال ضد أوساسونا",
    "slug": "الريال-ضد-اوساسونا",
    "langue": "ar",
@@ -2504,6 +2360,18 @@
    "jour": "2026-12-13"
   },
   {
+   "mot": "ريال سرقسطة ضد برشلونة",
+   "slug": "ريال-سرقسطه-ضد-برشلونه",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-15T21:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
    "mot": "كهرباء",
    "slug": "كهرباء",
    "langue": "ar",
@@ -2514,18 +2382,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-11"
-  },
-  {
-   "mot": "كورة لايف",
-   "slug": "كوره-لايف",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-08T21:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "مالية",
@@ -2564,16 +2420,16 @@
    "jour": "2026-12-11"
   },
   {
-   "mot": "aston villa vs psg",
-   "slug": "aston-villa-vs-psg",
+   "mot": "antequera club de fútbol – villarreal",
+   "slug": "antequera-club-de-futbol-villarreal",
    "langue": "fr",
-   "categorie": "immobilier",
+   "categorie": "football",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-08T22:20:00",
+   "debut": "2026-12-15T22:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-08"
+   "jour": "2026-12-15"
   },
   {
    "mot": "aéroport de paris-charles de gaulle",
@@ -2588,42 +2444,6 @@
    "jour": "2026-12-13"
   },
   {
-   "mot": "barca match",
-   "slug": "barca-match",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T21:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
-   "mot": "bayern",
-   "slug": "bayern",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T22:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
-   "mot": "bayern munich",
-   "slug": "bayern-munich",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T22:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
-  },
-  {
    "mot": "betis – santander",
    "slug": "betis-santander",
    "langue": "fr",
@@ -2634,18 +2454,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-12"
-  },
-  {
-   "mot": "champions league",
-   "slug": "champions-league",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-08T19:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-08"
   },
   {
    "mot": "dortmund – inter",
@@ -2730,6 +2538,54 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-09"
+  },
+  {
+   "mot": "man city",
+   "slug": "man-city",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-12T20:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-12"
+  },
+  {
+   "mot": "man city vs bradford city",
+   "slug": "man-city-vs-bradford-city",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-15T21:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-15"
+  },
+  {
+   "mot": "ol – marseille",
+   "slug": "ol-marseille",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-13T21:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-13"
+  },
+  {
+   "mot": "real sociedad – sport clube união torreense",
+   "slug": "real-sociedad-sport-clube-uniao-torreense",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-10T21:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10"
   }
  ],
  "recurrents": [
@@ -2738,12 +2594,12 @@
    "slug": "meteo-demain",
    "langue": "fr",
    "categorie": "meteo",
-   "volume": 20000,
+   "volume": 50000,
    "hausse": null,
-   "debut": "2026-11-25T20:50:00",
+   "debut": "2026-12-21T21:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-11-25",
+   "jour": "2026-12-21",
    "jours": 6
   },
   {
@@ -2894,13 +2750,13 @@
    "slug": "weather-tomorrow",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 1000,
+   "volume": 2000,
    "hausse": null,
-   "debut": "2026-11-22T20:50:00",
+   "debut": "2026-12-22T20:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-11-22",
-   "jours": 9
+   "jour": "2026-12-22",
+   "jours": 10
   },
   {
    "mot": "blanchiment d'argent",
@@ -3076,12 +2932,12 @@
    "slug": "الطقس-غدا",
    "langue": "ar",
    "categorie": "meteo",
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
-   "debut": "2026-11-25T21:00:00",
+   "debut": "2026-12-21T21:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-11-25",
+   "jour": "2026-12-21",
    "jours": 5
   },
   {
@@ -3521,20 +3377,7 @@
      "jour": "2026-12-21"
     }
    ],
-   "top24": [
-    {
-     "mot": "chelsea – aston villa",
-     "slug": "chelsea-aston-villa",
-     "langue": "fr",
-     "categorie": "immobilier",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-21T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    }
-   ]
+   "top24": []
   },
   "automobile": {
    "fr": "Automobile",
@@ -3795,8 +3638,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 51,
-   "n_mois": 208,
+   "n_semaine": 43,
+   "n_mois": 203,
    "top": [
     {
      "mot": "deportivo – real madrid",
@@ -3821,18 +3664,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-18"
-    },
-    {
-     "mot": "real saragosse – barcelone",
-     "slug": "real-saragosse-barcelone",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-15T20:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "real ávila cf – real madrid",
@@ -3893,18 +3724,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-17"
-    },
-    {
-     "mot": "real zaragoza vs barcelona",
-     "slug": "real-zaragoza-vs-barcelona",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-15T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "arosa sociedad cultural – atlético madrid",
@@ -3977,6 +3796,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-20"
+    },
+    {
+     "mot": "inter – lazio",
+     "slug": "inter-lazio",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-22T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     },
     {
      "mot": "liverpool – bournemouth",
@@ -4087,18 +3918,6 @@
      "jour": "2026-12-20"
     },
     {
-     "mot": "zamora – betis",
-     "slug": "zamora-betis",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-15T19:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
      "mot": "الترجي الرياضي التونسي",
      "slug": "الترجي-الرياضي-التونسي",
      "langue": "ar",
@@ -4109,18 +3928,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-18"
-    },
-    {
-     "mot": "ريال سرقسطة ضد برشلونة",
-     "slug": "ريال-سرقسطه-ضد-برشلونه",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-15T21:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "ريال مدريد",
@@ -4145,18 +3952,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-21"
-    },
-    {
-     "mot": "antequera club de fútbol – villarreal",
-     "slug": "antequera-club-de-futbol-villarreal",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-15T22:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "champions league caf",
@@ -4229,18 +4024,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-22"
-    },
-    {
-     "mot": "man city vs bradford city",
-     "slug": "man-city-vs-bradford-city",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-15T21:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "roma – juventus",
@@ -4351,30 +4134,6 @@
      "jour": "2026-12-19"
     },
     {
-     "mot": "ethan mbappé",
-     "slug": "ethan-mbappe",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T18:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
-     "mot": "fc barcelona",
-     "slug": "fc-barcelona",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T21:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
-    },
-    {
      "mot": "real madrid vs",
      "slug": "real-madrid-vs",
      "langue": "fr",
@@ -4385,18 +4144,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-17"
-    },
-    {
-     "mot": "الترجي الرياضي الجرجيسي",
-     "slug": "الترجي-الرياضي-الجرجيسي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T17:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "كأس العالم للأندية",
@@ -4413,16 +4160,16 @@
    ],
    "top24": [
     {
-     "mot": "mouloudia club d'alger",
-     "slug": "mouloudia-club-d-alger",
+     "mot": "inter – lazio",
+     "slug": "inter-lazio",
      "langue": "fr",
      "categorie": "football",
      "volume": 1000,
      "hausse": null,
-     "debut": "2026-12-21T06:50:00",
+     "debut": "2026-12-22T20:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-22"
     },
     {
      "mot": "الرابطة التونسية المحترفة الأولى",
@@ -4435,30 +4182,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-22"
-    },
-    {
-     "mot": "ath. bilbao – betis",
-     "slug": "ath-bilbao-betis",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-21T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "نادي الزمالك",
-     "slug": "نادي-الزمالك",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-21T09:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     },
     {
      "mot": "ligue 1 tunisienne",
@@ -4483,18 +4206,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-22"
-    },
-    {
-     "mot": "مباراة النادي الإفريقي",
-     "slug": "مباراه-النادي-الافريقي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     }
    ]
   },
@@ -4517,9 +4228,21 @@
   "meteo": {
    "fr": "Météo",
    "ar": "الطقس",
-   "n_semaine": 10,
+   "n_semaine": 11,
    "n_mois": 32,
    "top": [
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 50000,
+     "hausse": null,
+     "debut": "2026-12-21T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
+    },
     {
      "mot": "météo",
      "slug": "meteo",
@@ -4543,18 +4266,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-19"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     },
     {
      "mot": "ثلج",
@@ -4585,12 +4296,36 @@
      "slug": "الطقس-غدا",
      "langue": "ar",
      "categorie": "meteo",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-21T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
+    },
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
      "volume": 500,
      "hausse": null,
      "debut": "2026-12-19T20:50:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-19"
+    },
+    {
+     "mot": "meteo di domani",
+     "slug": "meteo-di-domani",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-22T21:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     },
     {
      "mot": "temps",
@@ -4617,18 +4352,6 @@
      "jour": "2026-12-16"
     },
     {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
      "mot": "مطر",
      "slug": "مطر",
      "langue": "ar",
@@ -4643,40 +4366,16 @@
    ],
    "top24": [
     {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "temps",
-     "slug": "temps",
+     "mot": "meteo di domani",
+     "slug": "meteo-di-domani",
      "langue": "fr",
      "categorie": "meteo",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-21T17:10:00",
+     "debut": "2026-12-22T21:10:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-22"
     },
     {
      "mot": "مطر",
@@ -4695,9 +4394,21 @@
   "politique": {
    "fr": "Politique et actualité",
    "ar": "السياسة والأخبار",
-   "n_semaine": 1,
-   "n_mois": 5,
+   "n_semaine": 2,
+   "n_mois": 6,
    "top": [
+    {
+     "mot": "ليبيا",
+     "slug": "ليبيا",
+     "langue": "ar",
+     "categorie": "politique",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-22T15:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
+    },
     {
      "mot": "libye",
      "slug": "libye",
@@ -4711,7 +4422,20 @@
      "jour": "2026-12-18"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "ليبيا",
+     "slug": "ليبيا",
+     "langue": "ar",
+     "categorie": "politique",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-22T15:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
+    }
+   ]
   },
   "religion": {
    "fr": "Religion et fêtes",
@@ -4724,8 +4448,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 49,
-   "n_mois": 179,
+   "n_semaine": 50,
+   "n_mois": 180,
    "top": [
     {
      "mot": "es tunis – zarzis",
@@ -4786,6 +4510,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-20"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-22T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     },
     {
      "mot": "bet365",
@@ -4908,16 +4644,16 @@
      "jour": "2026-12-16"
     },
     {
-     "mot": "politique",
-     "slug": "politique",
+     "mot": "mehdi ben gharbia",
+     "slug": "mehdi-ben-gharbia",
      "langue": "fr",
      "categorie": "autre",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-15T18:50:00",
+     "debut": "2026-12-22T19:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-15"
+     "jour": "2026-12-22"
     },
     {
      "mot": "نجلاء بدر",
@@ -5040,6 +4776,18 @@
      "jour": "2026-12-17"
     },
     {
+     "mot": "précipitations",
+     "slug": "precipitations",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-22T17:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
+    },
+    {
      "mot": "sports",
      "slug": "sports",
      "langue": "fr",
@@ -5136,6 +4884,18 @@
      "jour": "2026-12-16"
     },
     {
+     "mot": "موعد اذان المغرب",
+     "slug": "موعد-اذان-المغرب",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-21T17:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
+    },
+    {
      "mot": "يانغ أفريكانز",
      "slug": "يانغ-افريكانز",
      "langue": "ar",
@@ -5194,18 +4954,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-18"
-    },
-    {
-     "mot": "fcb",
-     "slug": "fcb",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-15T21:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-15"
     },
     {
      "mot": "kawarji live",
@@ -5302,18 +5050,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-17"
-    },
-    {
-     "mot": "موعد اذان المغرب",
-     "slug": "موعد-اذان-المغرب",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-21T17:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     }
    ],
    "top24": [
@@ -5325,6 +5061,18 @@
      "volume": 20000,
      "hausse": null,
      "debut": "2026-12-22T13:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-22T20:20:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-22"
@@ -5354,88 +5102,28 @@
      "jour": "2026-12-22"
     },
     {
-     "mot": "مولودية الجزائر",
-     "slug": "مولوديه-الجزاير",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-21T07:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "نجلاء بدر",
-     "slug": "نجلاء-بدر",
-     "langue": "ar",
+     "mot": "mehdi ben gharbia",
+     "slug": "mehdi-ben-gharbia",
+     "langue": "fr",
      "categorie": "autre",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-21T19:20:00",
+     "debut": "2026-12-22T19:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-22"
     },
     {
-     "mot": "kick",
-     "slug": "kick",
+     "mot": "précipitations",
+     "slug": "precipitations",
      "langue": "fr",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-21T23:20:00",
+     "debut": "2026-12-22T17:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "titre de séjour",
-     "slug": "titre-de-sejour",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T20:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "تلوث المياه",
-     "slug": "تلوث-المياه",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T13:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "يانغ أفريكانز",
-     "slug": "يانغ-افريكانز",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T14:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "2027",
-     "slug": "2027",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-21T16:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-22"
     }
    ]
   }
@@ -5444,8 +5132,20 @@
  "historique": {
   "semaines": {
    "2026-12-21": {
-    "n": 27,
+    "n": 33,
     "top": [
+     {
+      "mot": "météo demain",
+      "slug": "meteo-demain",
+      "langue": "fr",
+      "categorie": "meteo",
+      "volume": 50000,
+      "hausse": null,
+      "debut": "2026-12-21T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-21"
+     },
      {
       "mot": "es tunis – zarzis",
       "slug": "es-tunis-zarzis",
@@ -5459,16 +5159,16 @@
       "jour": "2026-12-22"
      },
      {
-      "mot": "météo demain",
-      "slug": "meteo-demain",
+      "mot": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "langue": "fr",
-      "categorie": "meteo",
-      "volume": 10000,
+      "categorie": "autre",
+      "volume": 2000,
       "hausse": null,
-      "debut": "2026-12-21T21:00:00",
+      "debut": "2026-12-22T20:20:00",
       "fin": null,
       "liees": [],
-      "jour": "2026-12-21"
+      "jour": "2026-12-22"
      },
      {
       "mot": "chelsea – aston villa",
@@ -5490,6 +5190,18 @@
       "volume": 1000,
       "hausse": null,
       "debut": "2026-12-22T13:50:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-22"
+     },
+     {
+      "mot": "inter – lazio",
+      "slug": "inter-lazio",
+      "langue": "fr",
+      "categorie": "football",
+      "volume": 1000,
+      "hausse": null,
+      "debut": "2026-12-22T20:50:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-22"
@@ -5531,37 +5243,13 @@
       "jour": "2026-12-22"
      },
      {
-      "mot": "مولودية الجزائر",
-      "slug": "مولوديه-الجزاير",
+      "mot": "الطقس غدًا",
+      "slug": "الطقس-غدا",
       "langue": "ar",
-      "categorie": "autre",
+      "categorie": "meteo",
       "volume": 1000,
       "hausse": null,
-      "debut": "2026-12-21T07:00:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-21"
-     },
-     {
-      "mot": "ath. bilbao – betis",
-      "slug": "ath-bilbao-betis",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-21T20:40:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-21"
-     },
-     {
-      "mot": "نادي الزمالك",
-      "slug": "نادي-الزمالك",
-      "langue": "ar",
-      "categorie": "football",
-      "volume": 500,
-      "hausse": null,
-      "debut": "2026-12-21T09:30:00",
+      "debut": "2026-12-21T21:00:00",
       "fin": null,
       "liees": [],
       "jour": "2026-12-21"
@@ -5570,15 +5258,15 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 12
+      "n": 15
      },
      {
       "cle": "football",
-      "n": 7
+      "n": 8
      },
      {
       "cle": "meteo",
-      "n": 4
+      "n": 5
      },
      {
       "cle": "administration",
@@ -5590,6 +5278,10 @@
      },
      {
       "cle": "technologie",
+      "n": 1
+     },
+     {
+      "cle": "politique",
       "n": 1
      }
     ]
@@ -7207,8 +6899,20 @@
   },
   "mois": {
    "2026-12": {
-    "n": 336,
+    "n": 342,
     "top": [
+     {
+      "mot": "météo demain",
+      "slug": "meteo-demain",
+      "langue": "fr",
+      "categorie": "meteo",
+      "volume": 50000,
+      "hausse": null,
+      "debut": "2026-12-21T21:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-21"
+     },
      {
       "mot": "es tunis – zarzis",
       "slug": "es-tunis-zarzis",
@@ -7316,32 +7020,20 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-06"
-     },
-     {
-      "mot": "est",
-      "slug": "est",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 10000,
-      "hausse": null,
-      "debut": "2026-12-18T20:10:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-18"
      }
     ],
     "categories": [
      {
       "cle": "football",
-      "n": 150
+      "n": 151
      },
      {
       "cle": "autre",
-      "n": 130
+      "n": 133
      },
      {
       "cle": "meteo",
-      "n": 20
+      "n": 21
      },
      {
       "cle": "administration",
@@ -7353,7 +7045,7 @@
      },
      {
       "cle": "politique",
-      "n": 4
+      "n": 5
      },
      {
       "cle": "energie",
@@ -11587,6 +11279,90 @@
  },
  "pages_mots": [
   {
+   "mot": "météo demain",
+   "mot_norm": "meteo demain",
+   "slug": "meteo-demain",
+   "langue": "fr",
+   "categorie": "meteo",
+   "episodes": [
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 50000,
+     "hausse": null,
+     "debut": "2026-12-21T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 20000,
+     "hausse": null,
+     "debut": "2026-12-19T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-19"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-10T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 20000,
+     "hausse": null,
+     "debut": "2026-11-30T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-30"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 20000,
+     "hausse": null,
+     "debut": "2026-11-25T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-25"
+    },
+    {
+     "mot": "météo demain",
+     "slug": "meteo-demain",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 20000,
+     "hausse": 75,
+     "debut": "2026-10-29T20:50:00",
+     "fin": "2026-10-29T22:30:00",
+     "liees": [],
+     "jour": "2026-10-29"
+    }
+   ],
+   "jours": 6,
+   "volume_max": 50000,
+   "liees": []
+  },
+  {
    "mot": "club africain",
    "mot_norm": "club africain",
    "slug": "club-africain",
@@ -11767,90 +11543,6 @@
     }
    ],
    "jours": 8,
-   "volume_max": 20000,
-   "liees": []
-  },
-  {
-   "mot": "météo demain",
-   "mot_norm": "meteo demain",
-   "slug": "meteo-demain",
-   "langue": "fr",
-   "categorie": "meteo",
-   "episodes": [
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": null,
-     "debut": "2026-12-19T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-19"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-10T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-10"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": null,
-     "debut": "2026-11-30T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-30"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": null,
-     "debut": "2026-11-25T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-25"
-    },
-    {
-     "mot": "météo demain",
-     "slug": "meteo-demain",
-     "langue": "fr",
-     "categorie": "meteo",
-     "volume": 20000,
-     "hausse": 75,
-     "debut": "2026-10-29T20:50:00",
-     "fin": "2026-10-29T22:30:00",
-     "liees": [],
-     "jour": "2026-10-29"
-    }
-   ],
-   "jours": 6,
    "volume_max": 20000,
    "liees": []
   },
@@ -13830,6 +13522,138 @@
    "liees": []
   },
   {
+   "mot": "weather tomorrow",
+   "mot_norm": "weather tomorrow",
+   "slug": "weather-tomorrow",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-22T20:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-19T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-19"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-16T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-10T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-10"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-11-30T20:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-30"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-11-26T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-26"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-11-22T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-22"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-11-19T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-19"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-11-11T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-11"
+    },
+    {
+     "mot": "weather tomorrow",
+     "slug": "weather-tomorrow",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-11-07T20:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-07"
+    }
+   ],
+   "jours": 10,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
    "mot": "الترجي الرياضي التونسي",
    "mot_norm": "الترجي الرياضي التونسي",
    "slug": "الترجي-الرياضي-التونسي",
@@ -15124,23 +14948,23 @@
    "liees": []
   },
   {
-   "mot": "getafe – atlético madrid",
-   "mot_norm": "getafe - atletico madrid",
-   "slug": "getafe-atletico-madrid",
+   "mot": "inter – lazio",
+   "mot_norm": "inter - lazio",
+   "slug": "inter-lazio",
    "langue": "fr",
    "categorie": "football",
    "episodes": [
     {
-     "mot": "getafe – atlético madrid",
-     "slug": "getafe-atletico-madrid",
+     "mot": "inter – lazio",
+     "slug": "inter-lazio",
      "langue": "fr",
      "categorie": "football",
      "volume": 1000,
      "hausse": null,
-     "debut": "2026-11-22T20:30:00",
+     "debut": "2026-12-22T20:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-11-22"
+     "jour": "2026-12-22"
     }
    ],
    "jours": 1,
@@ -15746,126 +15570,6 @@
    "liees": []
   },
   {
-   "mot": "weather tomorrow",
-   "mot_norm": "weather tomorrow",
-   "slug": "weather-tomorrow",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-19T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-19"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-16T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-16"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-10T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-10"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-30T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-30"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-26T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-26"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-22T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-19T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-19"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-11T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-11"
-    },
-    {
-     "mot": "weather tomorrow",
-     "slug": "weather-tomorrow",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-07T20:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-07"
-    }
-   ],
-   "jours": 9,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
    "mot": "إصابة",
    "mot_norm": "اصابه",
    "slug": "اصابه",
@@ -16142,6 +15846,78 @@
     }
    ],
    "jours": 4,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
+   "mot": "الطقس غدًا",
+   "mot_norm": "الطقس غدا",
+   "slug": "الطقس-غدا",
+   "langue": "ar",
+   "categorie": "meteo",
+   "episodes": [
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-21T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
+    },
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-19T20:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-19"
+    },
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-16T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-16"
+    },
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-11-25T21:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-25"
+    },
+    {
+     "mot": "الطقس غدًا",
+     "slug": "الطقس-غدا",
+     "langue": "ar",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": 50,
+     "debut": "2026-10-29T21:20:00",
+     "fin": "2026-10-29T22:10:00",
+     "liees": [],
+     "jour": "2026-10-29"
+    }
+   ],
+   "jours": 5,
    "volume_max": 1000,
    "liees": []
   },
@@ -16782,30 +16558,6 @@
    "liees": []
   },
   {
-   "mot": "ac milan – frosinone",
-   "mot_norm": "ac milan - frosinone",
-   "slug": "ac-milan-frosinone",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "ac milan – frosinone",
-     "slug": "ac-milan-frosinone",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-22T18:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "ac milan – sunderland",
    "mot_norm": "ac milan - sunderland",
    "slug": "ac-milan-sunderland",
@@ -16847,30 +16599,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "atalanta – inter",
-   "mot_norm": "atalanta - inter",
-   "slug": "atalanta-inter",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "atalanta – inter",
-     "slug": "atalanta-inter",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-22T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
     }
    ],
    "jours": 1,
@@ -17223,30 +16951,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-11"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
-   "mot": "classement liverpool – man utd",
-   "mot_norm": "classement liverpool - man utd",
-   "slug": "classement-liverpool-man-utd",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "classement liverpool – man utd",
-     "slug": "classement-liverpool-man-utd",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-22T19:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
     }
    ],
    "jours": 1,
@@ -17875,6 +17579,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-09"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "mehdi ben gharbia",
+   "mot_norm": "mehdi ben gharbia",
+   "slug": "mehdi-ben-gharbia",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "mehdi ben gharbia",
+     "slug": "mehdi-ben-gharbia",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-22T19:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     }
    ],
    "jours": 1,
@@ -18758,78 +18486,6 @@
    "liees": []
   },
   {
-   "mot": "الطقس غدًا",
-   "mot_norm": "الطقس غدا",
-   "slug": "الطقس-غدا",
-   "langue": "ar",
-   "categorie": "meteo",
-   "episodes": [
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-19T20:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-19"
-    },
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-16T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-16"
-    },
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-11-25T21:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-25"
-    },
-    {
-     "mot": "الطقس غدًا",
-     "slug": "الطقس-غدا",
-     "langue": "ar",
-     "categorie": "meteo",
-     "volume": 200,
-     "hausse": 50,
-     "debut": "2026-10-29T21:20:00",
-     "fin": "2026-10-29T22:10:00",
-     "liees": [],
-     "jour": "2026-10-29"
-    }
-   ],
-   "jours": 5,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "المستقبل الرياضي بقابس",
    "mot_norm": "المستقبل الرياضي بقابس",
    "slug": "المستقبل-الرياضي-بقابس",
@@ -19283,6 +18939,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-08"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "ليبيا",
+   "mot_norm": "ليبيا",
+   "slug": "ليبيا",
+   "langue": "ar",
+   "categorie": "politique",
+   "episodes": [
+    {
+     "mot": "ليبيا",
+     "slug": "ليبيا",
+     "langue": "ar",
+     "categorie": "politique",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-22T15:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     }
    ],
    "jours": 1,
@@ -20956,30 +20636,6 @@
    "liees": []
   },
   {
-   "mot": "marseille – le mans",
-   "mot_norm": "marseille - le mans",
-   "slug": "marseille-le-mans",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "marseille – le mans",
-     "slug": "marseille-le-mans",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-22T21:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "marseille – nice",
    "mot_norm": "marseille - nice",
    "slug": "marseille-nice",
@@ -21021,6 +20677,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-05"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "meteo di domani",
+   "mot_norm": "meteo di domani",
+   "slug": "meteo-di-domani",
+   "langue": "fr",
+   "categorie": "meteo",
+   "episodes": [
+    {
+     "mot": "meteo di domani",
+     "slug": "meteo-di-domani",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-22T21:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     }
    ],
    "jours": 1,
@@ -21117,6 +20797,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-17"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "précipitations",
+   "mot_norm": "precipitations",
+   "slug": "precipitations",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "précipitations",
+     "slug": "precipitations",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-22T17:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-22"
     }
    ],
    "jours": 1,
@@ -22228,30 +21932,6 @@
    "liees": []
   },
   {
-   "mot": "كأس تونس لكرة القدم",
-   "mot_norm": "كاس تونس لكره القدم",
-   "slug": "كاس-تونس-لكره-القدم",
-   "langue": "ar",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "كأس تونس لكرة القدم",
-     "slug": "كاس-تونس-لكره-القدم",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-22T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "لوموند ديبلوماتيك",
    "mot_norm": "لوموند ديبلوماتيك",
    "slug": "لوموند-ديبلوماتيك",
@@ -22437,6 +22117,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-06"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "موعد اذان المغرب",
+   "mot_norm": "موعد اذان المغرب",
+   "slug": "موعد-اذان-المغرب",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "موعد اذان المغرب",
+     "slug": "موعد-اذان-المغرب",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-21T17:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-21"
     }
    ],
    "jours": 1,
@@ -23164,30 +22868,6 @@
    "liees": []
   },
   {
-   "mot": "leïla jaffel",
-   "mot_norm": "leila jaffel",
-   "slug": "leila-jaffel",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "leïla jaffel",
-     "slug": "leila-jaffel",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-22T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-22"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "loi de finances",
    "mot_norm": "loi de finances",
    "slug": "loi-de-finances",
@@ -23685,30 +23365,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-17"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "موعد اذان المغرب",
-   "mot_norm": "موعد اذان المغرب",
-   "slug": "موعد-اذان-المغرب",
-   "langue": "ar",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "موعد اذان المغرب",
-     "slug": "موعد-اذان-المغرب",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-21T17:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     }
    ],
    "jours": 1,
