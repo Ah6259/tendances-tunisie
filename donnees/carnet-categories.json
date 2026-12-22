@@ -1,11 +1,11 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
    "mot": "weather tomorrow",
-   "fois": 9,
-   "volume": 1000
+   "fois": 10,
+   "volume": 2000
   },
   {
    "mot": "weather",
@@ -673,6 +673,11 @@
    "volume": 500
   },
   {
+   "mot": "mehdi ben gharbia",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -994,11 +999,6 @@
   },
   {
    "mot": "محمد صلاح",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "راشد الغنوشي",
    "fois": 1,
    "volume": 200
   }
