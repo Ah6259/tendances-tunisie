@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -148,6 +148,11 @@
    "volume": 500
   },
   {
+   "mot": "al nassr",
+   "fois": 2,
+   "volume": 500
+  },
+  {
    "mot": "retraite",
    "fois": 2,
    "volume": 500
@@ -214,6 +219,11 @@
   },
   {
    "mot": "10",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "موعد اذان المغرب",
    "fois": 2,
    "volume": 200
   },
@@ -989,16 +999,6 @@
   },
   {
    "mot": "al ittihad – al-ahli saudi",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "واتساب",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "journaliste",
    "fois": 1,
    "volume": 200
   }
