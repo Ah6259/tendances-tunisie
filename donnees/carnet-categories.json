@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -114,6 +114,11 @@
   },
   {
    "mot": "الخطوط التونسية",
+   "fois": 2,
+   "volume": 1000
+  },
+  {
+   "mot": "titre de séjour",
    "fois": 2,
    "volume": 1000
   },
@@ -524,6 +529,11 @@
   },
   {
    "mot": "clint eastwood",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "وقود",
    "fois": 1,
    "volume": 1000
   },
@@ -989,16 +999,6 @@
   },
   {
    "mot": "prison",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "هاني مهنا",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "spotify",
    "fois": 1,
    "volume": 200
   }
