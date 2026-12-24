@@ -22486,8 +22486,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-23T15:19:00",
-   "vu_dernier": "2026-12-23T15:19:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -22506,8 +22506,8 @@
    "codes": [],
    "categorie": "meteo",
    "vu_premier": "2026-12-23T15:19:00",
-   "vu_dernier": "2026-12-23T15:19:00",
-   "releves": 1,
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -22526,8 +22526,8 @@
    "codes": [],
    "categorie": "meteo",
    "vu_premier": "2026-12-24T00:28:07",
-   "vu_dernier": "2026-12-24T00:28:07",
-   "releves": 1,
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -22546,8 +22546,8 @@
    "codes": [],
    "categorie": "administration",
    "vu_premier": "2026-12-24T00:28:07",
-   "vu_dernier": "2026-12-24T00:28:07",
-   "releves": 1,
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -22712,7 +22712,127 @@
    "sources": [
     "rss"
    ]
+  },
+  "موت|499475": {
+   "mot": "موت",
+   "mot_norm": "موت",
+   "langue": "ar",
+   "debut": "2026-12-24T12:20:00",
+   "debut_ts": 1798111200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "انيس الونيفي|499472": {
+   "mot": "أنيس الونيفي",
+   "mot_norm": "انيس الونيفي",
+   "langue": "ar",
+   "debut": "2026-12-24T09:10:00",
+   "debut_ts": 1798099800,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "anis lounifi|499471": {
+   "mot": "anis lounifi",
+   "mot_norm": "anis lounifi",
+   "langue": "fr",
+   "debut": "2026-12-24T08:50:00",
+   "debut_ts": 1798098600,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "تونس|499469": {
+   "mot": "تونس",
+   "mot_norm": "تونس",
+   "langue": "ar",
+   "debut": "2026-12-24T06:00:00",
+   "debut_ts": 1798088400,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "tiktok|499464": {
+   "mot": "tiktok",
+   "mot_norm": "tiktok",
+   "langue": "fr",
+   "debut": "2026-12-24T01:20:00",
+   "debut_ts": 1798071600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "technologie",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "kick|499463": {
+   "mot": "kick",
+   "mot_norm": "kick",
+   "langue": "fr",
+   "debut": "2026-12-24T00:40:00",
+   "debut_ts": 1798069200,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-24T15:19:53",
+   "vu_dernier": "2026-12-24T15:19:53",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-24T00:28:07"
+ "maj": "2026-12-24T15:19:53"
 }

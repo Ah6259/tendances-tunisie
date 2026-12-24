@@ -18,7 +18,17 @@
    "volume": 5000
   },
   {
+   "mot": "kick",
+   "fois": 4,
+   "volume": 5000
+  },
+  {
    "mot": "ثعبان",
+   "fois": 4,
+   "volume": 2000
+  },
+  {
+   "mot": "تونس",
    "fois": 4,
    "volume": 2000
   },
@@ -26,16 +36,6 @@
    "mot": "fcb",
    "fois": 4,
    "volume": 500
-  },
-  {
-   "mot": "kick",
-   "fois": 3,
-   "volume": 5000
-  },
-  {
-   "mot": "تونس",
-   "fois": 3,
-   "volume": 2000
   },
   {
    "mot": "twitch",
@@ -339,6 +339,16 @@
   },
   {
    "mot": "málaga vs barcelona",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "أنيس الونيفي",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "anis lounifi",
    "fois": 1,
    "volume": 2000
   },
@@ -989,16 +999,6 @@
   },
   {
    "mot": "spotify",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "elche – séville",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "al ittihad – al-ahli saudi",
    "fois": 1,
    "volume": 200
   }
