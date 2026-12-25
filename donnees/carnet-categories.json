@@ -53,6 +53,11 @@
    "volume": 1000
   },
   {
+   "mot": "خبر",
+   "fois": 3,
+   "volume": 1000
+  },
+  {
    "mot": "bet365",
    "fois": 3,
    "volume": 1000
@@ -78,6 +83,11 @@
    "volume": 200
   },
   {
+   "mot": "cab",
+   "fois": 3,
+   "volume": 200
+  },
+  {
    "mot": "gta 6",
    "fois": 2,
    "volume": 2000
@@ -99,11 +109,6 @@
   },
   {
    "mot": "ماهر الكنزاري",
-   "fois": 2,
-   "volume": 1000
-  },
-  {
-   "mot": "خبر",
    "fois": 2,
    "volume": 1000
   },
@@ -204,11 +209,6 @@
   },
   {
    "mot": "نقابة",
-   "fois": 2,
-   "volume": 200
-  },
-  {
-   "mot": "cab",
    "fois": 2,
    "volume": 200
   },
@@ -538,6 +538,16 @@
    "volume": 1000
   },
   {
+   "mot": "حكم قضائي",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
+   "mot": "association des magistrats tunisiens",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
    "mot": "تهريب",
    "fois": 1,
    "volume": 500
@@ -709,6 +719,11 @@
   },
   {
    "mot": "mehdi ben gharbia",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "وليد الركراكي",
    "fois": 1,
    "volume": 500
   },
@@ -984,21 +999,6 @@
   },
   {
    "mot": "فساد",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "elina svitolina",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "منخفض جوي",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "prison",
    "fois": 1,
    "volume": 200
   }
