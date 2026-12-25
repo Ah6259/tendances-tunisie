@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -13,12 +13,12 @@
    "volume": 2000
   },
   {
-   "mot": "flashscore",
-   "fois": 4,
+   "mot": "kick",
+   "fois": 5,
    "volume": 5000
   },
   {
-   "mot": "kick",
+   "mot": "flashscore",
    "fois": 4,
    "volume": 5000
   },
@@ -73,17 +73,17 @@
    "volume": 500
   },
   {
+   "mot": "cab",
+   "fois": 3,
+   "volume": 500
+  },
+  {
    "mot": "sports",
    "fois": 3,
    "volume": 200
   },
   {
    "mot": "babnet",
-   "fois": 3,
-   "volume": 200
-  },
-  {
-   "mot": "cab",
    "fois": 3,
    "volume": 200
   },
@@ -159,6 +159,11 @@
   },
   {
    "mot": "al nassr",
+   "fois": 2,
+   "volume": 500
+  },
+  {
+   "mot": "فاطمة المسدي",
    "fois": 2,
    "volume": 500
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "النهار",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "فساد",
    "fois": 1,
    "volume": 200
   }
