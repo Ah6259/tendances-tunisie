@@ -43,6 +43,11 @@
    "volume": 2000
   },
   {
+   "mot": "خصم",
+   "fois": 3,
+   "volume": 1000
+  },
+  {
    "mot": "tunisie",
    "fois": 3,
    "volume": 1000
@@ -96,11 +101,6 @@
    "mot": "taraji",
    "fois": 2,
    "volume": 2000
-  },
-  {
-   "mot": "خصم",
-   "fois": 2,
-   "volume": 1000
   },
   {
    "mot": "إصابة",
@@ -249,6 +249,11 @@
   },
   {
    "mot": "barcelone – celta vigo",
+   "fois": 1,
+   "volume": 10000
+  },
+  {
+   "mot": "ben guerdane – es tunis",
    "fois": 1,
    "volume": 10000
   },
@@ -553,6 +558,11 @@
    "volume": 1000
   },
   {
+   "mot": "هشام المشيشي",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
    "mot": "تهريب",
    "fois": 1,
    "volume": 500
@@ -729,6 +739,16 @@
   },
   {
    "mot": "وليد الركراكي",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "ben guerdane vs es tunis",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "mohamed amine madani",
    "fois": 1,
    "volume": 500
   },
@@ -979,26 +999,6 @@
   },
   {
    "mot": "rima hassan",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "المستقبل الرياضي بالمرسى",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "spotify wrapped",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "grêle",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "النهار",
    "fois": 1,
    "volume": 200
   }
