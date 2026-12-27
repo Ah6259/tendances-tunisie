@@ -4,7 +4,7 @@
  "mots": [
   {
    "mot": "weather tomorrow",
-   "fois": 10,
+   "fois": 11,
    "volume": 2000
   },
   {
@@ -248,6 +248,11 @@
    "volume": 100
   },
   {
+   "mot": "harry potter",
+   "fois": 2,
+   "volume": 100
+  },
+  {
    "mot": "es tunis – zarzis",
    "fois": 1,
    "volume": 20000
@@ -374,6 +379,11 @@
   },
   {
    "mot": "الرائد الرسمي للجمهورية التونسية",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "man utd – nottm forest",
    "fois": 1,
    "volume": 2000
   },
@@ -989,16 +999,6 @@
   },
   {
    "mot": "ميزانية",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "rayan cherki",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "avion",
    "fois": 1,
    "volume": 200
   }
