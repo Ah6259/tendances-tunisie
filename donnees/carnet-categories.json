@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-27",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -369,6 +369,11 @@
   },
   {
    "mot": "anis lounifi",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "الرائد الرسمي للجمهورية التونسية",
    "fois": 1,
    "volume": 2000
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "avion",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "hiver",
    "fois": 1,
    "volume": 200
   }

@@ -23566,8 +23566,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-26T23:21:45",
-   "vu_dernier": "2026-12-26T23:21:45",
-   "releves": 1,
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -23580,14 +23580,14 @@
    "debut": "2026-12-26T18:50:00",
    "debut_ts": 1798307400,
    "fin": null,
-   "volume": 1000,
+   "volume": 5000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "energie",
    "vu_premier": "2026-12-26T23:21:45",
-   "vu_dernier": "2026-12-26T23:21:45",
-   "releves": 1,
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -23606,8 +23606,8 @@
    "codes": [],
    "categorie": "football",
    "vu_premier": "2026-12-26T23:21:45",
-   "vu_dernier": "2026-12-26T23:21:45",
-   "releves": 1,
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -23752,7 +23752,147 @@
    "sources": [
     "rss"
    ]
+  },
+  "ligue 1 tunisienne|499549": {
+   "mot": "ligue 1 tunisienne",
+   "mot_norm": "ligue 1 tunisienne",
+   "langue": "fr",
+   "debut": "2026-12-27T14:20:00",
+   "debut_ts": 1798377600,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "cs sfaxien - metlaoui|499548": {
+   "mot": "cs sfaxien – métlaoui",
+   "mot_norm": "cs sfaxien - metlaoui",
+   "langue": "fr",
+   "debut": "2026-12-27T13:50:00",
+   "debut_ts": 1798375800,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "club africain - hammam-lif|499548": {
+   "mot": "club africain – hammam-lif",
+   "mot_norm": "club africain - hammam-lif",
+   "langue": "fr",
+   "debut": "2026-12-27T13:30:00",
+   "debut_ts": 1798374600,
+   "fin": null,
+   "volume": 5000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الرايد الرسمي للجمهوريه التونسيه|499545": {
+   "mot": "الرائد الرسمي للجمهورية التونسية",
+   "mot_norm": "الرايد الرسمي للجمهوريه التونسيه",
+   "langue": "ar",
+   "debut": "2026-12-27T10:50:00",
+   "debut_ts": 1798365000,
+   "fin": null,
+   "volume": 2000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "aryna sabalenka|499545": {
+   "mot": "aryna sabalenka",
+   "mot_norm": "aryna sabalenka",
+   "langue": "fr",
+   "debut": "2026-12-27T10:10:00",
+   "debut_ts": 1798362600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "depute|499545": {
+   "mot": "député",
+   "mot_norm": "depute",
+   "langue": "fr",
+   "debut": "2026-12-27T10:10:00",
+   "debut_ts": 1798362600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "ممثل|499542": {
+   "mot": "ممثل",
+   "mot_norm": "ممثل",
+   "langue": "ar",
+   "debut": "2026-12-27T07:30:00",
+   "debut_ts": 1798353000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "divertissement",
+   "vu_premier": "2026-12-27T14:56:45",
+   "vu_dernier": "2026-12-27T14:56:45",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-26T23:21:45"
+ "maj": "2026-12-27T14:56:45"
 }
