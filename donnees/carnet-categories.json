@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -91,6 +91,11 @@
    "mot": "babnet",
    "fois": 3,
    "volume": 200
+  },
+  {
+   "mot": "تهريب",
+   "fois": 2,
+   "volume": 2000
   },
   {
    "mot": "gta 6",
@@ -583,9 +588,9 @@
    "volume": 1000
   },
   {
-   "mot": "تهريب",
+   "mot": "cuba",
    "fois": 1,
-   "volume": 500
+   "volume": 1000
   },
   {
    "mot": "طائر",
@@ -769,6 +774,21 @@
   },
   {
    "mot": "mohamed amine madani",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "تهريب المخدرات",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "limogeage",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "كوبا",
    "fois": 1,
    "volume": 500
   },
@@ -979,26 +999,6 @@
   },
   {
    "mot": "francesca albanese",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "benyamin netanyahou",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "حاخام",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "مصرف",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "ميزانية",
    "fois": 1,
    "volume": 200
   }
