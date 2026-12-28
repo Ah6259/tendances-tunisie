@@ -1,9 +1,9 @@
 {
- "maj": "2026-12-27T23:37:17",
- "jour": "2026-12-27",
+ "maj": "2026-12-28T18:13:52",
+ "jour": "2026-12-28",
  "totaux": {
-  "tendances": 1101,
-  "mots_distincts": 790,
+  "tendances": 1111,
+  "mots_distincts": 798,
   "aujourdhui": 17,
   "semaine": 121,
   "mois": 482,
@@ -12,18 +12,6 @@
  },
  "aujourdhui": [
   {
-   "mot": "classement club africain – club sportif de hammam lif",
-   "slug": "classement-club-africain-club-sportif-de-hammam-lif",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-12-27T17:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
    "mot": "météo demain",
    "slug": "meteo-demain",
    "langue": "fr",
@@ -31,18 +19,6 @@
    "volume": 20000,
    "hausse": null,
    "debut": "2026-12-27T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
-   "mot": "club africain – hammam-lif",
-   "slug": "club-africain-hammam-lif",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 5000,
-   "hausse": null,
-   "debut": "2026-12-27T13:30:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-27"
@@ -60,30 +36,6 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "ligue 1 tunisienne",
-   "slug": "ligue-1-tunisienne",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-27T14:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
-   "mot": "man utd – nottm forest",
-   "slug": "man-utd-nottm-forest",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-27T16:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
    "mot": "weather tomorrow",
    "slug": "weather-tomorrow",
    "langue": "fr",
@@ -96,28 +48,40 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "الرائد الرسمي للجمهورية التونسية",
-   "slug": "الرايد-الرسمي-للجمهوريه-التونسيه",
+   "mot": "تهريب",
+   "slug": "تهريب",
    "langue": "ar",
    "categorie": "autre",
    "volume": 2000,
    "hausse": null,
-   "debut": "2026-12-27T10:50:00",
+   "debut": "2026-12-28T14:50:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
-   "mot": "cs sfaxien – métlaoui",
-   "slug": "cs-sfaxien-metlaoui",
+   "mot": "cuba",
+   "slug": "cuba",
    "langue": "fr",
-   "categorie": "football",
+   "categorie": "autre",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-27T13:50:00",
+   "debut": "2026-12-28T10:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "carburant",
+   "slug": "carburant",
+   "langue": "fr",
+   "categorie": "automobile",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T12:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
   },
   {
    "mot": "classement crystal palace – arsenal",
@@ -144,6 +108,18 @@
    "jour": "2026-12-27"
   },
   {
+   "mot": "limogeage",
+   "slug": "limogeage",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T14:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "pyramids – zamalek",
    "slug": "pyramids-zamalek",
    "langue": "fr",
@@ -156,40 +132,52 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "ممثل",
-   "slug": "ممثل",
+   "mot": "تهريب المخدرات",
+   "slug": "تهريب-المخدرات",
    "langue": "ar",
-   "categorie": "divertissement",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-27T07:30:00",
+   "debut": "2026-12-28T15:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
-   "mot": "aryna sabalenka",
-   "slug": "aryna-sabalenka",
+   "mot": "كوبا",
+   "slug": "كوبا",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T11:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "mirra andreeva",
+   "slug": "mirra-andreeva",
    "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-27T10:10:00",
+   "debut": "2026-12-28T12:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
-   "mot": "député",
-   "slug": "depute",
+   "mot": "temps",
+   "slug": "temps",
    "langue": "fr",
-   "categorie": "autre",
+   "categorie": "meteo",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-27T10:10:00",
+   "debut": "2026-12-28T16:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
    "mot": "الطقس غدًا",
@@ -204,16 +192,28 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "harry potter",
-   "slug": "harry-potter",
-   "langue": "fr",
+   "mot": "خالد المليتي",
+   "slug": "خالد-المليتي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-28T10:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "الأولمبي الباجي",
+   "slug": "الاولمبي-الباجي",
+   "langue": "ar",
    "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-27T18:10:00",
+   "debut": "2026-12-28T16:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   }
  ],
  "semaine": [
@@ -518,6 +518,18 @@
    "jour": "2026-12-25"
   },
   {
+   "mot": "تهريب",
+   "slug": "تهريب",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-28T14:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "تونس",
    "slug": "تونس",
    "langue": "ar",
@@ -602,6 +614,18 @@
    "jour": "2026-12-27"
   },
   {
+   "mot": "cuba",
+   "slug": "cuba",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-28T10:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "es tunis vs zarzis",
    "slug": "es-tunis-vs-zarzis",
    "langue": "fr",
@@ -636,18 +660,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
-  },
-  {
-   "mot": "mouloudia club d'alger",
-   "slug": "mouloudia-club-d-alger",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-21T06:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "titre de séjour",
@@ -746,18 +758,6 @@
    "jour": "2026-12-25"
   },
   {
-   "mot": "مولودية الجزائر",
-   "slug": "مولوديه-الجزاير",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 1000,
-   "hausse": null,
-   "debut": "2026-12-21T07:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "هشام المشيشي",
    "slug": "هشام-المشيشي",
    "langue": "ar",
@@ -830,6 +830,18 @@
    "jour": "2026-12-25"
   },
   {
+   "mot": "carburant",
+   "slug": "carburant",
+   "langue": "fr",
+   "categorie": "automobile",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T12:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "classement crystal palace – arsenal",
    "slug": "classement-crystal-palace-arsenal",
    "langue": "fr",
@@ -852,6 +864,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-27"
+  },
+  {
+   "mot": "limogeage",
+   "slug": "limogeage",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T14:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
   },
   {
    "mot": "mehdi ben gharbia",
@@ -914,6 +938,18 @@
    "jour": "2026-12-23"
   },
   {
+   "mot": "تهريب المخدرات",
+   "slug": "تهريب-المخدرات",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T15:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "زيتون",
    "slug": "زيتون",
    "langue": "ar",
@@ -938,6 +974,18 @@
    "jour": "2026-12-25"
   },
   {
+   "mot": "كوبا",
+   "slug": "كوبا",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T11:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "ليبيا",
    "slug": "ليبيا",
    "langue": "ar",
@@ -960,18 +1008,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-27"
-  },
-  {
-   "mot": "نادي الزمالك",
-   "slug": "نادي-الزمالك",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-21T09:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "نجلاء بدر",
@@ -1166,6 +1202,18 @@
    "jour": "2026-12-23"
   },
   {
+   "mot": "mirra andreeva",
+   "slug": "mirra-andreeva",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-28T12:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "précipitations",
    "slug": "precipitations",
    "langue": "fr",
@@ -1220,10 +1268,10 @@
    "categorie": "meteo",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-21T17:10:00",
+   "debut": "2026-12-28T16:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-28"
   },
   {
    "mot": "tiktok",
@@ -1334,16 +1382,16 @@
    "jour": "2026-12-23"
   },
   {
-   "mot": "تلوث المياه",
-   "slug": "تلوث-المياه",
+   "mot": "خالد المليتي",
+   "slug": "خالد-المليتي",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-21T13:50:00",
+   "debut": "2026-12-28T10:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-21"
+   "jour": "2026-12-28"
   },
   {
    "mot": "خصم",
@@ -1368,18 +1416,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-26"
-  },
-  {
-   "mot": "مباراة النادي الإفريقي",
-   "slug": "مباراه-النادي-الافريقي",
-   "langue": "ar",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T16:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "مدير رياضي",
@@ -1430,18 +1466,6 @@
    "jour": "2026-12-24"
   },
   {
-   "mot": "موعد اذان المغرب",
-   "slug": "موعد-اذان-المغرب",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T17:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
    "mot": "ناجي الجويني",
    "slug": "ناجي-الجويني",
    "langue": "ar",
@@ -1464,30 +1488,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
-  },
-  {
-   "mot": "يانغ أفريكانز",
-   "slug": "يانغ-افريكانز",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-21T14:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
-  },
-  {
-   "mot": "2027",
-   "slug": "2027",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T16:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "championnat",
@@ -1610,6 +1610,18 @@
    "jour": "2026-12-25"
   },
   {
+   "mot": "الأولمبي الباجي",
+   "slug": "الاولمبي-الباجي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-28T16:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "بطولة تونس",
    "slug": "بطوله-تونس",
    "langue": "ar",
@@ -1620,18 +1632,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-26"
-  },
-  {
-   "mot": "ثعبان",
-   "slug": "ثعبان",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-21T15:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-21"
   },
   {
    "mot": "فساد",
@@ -1672,30 +1672,6 @@
  ],
  "nouveautes": [
   {
-   "mot": "classement club africain – club sportif de hammam lif",
-   "slug": "classement-club-africain-club-sportif-de-hammam-lif",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 20000,
-   "hausse": null,
-   "debut": "2026-12-27T17:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
-   "mot": "club africain – hammam-lif",
-   "slug": "club-africain-hammam-lif",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 5000,
-   "hausse": null,
-   "debut": "2026-12-27T13:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
    "mot": "crystal palace – arsenal",
    "slug": "crystal-palace-arsenal",
    "langue": "fr",
@@ -1708,40 +1684,28 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "man utd – nottm forest",
-   "slug": "man-utd-nottm-forest",
+   "mot": "cuba",
+   "slug": "cuba",
    "langue": "fr",
    "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-27T16:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
-   "mot": "الرائد الرسمي للجمهورية التونسية",
-   "slug": "الرايد-الرسمي-للجمهوريه-التونسيه",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-27T10:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-27"
-  },
-  {
-   "mot": "cs sfaxien – métlaoui",
-   "slug": "cs-sfaxien-metlaoui",
-   "langue": "fr",
-   "categorie": "football",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-27T13:50:00",
+   "debut": "2026-12-28T10:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "carburant",
+   "slug": "carburant",
+   "langue": "fr",
+   "categorie": "automobile",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T12:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
   },
   {
    "mot": "classement crystal palace – arsenal",
@@ -1768,6 +1732,18 @@
    "jour": "2026-12-27"
   },
   {
+   "mot": "limogeage",
+   "slug": "limogeage",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T14:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
    "mot": "pyramids – zamalek",
    "slug": "pyramids-zamalek",
    "langue": "fr",
@@ -1780,40 +1756,64 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "ممثل",
-   "slug": "ممثل",
+   "mot": "تهريب المخدرات",
+   "slug": "تهريب-المخدرات",
    "langue": "ar",
-   "categorie": "divertissement",
+   "categorie": "autre",
    "volume": 500,
    "hausse": null,
-   "debut": "2026-12-27T07:30:00",
+   "debut": "2026-12-28T15:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
-   "mot": "aryna sabalenka",
-   "slug": "aryna-sabalenka",
+   "mot": "كوبا",
+   "slug": "كوبا",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-28T11:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "mirra andreeva",
+   "slug": "mirra-andreeva",
    "langue": "fr",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-27T10:10:00",
+   "debut": "2026-12-28T12:10:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
   },
   {
-   "mot": "député",
-   "slug": "depute",
-   "langue": "fr",
+   "mot": "خالد المليتي",
+   "slug": "خالد-المليتي",
+   "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-27T10:10:00",
+   "debut": "2026-12-28T10:00:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-27"
+   "jour": "2026-12-28"
+  },
+  {
+   "mot": "الأولمبي الباجي",
+   "slug": "الاولمبي-الباجي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-28T16:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-28"
   }
  ],
  "hausses": [
@@ -2192,6 +2192,18 @@
    "jour": "2026-12-16"
   },
   {
+   "mot": "mouloudia club d'alger",
+   "slug": "mouloudia-club-d-alger",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-21T06:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
+  },
+  {
    "mot": "psg",
    "slug": "psg",
    "langue": "fr",
@@ -2238,6 +2250,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-16"
+  },
+  {
+   "mot": "مولودية الجزائر",
+   "slug": "مولوديه-الجزاير",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-21T07:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
   },
   {
    "mot": "al-fayha vs al-nassr",
@@ -2319,18 +2343,6 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-14T21:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-14"
-  },
-  {
-   "mot": "pluie",
-   "slug": "pluie",
-   "langue": "fr",
-   "categorie": "meteo",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-14T15:10:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-14"
@@ -2454,6 +2466,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-17"
+  },
+  {
+   "mot": "نادي الزمالك",
+   "slug": "نادي-الزمالك",
+   "langue": "ar",
+   "categorie": "football",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-21T09:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-21"
   },
   {
    "mot": "وزارة التربية الوطنية",
@@ -2634,30 +2658,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-15"
-  },
-  {
-   "mot": "prisonnier politique",
-   "slug": "prisonnier-politique",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-17T06:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-17"
-  },
-  {
-   "mot": "roma – juventus",
-   "slug": "roma-juventus",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-19T20:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-19"
   }
  ],
  "recurrents": [
@@ -3156,19 +3156,6 @@
    "jours": 4
   },
   {
-   "mot": "ca vs",
-   "slug": "ca-vs",
-   "langue": "fr",
-   "categorie": "football",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-11-28T13:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-11-28",
-   "jours": 6
-  },
-  {
    "mot": "النجم الرياضي الساحلي",
    "slug": "النجم-الرياضي-الساحلي",
    "langue": "ar",
@@ -3232,6 +3219,19 @@
    "liees": [],
    "jour": "2026-12-02",
    "jours": 3
+  },
+  {
+   "mot": "ca vs",
+   "slug": "ca-vs",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-05T15:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05",
+   "jours": 6
   },
   {
    "mot": "ufc",
@@ -3361,7 +3361,7 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-21",
-   "jours": 3
+   "jours": 4
   },
   {
    "mot": "yalla kora",
@@ -3474,28 +3474,41 @@
      "jour": "2026-12-26"
     }
    ],
-   "top24": [
-    {
-     "mot": "aston villa – leeds united",
-     "slug": "aston-villa-leeds-united",
-     "langue": "fr",
-     "categorie": "immobilier",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-26T13:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    }
-   ]
+   "top24": []
   },
   "automobile": {
    "fr": "Automobile",
    "ar": "السيارات",
-   "n_semaine": 0,
-   "n_mois": 0,
-   "top": [],
-   "top24": []
+   "n_semaine": 1,
+   "n_mois": 1,
+   "top": [
+    {
+     "mot": "carburant",
+     "slug": "carburant",
+     "langue": "fr",
+     "categorie": "automobile",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T12:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "top24": [
+    {
+     "mot": "carburant",
+     "slug": "carburant",
+     "langue": "fr",
+     "categorie": "automobile",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T12:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ]
   },
   "emploi": {
    "fr": "Emploi et concours",
@@ -3708,32 +3721,7 @@
      "jour": "2026-12-26"
     }
    ],
-   "top24": [
-    {
-     "mot": "كهرباء",
-     "slug": "كهرباء",
-     "langue": "ar",
-     "categorie": "energie",
-     "volume": 5000,
-     "hausse": null,
-     "debut": "2026-12-26T18:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    },
-    {
-     "mot": "الشركة التونسية للكهرباء والغاز",
-     "slug": "الشركه-التونسيه-للكهرباء-والغاز",
-     "langue": "ar",
-     "categorie": "energie",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-26T17:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    }
-   ]
+   "top24": []
   },
   "finance": {
    "fr": "Argent et banques",
@@ -3759,8 +3747,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 34,
-   "n_mois": 205,
+   "n_semaine": 31,
+   "n_mois": 198,
    "top": [
     {
      "mot": "classement club africain – club sportif de hammam lif",
@@ -3931,18 +3919,6 @@
      "jour": "2026-12-22"
     },
     {
-     "mot": "mouloudia club d'alger",
-     "slug": "mouloudia-club-d-alger",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-21T06:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
      "mot": "الرابطة التونسية المحترفة الأولى",
      "slug": "الرابطه-التونسيه-المحترفه-الاولي",
      "langue": "ar",
@@ -4027,18 +4003,6 @@
      "jour": "2026-12-26"
     },
     {
-     "mot": "نادي الزمالك",
-     "slug": "نادي-الزمالك",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-21T09:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
      "mot": "ligue 1 tunisienne",
      "slug": "ligue-1-tunisienne",
      "langue": "fr",
@@ -4097,18 +4061,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-24"
-    },
-    {
-     "mot": "مباراة النادي الإفريقي",
-     "slug": "مباراه-النادي-الافريقي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     },
     {
      "mot": "championnat",
@@ -4221,18 +4173,6 @@
      "jour": "2026-12-27"
     },
     {
-     "mot": "newcastle – manchester city",
-     "slug": "newcastle-manchester-city",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-26T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    },
-    {
      "mot": "cs sfaxien – métlaoui",
      "slug": "cs-sfaxien-metlaoui",
      "langue": "fr",
@@ -4243,30 +4183,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-27"
-    },
-    {
-     "mot": "hull city – liverpool",
-     "slug": "hull-city-liverpool",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-26T18:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    },
-    {
-     "mot": "النادي الإفريقي",
-     "slug": "النادي-الافريقي",
-     "langue": "ar",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-26T05:50:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
     },
     {
      "mot": "classement crystal palace – arsenal",
@@ -4288,6 +4204,18 @@
      "volume": 500,
      "hausse": null,
      "debut": "2026-12-27T19:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-27"
+    },
+    {
+     "mot": "pyramids – zamalek",
+     "slug": "pyramids-zamalek",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-27T19:10:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-27"
@@ -4340,7 +4268,7 @@
    "fr": "Météo",
    "ar": "الطقس",
    "n_semaine": 11,
-   "n_mois": 29,
+   "n_mois": 30,
    "top": [
     {
      "mot": "météo demain",
@@ -4433,10 +4361,10 @@
      "categorie": "meteo",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-21T17:10:00",
+     "debut": "2026-12-28T16:40:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-28"
     },
     {
      "mot": "الطقس غدًا",
@@ -4489,6 +4417,18 @@
      "jour": "2026-12-27"
     },
     {
+     "mot": "temps",
+     "slug": "temps",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-28T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
      "mot": "الطقس غدًا",
      "slug": "الطقس-غدا",
      "langue": "ar",
@@ -4533,20 +4473,7 @@
      "jour": "2026-12-26"
     }
    ],
-   "top24": [
-    {
-     "mot": "رئاسة الحكومة",
-     "slug": "رياسه-الحكومه",
-     "langue": "ar",
-     "categorie": "politique",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-26T12:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    }
-   ]
+   "top24": []
   },
   "religion": {
    "fr": "Religion et fêtes",
@@ -4559,8 +4486,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 58,
-   "n_mois": 194,
+   "n_semaine": 60,
+   "n_mois": 199,
    "top": [
     {
      "mot": "es tunis – zarzis",
@@ -4671,6 +4598,18 @@
      "jour": "2026-12-27"
     },
     {
+     "mot": "تهريب",
+     "slug": "تهريب",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-28T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
      "mot": "تونس",
      "slug": "تونس",
      "langue": "ar",
@@ -4705,6 +4644,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-23"
+    },
+    {
+     "mot": "cuba",
+     "slug": "cuba",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-28T10:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
     },
     {
      "mot": "es tunis vs zarzis",
@@ -4767,18 +4718,6 @@
      "jour": "2026-12-25"
     },
     {
-     "mot": "مولودية الجزائر",
-     "slug": "مولوديه-الجزاير",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-12-21T07:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
      "mot": "هشام المشيشي",
      "slug": "هشام-المشيشي",
      "langue": "ar",
@@ -4839,6 +4778,18 @@
      "jour": "2026-12-25"
     },
     {
+     "mot": "limogeage",
+     "slug": "limogeage",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
      "mot": "mehdi ben gharbia",
      "slug": "mehdi-ben-gharbia",
      "langue": "fr",
@@ -4863,6 +4814,18 @@
      "jour": "2026-12-26"
     },
     {
+     "mot": "تهريب المخدرات",
+     "slug": "تهريب-المخدرات",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T15:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
      "mot": "فاطمة المسدي",
      "slug": "فاطمه-المسدي",
      "langue": "ar",
@@ -4873,6 +4836,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-25"
+    },
+    {
+     "mot": "كوبا",
+     "slug": "كوبا",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T11:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
     },
     {
      "mot": "نجلاء بدر",
@@ -4995,6 +4970,18 @@
      "jour": "2026-12-25"
     },
     {
+     "mot": "mirra andreeva",
+     "slug": "mirra-andreeva",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-28T12:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
      "mot": "précipitations",
      "slug": "precipitations",
      "langue": "fr",
@@ -5067,16 +5054,16 @@
      "jour": "2026-12-23"
     },
     {
-     "mot": "تلوث المياه",
-     "slug": "تلوث-المياه",
+     "mot": "خالد المليتي",
+     "slug": "خالد-المليتي",
      "langue": "ar",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-21T13:50:00",
+     "debut": "2026-12-28T10:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-28"
     },
     {
      "mot": "خصم",
@@ -5115,18 +5102,6 @@
      "jour": "2026-12-24"
     },
     {
-     "mot": "موعد اذان المغرب",
-     "slug": "موعد-اذان-المغرب",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T17:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
      "mot": "ناجي الجويني",
      "slug": "ناجي-الجويني",
      "langue": "ar",
@@ -5137,30 +5112,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-25"
-    },
-    {
-     "mot": "يانغ أفريكانز",
-     "slug": "يانغ-افريكانز",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-21T14:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
-    },
-    {
-     "mot": "2027",
-     "slug": "2027",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-21T16:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-21"
     },
     {
      "mot": "condoléances",
@@ -5211,16 +5162,16 @@
      "jour": "2026-12-23"
     },
     {
-     "mot": "ثعبان",
-     "slug": "ثعبان",
+     "mot": "الأولمبي الباجي",
+     "slug": "الاولمبي-الباجي",
      "langue": "ar",
      "categorie": "autre",
      "volume": 100,
      "hausse": null,
-     "debut": "2026-12-21T15:40:00",
+     "debut": "2026-12-28T16:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-21"
+     "jour": "2026-12-28"
     },
     {
      "mot": "فساد",
@@ -5261,18 +5212,6 @@
    ],
    "top24": [
     {
-     "mot": "ben guerdane – es tunis",
-     "slug": "ben-guerdane-es-tunis",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 10000,
-     "hausse": null,
-     "debut": "2026-12-26T13:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
-    },
-    {
      "mot": "man utd – nottm forest",
      "slug": "man-utd-nottm-forest",
      "langue": "fr",
@@ -5309,40 +5248,64 @@
      "jour": "2026-12-27"
     },
     {
-     "mot": "هشام المشيشي",
-     "slug": "هشام-المشيشي",
+     "mot": "تهريب",
+     "slug": "تهريب",
      "langue": "ar",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-28T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
+     "mot": "cuba",
+     "slug": "cuba",
+     "langue": "fr",
      "categorie": "autre",
      "volume": 1000,
      "hausse": null,
-     "debut": "2026-12-26T11:50:00",
+     "debut": "2026-12-28T10:00:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-26"
+     "jour": "2026-12-28"
     },
     {
-     "mot": "ben guerdane vs es tunis",
-     "slug": "ben-guerdane-vs-es-tunis",
+     "mot": "limogeage",
+     "slug": "limogeage",
      "langue": "fr",
      "categorie": "autre",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-26T13:50:00",
+     "debut": "2026-12-28T14:50:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-26"
+     "jour": "2026-12-28"
     },
     {
-     "mot": "mohamed amine madani",
-     "slug": "mohamed-amine-madani",
-     "langue": "fr",
+     "mot": "تهريب المخدرات",
+     "slug": "تهريب-المخدرات",
+     "langue": "ar",
      "categorie": "autre",
      "volume": 500,
      "hausse": null,
-     "debut": "2026-12-26T12:00:00",
+     "debut": "2026-12-28T15:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-26"
+     "jour": "2026-12-28"
+    },
+    {
+     "mot": "كوبا",
+     "slug": "كوبا",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T11:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
     },
     {
      "mot": "aryna sabalenka",
@@ -5367,18 +5330,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-27"
-    },
-    {
-     "mot": "remboursement",
-     "slug": "remboursement",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-26T10:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-26"
     }
    ]
   }
@@ -5429,6 +5380,145 @@
  ],
  "historique": {
   "semaines": {
+   "2026-12-28": {
+    "n": 10,
+    "top": [
+     {
+      "mot": "تهريب",
+      "slug": "تهريب",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-28T14:50:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "cuba",
+      "slug": "cuba",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 1000,
+      "hausse": null,
+      "debut": "2026-12-28T10:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "carburant",
+      "slug": "carburant",
+      "langue": "fr",
+      "categorie": "automobile",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-28T12:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "limogeage",
+      "slug": "limogeage",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-28T14:50:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "تهريب المخدرات",
+      "slug": "تهريب-المخدرات",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-28T15:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "كوبا",
+      "slug": "كوبا",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 500,
+      "hausse": null,
+      "debut": "2026-12-28T11:30:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "mirra andreeva",
+      "slug": "mirra-andreeva",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 200,
+      "hausse": null,
+      "debut": "2026-12-28T12:10:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "temps",
+      "slug": "temps",
+      "langue": "fr",
+      "categorie": "meteo",
+      "volume": 200,
+      "hausse": null,
+      "debut": "2026-12-28T16:40:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "خالد المليتي",
+      "slug": "خالد-المليتي",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 200,
+      "hausse": null,
+      "debut": "2026-12-28T10:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     },
+     {
+      "mot": "الأولمبي الباجي",
+      "slug": "الاولمبي-الباجي",
+      "langue": "ar",
+      "categorie": "autre",
+      "volume": 100,
+      "hausse": null,
+      "debut": "2026-12-28T16:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-28"
+     }
+    ],
+    "categories": [
+     {
+      "cle": "autre",
+      "n": 8
+     },
+     {
+      "cle": "meteo",
+      "n": 1
+     },
+     {
+      "cle": "automobile",
+      "n": 1
+     }
+    ]
+   },
    "2026-12-21": {
     "n": 121,
     "top": [
@@ -7217,7 +7307,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 430,
+    "n": 440,
     "top": [
      {
       "mot": "météo demain",
@@ -7342,16 +7432,16 @@
     ],
     "categories": [
      {
+      "cle": "autre",
+      "n": 184
+     },
+     {
       "cle": "football",
       "n": 177
      },
      {
-      "cle": "autre",
-      "n": 176
-     },
-     {
       "cle": "meteo",
-      "n": 27
+      "n": 28
      },
      {
       "cle": "administration",
@@ -7399,6 +7489,10 @@
      },
      {
       "cle": "education",
+      "n": 1
+     },
+     {
+      "cle": "automobile",
       "n": 1
      }
     ]
@@ -7831,18 +7925,6 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "appartement paris",
-    "langue": "fr",
-    "categorie": "immobilier",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "beneva",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "cafe coton",
     "langue": "fr",
     "categorie": "autre",
@@ -7855,46 +7937,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "carrefour livraison",
-    "langue": "fr",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "chat gpt astra 6.3",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "chien loup blanc",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "cineville",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "cnam contact telephonique",
-    "langue": "fr",
-    "categorie": "sante",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "cnam nabeul telephone",
     "langue": "fr",
     "categorie": "sante",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "cnss jemmel",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "combien coûte",
@@ -7903,58 +7949,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "concours cnfcpp tn",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "coupe de france 2027",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "coupe dégradée femme court",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "demande aide carburant",
-    "langue": "fr",
-    "categorie": "automobile",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "dinar tunisien vers dinar algérien",
-    "langue": "fr",
-    "categorie": "finance",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "efootball shop coins",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "film give me some sugar",
     "langue": "fr",
     "categorie": "divertissement",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "hainan chine",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "hopital saint joseph paris",
-    "langue": "fr",
-    "categorie": "sante",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "hull city – liverpool composition",
@@ -7975,28 +7973,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "jumia com tunisie",
-    "langue": "fr",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "l2y store",
     "langue": "fr",
     "categorie": "autre",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "light wars ar android",
-    "langue": "fr",
-    "categorie": "technologie",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "ligue de tunis",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "maison mohamed mounir",
@@ -8011,46 +7991,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "match club africain mc alger",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "medecin pour hémorroïdes",
-    "langue": "fr",
-    "categorie": "sante",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "meilleur buteur ligue des champions 2026",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "meteo bourges",
     "langue": "fr",
     "categorie": "meteo",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "meteo bretagne",
-    "langue": "fr",
-    "categorie": "meteo",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "naya apps",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "oichikonnyaku",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "okx money",
@@ -8059,70 +8003,16 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "ou regarder",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "ou va ma france",
     "langue": "fr",
     "categorie": "politique",
     "apparu": "2026-12-27"
    },
    {
-    "mot": "pathe tunis",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "prix de briare 2025",
-    "langue": "fr",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "prix de strasbourg",
     "langue": "fr",
     "categorie": "commerce",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "prix du carburant aujourd'hui autour de moi",
-    "langue": "fr",
-    "categorie": "automobile",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "prix jcc 2026",
-    "langue": "fr",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "prix occasion",
-    "langue": "fr",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "qi scrabble",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "recrutement finances gov ma inscription concours 2026",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "resultat match ca vs mouloudia",
-    "langue": "fr",
-    "categorie": "education",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "samsung galaxy fold",
@@ -8137,40 +8027,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "steg bizerte contact",
-    "langue": "fr",
-    "categorie": "energie",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "tabligh",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "tayara voiture citroen saxo",
     "langue": "fr",
     "categorie": "automobile",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "tunigazelle sahbk rajel 3",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "tunis replay",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "tunis tanzanie",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "tunisie heure",
@@ -8191,40 +8051,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "zamalek – young africans",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "ارض بور",
     "langue": "ar",
     "categorie": "autre",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "ارض خصبة",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "اسعار تليفون اوبو",
-    "langue": "ar",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "افضل حارس في العالم",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "انتداب متصرفين",
-    "langue": "ar",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "انيس الونيفي",
@@ -8245,22 +8075,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "ترتيبات النادى الافريقى – مولودية الجزائر",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "تسجيل دخول تليجرام",
     "langue": "ar",
     "categorie": "education",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "تكوين مهني بالفرنسية",
-    "langue": "ar",
-    "categorie": "education",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "جنات مهيب",
@@ -8269,34 +8087,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "جورج عاصي",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "حب لم ينطفئ",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "حليب الصويا تونس",
     "langue": "ar",
     "categorie": "commerce",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "حليب خالي الدسم تونس",
-    "langue": "ar",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "خروج امن",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "خزان مائي",
@@ -8311,40 +8105,16 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "دواء للمغص للاطفال",
-    "langue": "ar",
-    "categorie": "sante",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "ذكاء يغلب الثراء مدبلج",
     "langue": "ar",
     "categorie": "autre",
     "apparu": "2026-12-27"
    },
    {
-    "mot": "راعي البقر يغزو المدينة كل الجميلات يعشقني",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "رمضان 2027 متى يبدأ ومتى ينتهي",
-    "langue": "ar",
-    "categorie": "religion",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "ريهام تك لولو",
     "langue": "ar",
     "categorie": "autre",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "زوجة أحمد الأندلسي",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "زوجة انيس الونيفي",
@@ -8359,46 +8129,16 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "سعر تذكرة صاحبك راجل 3",
-    "langue": "ar",
-    "categorie": "commerce",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "شراب التوت 151",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "صاحبك راجل 3 telegram",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "طفل صغير تونسي",
     "langue": "ar",
     "categorie": "autre",
     "apparu": "2026-12-27"
    },
    {
-    "mot": "طفل طلعة",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "طقس 27 ديسمبر 2026",
     "langue": "ar",
     "categorie": "meteo",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "طليقة احمد الاندلسي",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "عائشة الطويلة",
@@ -8413,18 +8153,6 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "عريس من عالم اخر",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "غادة رزق",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "غزوة العبادلة",
     "langue": "ar",
     "categorie": "autre",
@@ -8437,40 +8165,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "فيلم proxies",
-    "langue": "ar",
-    "categorie": "divertissement",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "قرض التحدي الفلاحي",
-    "langue": "ar",
-    "categorie": "finance",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "كاس الكاف",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "كوره لايف",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "لاعب محمد امين مداني",
     "langue": "ar",
     "categorie": "football",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "مباراة الافريقي ومولودية الجزائر",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "مباراة الترجي اليوم مباشر على الوطنية 2",
@@ -8491,46 +8189,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "مستشفى الملك فيصل",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "مناظرة المركز الوطني للتكوين المستمر والترقية المهنية",
-    "langue": "ar",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "منزل السيد إبراهيم المحترم",
-    "langue": "ar",
-    "categorie": "immobilier",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "نتائج مباريات دوري ابطال افريقيا",
-    "langue": "ar",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "نور تغزو العائلة الثرية",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "هاتف في تونس",
     "langue": "ar",
     "categorie": "technologie",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "هاينان",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "هذا البحر سوف يفيض الحلقة 44",
@@ -8545,28 +8207,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "وظائف العرب",
-    "langue": "ar",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "وين نلقاه",
     "langue": "ar",
     "categorie": "autre",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "aid kebir tunisie 2027",
-    "langue": "fr",
-    "categorie": "religion",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "alwadifa",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "banque société générale",
@@ -8575,94 +8219,16 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "bebe cheval",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "bip and go",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "combien y a-t-il de pays dans le monde",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "comment désactiver muse sur whatsapp",
-    "langue": "fr",
-    "categorie": "technologie",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "concours cnfcpp",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "credit en ligne rapide",
-    "langue": "fr",
-    "categorie": "finance",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "dinar en usd",
     "langue": "fr",
     "categorie": "finance",
     "apparu": "2026-12-27"
    },
    {
-    "mot": "dinar vs dirham maroc",
-    "langue": "fr",
-    "categorie": "finance",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "emploi belgique",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "emploi luxembourg",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "film king 2026",
     "langue": "fr",
     "categorie": "divertissement",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "film sahbek rajel 3 en ligne",
-    "langue": "fr",
-    "categorie": "divertissement",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "happy gilmore",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "jumia recrutement livreur",
-    "langue": "fr",
-    "categorie": "emploi",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "light wars ar download",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "luka disparition retrouver",
@@ -8677,40 +8243,10 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "match club africain mouloudia",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
     "mot": "mohamed amine madani",
     "langue": "fr",
     "categorie": "autre",
     "apparu": "2026-12-27"
-   },
-   {
-    "mot": "mondial montres",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "opera bastille",
-    "langue": "fr",
-    "categorie": "autre",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "orange photos",
-    "langue": "fr",
-    "categorie": "technologie",
-    "apparu": "2026-12-20"
-   },
-   {
-    "mot": "ou regarder club africain vs tp mazembe",
-    "langue": "fr",
-    "categorie": "football",
-    "apparu": "2026-12-20"
    },
    {
     "mot": "ou se trouve dougga",
@@ -8719,10 +8255,568 @@
     "apparu": "2026-12-27"
    },
    {
-    "mot": "permis de conduire type d",
+    "mot": "prix svp",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "ramadan 2020",
+    "langue": "fr",
+    "categorie": "religion",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "restaurant italien paris",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "sousse bizerte distance",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "steg tataouine service technique",
+    "langue": "fr",
+    "categorie": "energie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "william sheller",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "اسعار سخانات الغاز",
+    "langue": "ar",
+    "categorie": "energie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "الإيجار",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "انتداب كتبة تصرف",
+    "langue": "ar",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "بيع كتب",
+    "langue": "ar",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "تعليم إعدادي",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "تكوين المهني في المانيا",
+    "langue": "ar",
+    "categorie": "education",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "ثروة محمد منير",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "جنات مهيد",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "ذءب",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "رمضان ٢٠٢٥",
+    "langue": "ar",
+    "categorie": "religion",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "زغابة معوية",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "صفاقس بالفرنسية",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "طيران اديل",
+    "langue": "ar",
+    "categorie": "tourisme",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "عيد الكريسماس",
+    "langue": "ar",
+    "categorie": "religion",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "غاية الحكيم pdf",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "قداش في رجب اليوم",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "كأس السوبر المصري",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "لا تلتفت لترى الرُّماة فربما فُجع الفؤاد لرؤية الرامينا",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "مباراة الترجي وبن ڨردان",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "محمد أمين مدني",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "مناظرة فريد الباجي و احمد سلمان",
+    "langue": "ar",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "منزل عتيق تونسي",
+    "langue": "ar",
+    "categorie": "immobilier",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "هل كورونا رجعت",
+    "langue": "ar",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "ويز",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "وين موجود",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "bebe 2 ans",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "cnam grombalia horaire",
+    "langue": "fr",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "combien de temps",
+    "langue": "fr",
+    "categorie": "meteo",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "concours finance gov",
+    "langue": "fr",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "film bye bye",
+    "langue": "fr",
+    "categorie": "divertissement",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "freeman porter",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "hopital necker paris",
+    "langue": "fr",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "inscription guichet emploi canada",
+    "langue": "fr",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "louer un appartement",
+    "langue": "fr",
+    "categorie": "immobilier",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "medecin osteopathe",
+    "langue": "fr",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "mk2 bibliothèque",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "oat 10 ans",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "recrutement cnss 2026",
+    "langue": "fr",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "repas de noel",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "salaire en anglais",
+    "langue": "fr",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "steg lafayette",
+    "langue": "fr",
+    "categorie": "energie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "tayara mahdia",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "tunis to egypt",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "tunisie afrique",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "حليب التين",
+    "langue": "ar",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "درايفر",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "زوجة كريم شعيب",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "طفل سمين بالفرنسية",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "عمر الولباني",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "مباراة الترجي واتحاد بن قردان",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "منزل حبيب برج العامري",
+    "langue": "ar",
+    "categorie": "immobilier",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "هل الكورونا رجعت",
+    "langue": "ar",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "bebe moche",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "coupe homme court dégradé",
+    "langue": "fr",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "dinar oman",
+    "langue": "fr",
+    "categorie": "finance",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "dvf etalab",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "film dumbo",
+    "langue": "fr",
+    "categorie": "divertissement",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "interiale",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "meilleur fromage du monde",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "mon essence",
     "langue": "fr",
     "categorie": "automobile",
-    "apparu": "2026-12-20"
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "mondial school collège",
+    "langue": "fr",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "panneau solaire philadelphia",
+    "langue": "fr",
+    "categorie": "energie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "permis c en tunisie",
+    "langue": "fr",
+    "categorie": "automobile",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "prix mazout chauffage",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "restaurant marocain",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "salaire median france",
+    "langue": "fr",
+    "categorie": "emploi",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "sfax nabeul",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "steg metouia",
+    "langue": "fr",
+    "categorie": "energie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "sucre épilatoire",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "tayara toyota yaris",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "tirokdo",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "المنصف",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "تونس تصفيات كأس العالم 2026",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "دار الشفاء",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "دواء كحة ناشفة",
+    "langue": "ar",
+    "categorie": "sante",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "رقيم",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "زيت دوار الشمس",
+    "langue": "ar",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "سكر زيادة",
+    "langue": "ar",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "شدات ببجي",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "ظظظظ",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "مباراة بنقردان و الترجي",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "مسار متمدرس",
+    "langue": "ar",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "منزل في تونس",
+    "langue": "ar",
+    "categorie": "immobilier",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "نتائج البطولة الوطنية القسم الثاني 2026 2027",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "هاتف evertek",
+    "langue": "ar",
+    "categorie": "technologie",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "هدف الترجي ضد بن قردان",
+    "langue": "ar",
+    "categorie": "football",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "aid el edh7a 2027",
+    "langue": "fr",
+    "categorie": "commerce",
+    "apparu": "2026-12-27"
+   },
+   {
+    "mot": "atelier d'amaya",
+    "langue": "fr",
+    "categorie": "autre",
+    "apparu": "2026-12-27"
    }
   ],
   "disparus": [
@@ -11733,58 +11827,6 @@
    "liees": []
   },
   {
-   "mot": "club africain",
-   "mot_norm": "club africain",
-   "slug": "club-africain",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "club africain",
-     "slug": "club-africain",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-28T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
-    },
-    {
-     "mot": "club africain",
-     "slug": "club-africain",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 20000,
-     "hausse": 1000,
-     "debut": "2026-10-25T17:00:00",
-     "fin": "2026-10-25T21:10:00",
-     "liees": [
-      "match club africain",
-      "ca vs mazembe",
-      "club africain vs mazembe",
-      "club africain – tp mazembe",
-      "match club"
-     ],
-     "jour": "2026-10-25"
-    }
-   ],
-   "jours": 2,
-   "volume_max": 20000,
-   "liees": [
-    "ca match",
-    "ca vs mazembe",
-    "club africain vs mazembe",
-    "club africain vs mazembe live",
-    "club africain vs tp mazembe",
-    "club africain – tp mazembe",
-    "match ca",
-    "match club",
-    "match club africain"
-   ]
-  },
-  {
    "mot": "es tunis – zarzis",
    "mot_norm": "es tunis - zarzis",
    "slug": "es-tunis-zarzis",
@@ -14564,6 +14606,42 @@
    "liees": []
   },
   {
+   "mot": "تهريب",
+   "mot_norm": "تهريب",
+   "slug": "تهريب",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "تهريب",
+     "slug": "تهريب",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-28T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
+     "mot": "تهريب",
+     "slug": "تهريب",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": 900,
+     "debut": "2026-10-26T19:50:00",
+     "fin": "2026-10-27T07:30:00",
+     "liees": [],
+     "jour": "2026-10-26"
+    }
+   ],
+   "jours": 2,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
    "mot": "تونس",
    "mot_norm": "تونس",
    "slug": "تونس",
@@ -15786,6 +15864,30 @@
    "liees": []
   },
   {
+   "mot": "cuba",
+   "mot_norm": "cuba",
+   "slug": "cuba",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "cuba",
+     "slug": "cuba",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-28T10:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
    "mot": "deportivo vs barcelona",
    "mot_norm": "deportivo vs barcelona",
    "slug": "deportivo-vs-barcelona",
@@ -16059,30 +16161,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-16"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 1000,
-   "liees": []
-  },
-  {
-   "mot": "man utd – brentford",
-   "mot_norm": "man utd - brentford",
-   "slug": "man-utd-brentford",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "man utd – brentford",
-     "slug": "man-utd-brentford",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 1000,
-     "hausse": null,
-     "debut": "2026-11-28T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
     }
    ],
    "jours": 1,
@@ -17928,6 +18006,30 @@
    "liees": []
   },
   {
+   "mot": "carburant",
+   "mot_norm": "carburant",
+   "slug": "carburant",
+   "langue": "fr",
+   "categorie": "automobile",
+   "episodes": [
+    {
+     "mot": "carburant",
+     "slug": "carburant",
+     "langue": "fr",
+     "categorie": "automobile",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T12:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "celta vigo – villarreal",
    "mot_norm": "celta vigo - villarreal",
    "slug": "celta-vigo-villarreal",
@@ -18652,6 +18754,30 @@
    "liees": []
   },
   {
+   "mot": "limogeage",
+   "mot_norm": "limogeage",
+   "slug": "limogeage",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "limogeage",
+     "slug": "limogeage",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T14:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "marseille – celta vigo",
    "mot_norm": "marseille - celta vigo",
    "slug": "marseille-celta-vigo",
@@ -19277,6 +19403,18 @@
      "categorie": "meteo",
      "volume": 200,
      "hausse": null,
+     "debut": "2026-12-28T16:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    },
+    {
+     "mot": "temps",
+     "slug": "temps",
+     "langue": "fr",
+     "categorie": "meteo",
+     "volume": 200,
+     "hausse": null,
      "debut": "2026-12-21T17:10:00",
      "fin": null,
      "liees": [],
@@ -19307,7 +19445,7 @@
      "jour": "2026-11-16"
     }
    ],
-   "jours": 3,
+   "jours": 4,
    "volume_max": 500,
    "liees": []
   },
@@ -19720,6 +19858,30 @@
    "liees": []
   },
   {
+   "mot": "تهريب المخدرات",
+   "mot_norm": "تهريب المخدرات",
+   "slug": "تهريب-المخدرات",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "تهريب المخدرات",
+     "slug": "تهريب-المخدرات",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T15:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
    "mot": "خليل العياري",
    "mot_norm": "خليل العياري",
    "slug": "خليل-العياري",
@@ -20020,6 +20182,30 @@
     }
    ],
    "jours": 2,
+   "volume_max": 500,
+   "liees": []
+  },
+  {
+   "mot": "كوبا",
+   "mot_norm": "كوبا",
+   "slug": "كوبا",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "كوبا",
+     "slug": "كوبا",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 500,
+     "hausse": null,
+     "debut": "2026-12-28T11:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
    "volume_max": 500,
    "liees": []
   },
@@ -21372,30 +21558,6 @@
    "liees": []
   },
   {
-   "mot": "esperance",
-   "mot_norm": "esperance",
-   "slug": "esperance",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "esperance",
-     "slug": "esperance",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-28T15:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
    "mot": "ess",
    "mot_norm": "ess",
    "slug": "ess",
@@ -21545,30 +21707,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "hambourg – bayern",
-   "mot_norm": "hambourg - bayern",
-   "slug": "hambourg-bayern",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "hambourg – bayern",
-     "slug": "hambourg-bayern",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-11-28T15:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
     }
    ],
    "jours": 1,
@@ -22031,6 +22169,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-23"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "mirra andreeva",
+   "mot_norm": "mirra andreeva",
+   "slug": "mirra-andreeva",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "mirra andreeva",
+     "slug": "mirra-andreeva",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-28T12:10:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
     }
    ],
    "jours": 1,
@@ -22938,6 +23100,30 @@
    "liees": []
   },
   {
+   "mot": "خالد المليتي",
+   "mot_norm": "خالد المليتي",
+   "slug": "خالد-المليتي",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "خالد المليتي",
+     "slug": "خالد-المليتي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-28T10:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
    "mot": "ديبورتيفو ضد الريال",
    "mot_norm": "ديبورتيفو ضد الريال",
    "slug": "ديبورتيفو-ضد-الريال",
@@ -23754,30 +23940,6 @@
    "liees": []
   },
   {
-   "mot": "betis – rayo",
-   "mot_norm": "betis - rayo",
-   "slug": "betis-rayo",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "betis – rayo",
-     "slug": "betis-rayo",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-28T14:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "bourse",
    "mot_norm": "bourse",
    "slug": "bourse",
@@ -23843,30 +24005,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-10"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "club africain vs zamalek",
-   "mot_norm": "club africain vs zamalek",
-   "slug": "club-africain-vs-zamalek",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "club africain vs zamalek",
-     "slug": "club-africain-vs-zamalek",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-28T16:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
     }
    ],
    "jours": 1,
@@ -24014,66 +24152,6 @@
     }
    ],
    "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "flash score",
-   "mot_norm": "flash score",
-   "slug": "flash-score",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "flash score",
-     "slug": "flash-score",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-28T16:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
-   "mot": "football",
-   "mot_norm": "football",
-   "slug": "football",
-   "langue": "fr",
-   "categorie": "football",
-   "episodes": [
-    {
-     "mot": "football",
-     "slug": "football",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-28T16:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-28"
-    },
-    {
-     "mot": "football",
-     "slug": "football",
-     "langue": "fr",
-     "categorie": "football",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-11-20T20:30:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-11-20"
-    }
-   ],
-   "jours": 2,
    "volume_max": 100,
    "liees": []
   },
@@ -24467,6 +24545,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-11-29"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "الأولمبي الباجي",
+   "mot_norm": "الاولمبي الباجي",
+   "slug": "الاولمبي-الباجي",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "الأولمبي الباجي",
+     "slug": "الاولمبي-الباجي",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-28T16:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-28"
     }
    ],
    "jours": 1,
