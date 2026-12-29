@@ -24106,8 +24106,8 @@
    "codes": [],
    "categorie": "meteo",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24120,14 +24120,14 @@
    "debut": "2026-12-28T16:20:00",
    "debut_ts": 1798471200,
    "fin": null,
-   "volume": 100,
+   "volume": 200,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24166,8 +24166,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24180,14 +24180,14 @@
    "debut": "2026-12-28T14:50:00",
    "debut_ts": 1798465800,
    "fin": null,
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24206,8 +24206,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24220,14 +24220,14 @@
    "debut": "2026-12-28T12:00:00",
    "debut_ts": 1798455600,
    "fin": null,
-   "volume": 500,
+   "volume": 1000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "automobile",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24246,8 +24246,8 @@
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-28T18:13:42",
-   "vu_dernier": "2026-12-28T18:13:42",
-   "releves": 1,
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -24292,7 +24292,67 @@
    "sources": [
     "rss"
    ]
+  },
+  "byd|499579": {
+   "mot": "byd",
+   "mot_norm": "byd",
+   "langue": "fr",
+   "debut": "2026-12-28T20:50:00",
+   "debut_ts": 1798487400,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-29T03:03:56",
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "al ahly - al ittihad|499578": {
+   "mot": "al ahly – al ittihad",
+   "mot_norm": "al ahly - al ittihad",
+   "langue": "fr",
+   "debut": "2026-12-28T19:00:00",
+   "debut_ts": 1798480800,
+   "fin": null,
+   "volume": 1000,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "football",
+   "vu_premier": "2026-12-29T03:03:56",
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "globe soccer|499577": {
+   "mot": "globe soccer",
+   "mot_norm": "globe soccer",
+   "langue": "fr",
+   "debut": "2026-12-28T18:20:00",
+   "debut_ts": 1798478400,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2026-12-29T03:03:56",
+   "vu_dernier": "2026-12-29T03:03:56",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-28T18:13:42"
+ "maj": "2026-12-29T03:03:56"
 }

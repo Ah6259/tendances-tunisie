@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -588,6 +588,11 @@
    "volume": 1000
   },
   {
+   "mot": "limogeage",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
    "mot": "cuba",
    "fois": 1,
    "volume": 1000
@@ -783,12 +788,12 @@
    "volume": 500
   },
   {
-   "mot": "limogeage",
+   "mot": "كوبا",
    "fois": 1,
    "volume": 500
   },
   {
-   "mot": "كوبا",
+   "mot": "byd",
    "fois": 1,
    "volume": 500
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "ariana",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "francesca albanese",
    "fois": 1,
    "volume": 200
   }
