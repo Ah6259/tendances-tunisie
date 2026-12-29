@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -244,6 +244,11 @@
   },
   {
    "mot": "موعد اذان المغرب",
+   "fois": 2,
+   "volume": 200
+  },
+  {
+   "mot": "ناجي الجويني",
    "fois": 2,
    "volume": 200
   },
@@ -994,11 +999,6 @@
   },
   {
    "mot": "سوسن بدر",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "ariana",
    "fois": 1,
    "volume": 200
   }
