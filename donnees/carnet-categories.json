@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2026-12-31",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -399,6 +399,11 @@
   },
   {
    "mot": "byd",
+   "fois": 1,
+   "volume": 2000
+  },
+  {
+   "mot": "man utd – sunderland",
    "fois": 1,
    "volume": 2000
   },
@@ -803,6 +808,16 @@
    "volume": 500
   },
   {
+   "mot": "réveillon du nouvel an",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "mike pompeo",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -984,21 +999,6 @@
   },
   {
    "mot": "الكويت",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "tas",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "psv",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "سوسن بدر",
    "fois": 1,
    "volume": 200
   }
