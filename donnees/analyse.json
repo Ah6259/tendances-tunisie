@@ -1,16 +1,28 @@
 {
- "maj": "2026-12-31T00:58:15",
+ "maj": "2026-12-31T15:53:11",
  "jour": "2026-12-31",
  "totaux": {
-  "tendances": 1146,
-  "mots_distincts": 825,
-  "aujourdhui": 12,
-  "semaine": 113,
-  "mois": 474,
+  "tendances": 1153,
+  "mots_distincts": 829,
+  "aujourdhui": 17,
+  "semaine": 115,
+  "mois": 471,
   "expressions_tapees": 5734,
   "premiere_lecture": "2026-11-01T10:46:10"
  },
  "aujourdhui": [
+  {
+   "mot": "réveillon du nouvel an",
+   "slug": "reveillon-du-nouvel-an",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-31T00:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
   {
    "mot": "man utd – sunderland",
    "slug": "man-utd-sunderland",
@@ -22,6 +34,30 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-30"
+  },
+  {
+   "mot": "new year's eve",
+   "slug": "new-year-s-eve",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-31T01:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "électricité",
+   "slug": "electricite",
+   "langue": "fr",
+   "categorie": "energie",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-31T06:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
   },
   {
    "mot": "aston villa – liverpool",
@@ -48,6 +84,18 @@
    "jour": "2026-12-30"
   },
   {
+   "mot": "ليلة رأس السنة",
+   "slug": "ليله-راس-السنه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-31T03:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "mike pompeo",
    "slug": "mike-pompeo",
    "langue": "fr",
@@ -60,18 +108,6 @@
    "jour": "2026-12-30"
   },
   {
-   "mot": "réveillon du nouvel an",
-   "slug": "reveillon-du-nouvel-an",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-31T00:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-31"
-  },
-  {
    "mot": "رئاسة الحكومة",
    "slug": "رياسه-الحكومه",
    "langue": "ar",
@@ -79,6 +115,18 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-30T18:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-30"
+  },
+  {
+   "mot": "aston villa vs liverpool",
+   "slug": "aston-villa-vs-liverpool",
+   "langue": "fr",
+   "categorie": "immobilier",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-30T22:40:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-30"
@@ -108,10 +156,46 @@
    "jour": "2026-12-30"
   },
   {
-   "mot": "aston villa vs liverpool",
-   "slug": "aston-villa-vs-liverpool",
+   "mot": "موزاييك أف أم",
+   "slug": "موزاييك-اف-ام",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-31T14:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "google",
+   "slug": "google",
    "langue": "fr",
-   "categorie": "immobilier",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-31T03:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "happy new year",
+   "slug": "happy-new-year",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-31T14:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "manchester united",
+   "slug": "manchester-united",
+   "langue": "fr",
+   "categorie": "football",
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-30T22:40:00",
@@ -127,30 +211,6 @@
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-30T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-30"
-  },
-  {
-   "mot": "transfermarkt",
-   "slug": "transfermarkt",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-30T14:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-30"
-  },
-  {
-   "mot": "وزارة العدل",
-   "slug": "وزاره-العدل",
-   "langue": "ar",
-   "categorie": "administration",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-30T15:00:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-30"
@@ -194,6 +254,18 @@
    "jour": "2026-12-26"
   },
   {
+   "mot": "réveillon du nouvel an",
+   "slug": "reveillon-du-nouvel-an",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-31T00:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "classement olympique béja – cs sfaxien",
    "slug": "classement-olympique-beja-cs-sfaxien",
    "langue": "fr",
@@ -228,18 +300,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-26"
-  },
-  {
-   "mot": "anis lounifi",
-   "slug": "anis-lounifi",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-24T08:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-24"
   },
   {
    "mot": "byd",
@@ -338,6 +398,18 @@
    "jour": "2026-12-30"
   },
   {
+   "mot": "new year's eve",
+   "slug": "new-year-s-eve",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-31T01:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "newcastle – manchester city",
    "slug": "newcastle-manchester-city",
    "langue": "fr",
@@ -362,16 +434,16 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "أنيس الونيفي",
-   "slug": "انيس-الونيفي",
-   "langue": "ar",
-   "categorie": "autre",
+   "mot": "électricité",
+   "slug": "electricite",
+   "langue": "fr",
+   "categorie": "energie",
    "volume": 2000,
    "hausse": null,
-   "debut": "2026-12-24T09:10:00",
+   "debut": "2026-12-31T06:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-24"
+   "jour": "2026-12-31"
   },
   {
    "mot": "الرائد الرسمي للجمهورية التونسية",
@@ -420,18 +492,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-28"
-  },
-  {
-   "mot": "تونس",
-   "slug": "تونس",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-24T06:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-24"
   },
   {
    "mot": "محكمة",
@@ -614,6 +674,18 @@
    "jour": "2026-12-25"
   },
   {
+   "mot": "ليلة رأس السنة",
+   "slug": "ليله-راس-السنه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-31T03:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "هشام المشيشي",
    "slug": "هشام-المشيشي",
    "langue": "ar",
@@ -746,18 +818,6 @@
    "jour": "2026-12-27"
   },
   {
-   "mot": "réveillon du nouvel an",
-   "slug": "reveillon-du-nouvel-an",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-31T00:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-31"
-  },
-  {
    "mot": "tottenham – bournemouth",
    "slug": "tottenham-bournemouth",
    "langue": "fr",
@@ -864,6 +924,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-27"
+  },
+  {
+   "mot": "aston villa vs liverpool",
+   "slug": "aston-villa-vs-liverpool",
+   "langue": "fr",
+   "categorie": "immobilier",
+   "volume": 200,
+   "hausse": null,
+   "debut": "2026-12-30T22:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-30"
   },
   {
    "mot": "aston villa – leeds united",
@@ -1058,18 +1130,6 @@
    "jour": "2026-12-28"
   },
   {
-   "mot": "tiktok",
-   "slug": "tiktok",
-   "langue": "fr",
-   "categorie": "technologie",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-24T01:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-24"
-  },
-  {
    "mot": "trabzonspor – sebat gençlikspor",
    "slug": "trabzonspor-sebat-genclikspor",
    "langue": "fr",
@@ -1226,16 +1286,16 @@
    "jour": "2026-12-24"
   },
   {
-   "mot": "موت",
-   "slug": "موت",
+   "mot": "موزاييك أف أم",
+   "slug": "موزاييك-اف-ام",
    "langue": "ar",
    "categorie": "autre",
    "volume": 200,
    "hausse": null,
-   "debut": "2026-12-24T12:20:00",
+   "debut": "2026-12-31T14:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-24"
+   "jour": "2026-12-31"
   },
   {
    "mot": "ناجي الجويني",
@@ -1260,18 +1320,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-29"
-  },
-  {
-   "mot": "aston villa vs liverpool",
-   "slug": "aston-villa-vs-liverpool",
-   "langue": "fr",
-   "categorie": "immobilier",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-30T22:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-30"
   },
   {
    "mot": "championnat",
@@ -1334,6 +1382,30 @@
    "jour": "2026-12-28"
   },
   {
+   "mot": "google",
+   "slug": "google",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-31T03:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "happy new year",
+   "slug": "happy-new-year",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-31T14:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "harry potter",
    "slug": "harry-potter",
    "langue": "fr",
@@ -1380,6 +1452,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-29"
+  },
+  {
+   "mot": "manchester united",
+   "slug": "manchester-united",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-30T22:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-30"
   },
   {
    "mot": "newcastle – nottm forest",
@@ -1516,6 +1600,18 @@
  ],
  "nouveautes": [
   {
+   "mot": "réveillon du nouvel an",
+   "slug": "reveillon-du-nouvel-an",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-31T00:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "man utd – sunderland",
    "slug": "man-utd-sunderland",
    "langue": "fr",
@@ -1526,6 +1622,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-30"
+  },
+  {
+   "mot": "new year's eve",
+   "slug": "new-year-s-eve",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-31T01:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
   },
   {
    "mot": "aston villa – liverpool",
@@ -1552,6 +1660,18 @@
    "jour": "2026-12-30"
   },
   {
+   "mot": "ليلة رأس السنة",
+   "slug": "ليله-راس-السنه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 1000,
+   "hausse": null,
+   "debut": "2026-12-31T03:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
+  },
+  {
    "mot": "mike pompeo",
    "slug": "mike-pompeo",
    "langue": "fr",
@@ -1564,16 +1684,16 @@
    "jour": "2026-12-30"
   },
   {
-   "mot": "réveillon du nouvel an",
-   "slug": "reveillon-du-nouvel-an",
+   "mot": "aston villa vs liverpool",
+   "slug": "aston-villa-vs-liverpool",
    "langue": "fr",
-   "categorie": "autre",
-   "volume": 500,
+   "categorie": "immobilier",
+   "volume": 200,
    "hausse": null,
-   "debut": "2026-12-31T00:20:00",
+   "debut": "2026-12-30T22:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-31"
+   "jour": "2026-12-30"
   },
   {
    "mot": "classement fulham – arsenal",
@@ -1600,16 +1720,28 @@
    "jour": "2026-12-30"
   },
   {
-   "mot": "aston villa vs liverpool",
-   "slug": "aston-villa-vs-liverpool",
+   "mot": "google",
+   "slug": "google",
    "langue": "fr",
-   "categorie": "immobilier",
+   "categorie": "autre",
    "volume": 100,
    "hausse": null,
-   "debut": "2026-12-30T22:40:00",
+   "debut": "2026-12-31T03:30:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-30"
+   "jour": "2026-12-31"
+  },
+  {
+   "mot": "happy new year",
+   "slug": "happy-new-year",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-31T14:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
   },
   {
    "mot": "newcastle – nottm forest",
@@ -1619,18 +1751,6 @@
    "volume": 100,
    "hausse": null,
    "debut": "2026-12-30T21:00:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-30"
-  },
-  {
-   "mot": "transfermarkt",
-   "slug": "transfermarkt",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 100,
-   "hausse": null,
-   "debut": "2026-12-30T14:50:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-30"
@@ -1672,6 +1792,18 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-26"
+  },
+  {
+   "mot": "réveillon du nouvel an",
+   "slug": "reveillon-du-nouvel-an",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 10000,
+   "hausse": null,
+   "debut": "2026-12-31T00:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31"
   },
   {
    "mot": "classement olympique béja – cs sfaxien",
@@ -1808,6 +1940,18 @@
    "jour": "2026-12-23"
   },
   {
+   "mot": "anis lounifi",
+   "slug": "anis-lounifi",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-24T08:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-24"
+  },
+  {
    "mot": "classement fc barcelone – real sociedad",
    "slug": "classement-fc-barcelone-real-sociedad",
    "langue": "fr",
@@ -1854,6 +1998,30 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-20"
+  },
+  {
+   "mot": "أنيس الونيفي",
+   "slug": "انيس-الونيفي",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-24T09:10:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-24"
+  },
+  {
+   "mot": "تونس",
+   "slug": "تونس",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-24T06:00:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-24"
   },
   {
    "mot": "ثلج",
@@ -2120,6 +2288,18 @@
    "jour": "2026-12-22"
   },
   {
+   "mot": "tunisair",
+   "slug": "tunisair",
+   "langue": "fr",
+   "categorie": "tourisme",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-20T06:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-20"
+  },
+  {
    "mot": "visa",
    "slug": "visa",
    "langue": "fr",
@@ -2127,18 +2307,6 @@
    "volume": 500,
    "hausse": null,
    "debut": "2026-12-17T17:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-17"
-  },
-  {
-   "mot": "الاتحاد العام التونسي للشغل",
-   "slug": "الاتحاد-العام-التونسي-للشغل",
-   "langue": "ar",
-   "categorie": "emploi",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-17T14:20:00",
    "fin": null,
    "liees": [],
    "jour": "2026-12-17"
@@ -2348,18 +2516,6 @@
    "jour": "2026-12-23"
   },
   {
-   "mot": "prisonnier politique",
-   "slug": "prisonnier-politique",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-17T06:50:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-17"
-  },
-  {
    "mot": "précipitations",
    "slug": "precipitations",
    "langue": "fr",
@@ -2406,30 +2562,6 @@
    "fin": null,
    "liees": [],
    "jour": "2026-12-22"
-  },
-  {
-   "mot": "sports",
-   "slug": "sports",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-18T20:30:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-18"
-  },
-  {
-   "mot": "taekwondo",
-   "slug": "taekwondo",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-17T06:10:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-17"
   }
  ],
  "recurrents": [
@@ -2453,10 +2585,10 @@
    "categorie": "meteo",
    "volume": 20000,
    "hausse": null,
-   "debut": "2026-12-01T06:30:00",
+   "debut": "2026-12-20T06:40:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-01",
+   "jour": "2026-12-20",
    "jours": 10
   },
   {
@@ -2497,19 +2629,6 @@
    "liees": [],
    "jour": "2026-12-26",
    "jours": 3
-  },
-  {
-   "mot": "weather",
-   "slug": "weather",
-   "langue": "fr",
-   "categorie": "autre",
-   "volume": 2000,
-   "hausse": null,
-   "debut": "2026-12-01T06:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01",
-   "jours": 6
   },
   {
    "mot": "barca",
@@ -2590,6 +2709,19 @@
    "jours": 3
   },
   {
+   "mot": "weather",
+   "slug": "weather",
+   "langue": "fr",
+   "categorie": "autre",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-20T06:50:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-20",
+   "jours": 6
+  },
+  {
    "mot": "weather tomorrow",
    "slug": "weather-tomorrow",
    "langue": "fr",
@@ -2629,16 +2761,16 @@
    "jours": 4
   },
   {
-   "mot": "مالية",
-   "slug": "ماليه",
+   "mot": "موزاييك أف أم",
+   "slug": "موزاييك-اف-ام",
    "langue": "ar",
    "categorie": "autre",
    "volume": 1000,
    "hausse": null,
-   "debut": "2026-12-01T09:40:00",
+   "debut": "2026-12-02T15:20:00",
    "fin": null,
    "liees": [],
-   "jour": "2026-12-01",
+   "jour": "2026-12-02",
    "jours": 3
   },
   {
@@ -2798,19 +2930,6 @@
    "jours": 4
   },
   {
-   "mot": "طقس اليوم",
-   "slug": "طقس-اليوم",
-   "langue": "ar",
-   "categorie": "meteo",
-   "volume": 500,
-   "hausse": null,
-   "debut": "2026-12-01T07:20:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01",
-   "jours": 3
-  },
-  {
    "mot": "2027",
    "slug": "2027",
    "langue": "fr",
@@ -2876,6 +2995,19 @@
    "jours": 6
   },
   {
+   "mot": "مالية",
+   "slug": "ماليه",
+   "langue": "ar",
+   "categorie": "autre",
+   "volume": 500,
+   "hausse": null,
+   "debut": "2026-12-10T06:20:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-10",
+   "jours": 3
+  },
+  {
    "mot": "pluie",
    "slug": "pluie",
    "langue": "fr",
@@ -2939,32 +3071,6 @@
    "liees": [],
    "jour": "2026-12-30",
    "jours": 3
-  },
-  {
-   "mot": "شتاء",
-   "slug": "شتاء",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-01T15:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01",
-   "jours": 3
-  },
-  {
-   "mot": "ماهر الكنزاري",
-   "slug": "ماهر-الكنزاري",
-   "langue": "ar",
-   "categorie": "autre",
-   "volume": 200,
-   "hausse": null,
-   "debut": "2026-12-01T14:40:00",
-   "fin": null,
-   "liees": [],
-   "jour": "2026-12-01",
-   "jours": 5
   },
   {
    "mot": "blanchiment d'argent",
@@ -3212,6 +3318,32 @@
    "liees": [],
    "jour": "2026-12-04",
    "jours": 5
+  },
+  {
+   "mot": "manchester united",
+   "slug": "manchester-united",
+   "langue": "fr",
+   "categorie": "football",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-05T16:30:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-05",
+   "jours": 3
+  },
+  {
+   "mot": "f1",
+   "slug": "f1",
+   "langue": "fr",
+   "categorie": "sport",
+   "volume": 100,
+   "hausse": null,
+   "debut": "2026-12-06T15:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-06",
+   "jours": 4
   }
  ],
  "categories": {
@@ -3234,6 +3366,18 @@
      "jour": "2026-12-30"
     },
     {
+     "mot": "aston villa vs liverpool",
+     "slug": "aston-villa-vs-liverpool",
+     "langue": "fr",
+     "categorie": "immobilier",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-30T22:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-30"
+    },
+    {
      "mot": "aston villa – leeds united",
      "slug": "aston-villa-leeds-united",
      "langue": "fr",
@@ -3244,18 +3388,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-26"
-    },
-    {
-     "mot": "aston villa vs liverpool",
-     "slug": "aston-villa-vs-liverpool",
-     "langue": "fr",
-     "categorie": "immobilier",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-30T22:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-30"
     }
    ],
    "top24": [
@@ -3276,7 +3408,7 @@
      "slug": "aston-villa-vs-liverpool",
      "langue": "fr",
      "categorie": "immobilier",
-     "volume": 100,
+     "volume": 200,
      "hausse": null,
      "debut": "2026-12-30T22:40:00",
      "fin": null,
@@ -3339,7 +3471,7 @@
    "fr": "Tourisme et voyages",
    "ar": "السياحة والسفر",
    "n_semaine": 1,
-   "n_mois": 7,
+   "n_mois": 6,
    "top": [
     {
      "mot": "تأشيرة",
@@ -3400,22 +3532,9 @@
   "technologie": {
    "fr": "Technologie",
    "ar": "التكنولوجيا",
-   "n_semaine": 1,
+   "n_semaine": 0,
    "n_mois": 2,
-   "top": [
-    {
-     "mot": "tiktok",
-     "slug": "tiktok",
-     "langue": "fr",
-     "categorie": "technologie",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-24T01:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-24"
-    }
-   ],
+   "top": [],
    "top24": []
   },
   "administration": {
@@ -3479,8 +3598,8 @@
   "energie": {
    "fr": "Énergie",
    "ar": "الطاقة",
-   "n_semaine": 3,
-   "n_mois": 6,
+   "n_semaine": 4,
+   "n_mois": 7,
    "top": [
     {
      "mot": "كهرباء",
@@ -3493,6 +3612,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-26"
+    },
+    {
+     "mot": "électricité",
+     "slug": "electricite",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T06:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
     },
     {
      "mot": "الشركة التونسية للكهرباء والغاز",
@@ -3519,7 +3650,20 @@
      "jour": "2026-12-29"
     }
    ],
-   "top24": []
+   "top24": [
+    {
+     "mot": "électricité",
+     "slug": "electricite",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T06:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ]
   },
   "finance": {
    "fr": "Argent et banques",
@@ -3545,8 +3689,8 @@
   "football": {
    "fr": "Football",
    "ar": "كرة القدم",
-   "n_semaine": 35,
-   "n_mois": 190,
+   "n_semaine": 36,
+   "n_mois": 191,
    "top": [
     {
      "mot": "classement club africain – club sportif de hammam lif",
@@ -3933,6 +4077,18 @@
      "jour": "2026-12-29"
     },
     {
+     "mot": "manchester united",
+     "slug": "manchester-united",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-30T22:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-30"
+    },
+    {
      "mot": "stade tunisien",
      "slug": "stade-tunisien",
      "langue": "fr",
@@ -4017,6 +4173,18 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-30"
+    },
+    {
+     "mot": "manchester united",
+     "slug": "manchester-united",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-30T22:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-30"
     }
    ]
   },
@@ -4053,7 +4221,7 @@
    "fr": "Météo",
    "ar": "الطقس",
    "n_semaine": 6,
-   "n_mois": 30,
+   "n_mois": 27,
    "top": [
     {
      "mot": "météo demain",
@@ -4187,8 +4355,8 @@
   "autre": {
    "fr": "Autre",
    "ar": "أخرى",
-   "n_semaine": 53,
-   "n_mois": 195,
+   "n_semaine": 54,
+   "n_mois": 194,
    "top": [
     {
      "mot": "ben guerdane – es tunis",
@@ -4203,16 +4371,16 @@
      "jour": "2026-12-26"
     },
     {
-     "mot": "anis lounifi",
-     "slug": "anis-lounifi",
+     "mot": "réveillon du nouvel an",
+     "slug": "reveillon-du-nouvel-an",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 2000,
+     "volume": 10000,
      "hausse": null,
-     "debut": "2026-12-24T08:50:00",
+     "debut": "2026-12-31T00:20:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-24"
+     "jour": "2026-12-31"
     },
     {
      "mot": "byd",
@@ -4251,6 +4419,18 @@
      "jour": "2026-12-30"
     },
     {
+     "mot": "new year's eve",
+     "slug": "new-year-s-eve",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T01:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
      "mot": "weather tomorrow",
      "slug": "weather-tomorrow",
      "langue": "fr",
@@ -4261,18 +4441,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-27"
-    },
-    {
-     "mot": "أنيس الونيفي",
-     "slug": "انيس-الونيفي",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-24T09:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-24"
     },
     {
      "mot": "الرائد الرسمي للجمهورية التونسية",
@@ -4297,18 +4465,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-28"
-    },
-    {
-     "mot": "تونس",
-     "slug": "تونس",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 2000,
-     "hausse": null,
-     "debut": "2026-12-24T06:00:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-24"
     },
     {
      "mot": "association des magistrats tunisiens",
@@ -4383,6 +4539,18 @@
      "jour": "2026-12-25"
     },
     {
+     "mot": "ليلة رأس السنة",
+     "slug": "ليله-راس-السنه",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
      "mot": "هشام المشيشي",
      "slug": "هشام-المشيشي",
      "langue": "ar",
@@ -4453,18 +4621,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-26"
-    },
-    {
-     "mot": "réveillon du nouvel an",
-     "slug": "reveillon-du-nouvel-an",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-31T00:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-31"
     },
     {
      "mot": "تهريب المخدرات",
@@ -4683,16 +4839,16 @@
      "jour": "2026-12-26"
     },
     {
-     "mot": "موت",
-     "slug": "موت",
+     "mot": "موزاييك أف أم",
+     "slug": "موزاييك-اف-ام",
      "langue": "ar",
      "categorie": "autre",
      "volume": 200,
      "hausse": null,
-     "debut": "2026-12-24T12:20:00",
+     "debut": "2026-12-31T14:30:00",
      "fin": null,
      "liees": [],
-     "jour": "2026-12-24"
+     "jour": "2026-12-31"
     },
     {
      "mot": "ناجي الجويني",
@@ -4741,6 +4897,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-28"
+    },
+    {
+     "mot": "google",
+     "slug": "google",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "happy new year",
+     "slug": "happy-new-year",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-31T14:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
     },
     {
      "mot": "harry potter",
@@ -4829,6 +5009,18 @@
    ],
    "top24": [
     {
+     "mot": "réveillon du nouvel an",
+     "slug": "reveillon-du-nouvel-an",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-31T00:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
      "mot": "man utd – sunderland",
      "slug": "man-utd-sunderland",
      "langue": "fr",
@@ -4839,6 +5031,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-30"
+    },
+    {
+     "mot": "new year's eve",
+     "slug": "new-year-s-eve",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T01:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "ليلة رأس السنة",
+     "slug": "ليله-راس-السنه",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
     },
     {
      "mot": "mike pompeo",
@@ -4853,13 +5069,37 @@
      "jour": "2026-12-30"
     },
     {
-     "mot": "réveillon du nouvel an",
-     "slug": "reveillon-du-nouvel-an",
+     "mot": "موزاييك أف أم",
+     "slug": "موزاييك-اف-ام",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-31T14:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "google",
+     "slug": "google",
      "langue": "fr",
      "categorie": "autre",
-     "volume": 500,
+     "volume": 100,
      "hausse": null,
-     "debut": "2026-12-31T00:20:00",
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "happy new year",
+     "slug": "happy-new-year",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-31T14:40:00",
      "fin": null,
      "liees": [],
      "jour": "2026-12-31"
@@ -4933,13 +5173,39 @@
    "jour": "2026-12-26",
    "intention": false,
    "score": 2000.0
+  },
+  {
+   "mot": "électricité",
+   "slug": "electricite",
+   "langue": "fr",
+   "categorie": "energie",
+   "volume": 2000,
+   "hausse": null,
+   "debut": "2026-12-31T06:40:00",
+   "fin": null,
+   "liees": [],
+   "jour": "2026-12-31",
+   "intention": false,
+   "score": 2000.0
   }
  ],
  "historique": {
   "semaines": {
    "2026-12-28": {
-    "n": 45,
+    "n": 52,
     "top": [
+     {
+      "mot": "réveillon du nouvel an",
+      "slug": "reveillon-du-nouvel-an",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 10000,
+      "hausse": null,
+      "debut": "2026-12-31T00:20:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-31"
+     },
      {
       "mot": "byd",
       "slug": "byd",
@@ -4975,6 +5241,30 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-30"
+     },
+     {
+      "mot": "new year's eve",
+      "slug": "new-year-s-eve",
+      "langue": "fr",
+      "categorie": "autre",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-31T01:00:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-31"
+     },
+     {
+      "mot": "électricité",
+      "slug": "electricite",
+      "langue": "fr",
+      "categorie": "energie",
+      "volume": 2000,
+      "hausse": null,
+      "debut": "2026-12-31T06:40:00",
+      "fin": null,
+      "liees": [],
+      "jour": "2026-12-31"
      },
      {
       "mot": "تهريب",
@@ -5023,52 +5313,16 @@
       "fin": null,
       "liees": [],
       "jour": "2026-12-28"
-     },
-     {
-      "mot": "cuba",
-      "slug": "cuba",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 1000,
-      "hausse": null,
-      "debut": "2026-12-28T10:00:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-28"
-     },
-     {
-      "mot": "fulham – arsenal",
-      "slug": "fulham-arsenal",
-      "langue": "fr",
-      "categorie": "football",
-      "volume": 1000,
-      "hausse": null,
-      "debut": "2026-12-30T19:50:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-30"
-     },
-     {
-      "mot": "limogeage",
-      "slug": "limogeage",
-      "langue": "fr",
-      "categorie": "autre",
-      "volume": 1000,
-      "hausse": null,
-      "debut": "2026-12-28T14:50:00",
-      "fin": null,
-      "liees": [],
-      "jour": "2026-12-28"
      }
     ],
     "categories": [
      {
       "cle": "autre",
-      "n": 20
+      "n": 25
      },
      {
       "cle": "football",
-      "n": 13
+      "n": 14
      },
      {
       "cle": "meteo",
@@ -5079,15 +5333,15 @@
       "n": 2
      },
      {
+      "cle": "energie",
+      "n": 2
+     },
+     {
       "cle": "immobilier",
       "n": 2
      },
      {
       "cle": "automobile",
-      "n": 1
-     },
-     {
-      "cle": "energie",
       "n": 1
      },
      {
@@ -6892,7 +7146,7 @@
   },
   "mois": {
    "2026-12": {
-    "n": 475,
+    "n": 482,
     "top": [
      {
       "mot": "météo demain",
@@ -7018,11 +7272,11 @@
     "categories": [
      {
       "cle": "autre",
-      "n": 196
+      "n": 201
      },
      {
       "cle": "football",
-      "n": 190
+      "n": 191
      },
      {
       "cle": "meteo",
@@ -7037,16 +7291,16 @@
       "n": 7
      },
      {
+      "cle": "energie",
+      "n": 7
+     },
+     {
       "cle": "politique",
       "n": 7
      },
      {
       "cle": "commerce",
       "n": 7
-     },
-     {
-      "cle": "energie",
-      "n": 6
      },
      {
       "cle": "immobilier",
@@ -11912,6 +12166,30 @@
    "liees": []
   },
   {
+   "mot": "réveillon du nouvel an",
+   "mot_norm": "reveillon du nouvel an",
+   "slug": "reveillon-du-nouvel-an",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "réveillon du nouvel an",
+     "slug": "reveillon-du-nouvel-an",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 10000,
+     "hausse": null,
+     "debut": "2026-12-31T00:20:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 10000,
+   "liees": []
+  },
+  {
    "mot": "ath. bilbao – real madrid",
    "mot_norm": "ath. bilbao - real madrid",
    "slug": "ath-bilbao-real-madrid",
@@ -13287,6 +13565,30 @@
    "liees": []
   },
   {
+   "mot": "new year's eve",
+   "mot_norm": "new year's eve",
+   "slug": "new-year-s-eve",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "new year's eve",
+     "slug": "new-year-s-eve",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T01:00:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
    "mot": "newcastle – manchester city",
    "mot_norm": "newcastle - manchester city",
    "slug": "newcastle-manchester-city",
@@ -13905,6 +14207,42 @@
     }
    ],
    "jours": 11,
+   "volume_max": 2000,
+   "liees": []
+  },
+  {
+   "mot": "électricité",
+   "mot_norm": "electricite",
+   "slug": "electricite",
+   "langue": "fr",
+   "categorie": "energie",
+   "episodes": [
+    {
+     "mot": "électricité",
+     "slug": "electricite",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-12-31T06:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "électricité",
+     "slug": "electricite",
+     "langue": "fr",
+     "categorie": "energie",
+     "volume": 2000,
+     "hausse": null,
+     "debut": "2026-11-13T06:50:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-11-13"
+    }
+   ],
+   "jours": 2,
    "volume_max": 2000,
    "liees": []
   },
@@ -16921,6 +17259,30 @@
    "liees": []
   },
   {
+   "mot": "ليلة رأس السنة",
+   "mot_norm": "ليله راس السنه",
+   "slug": "ليله-راس-السنه",
+   "langue": "ar",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "ليلة رأس السنة",
+     "slug": "ليله-راس-السنه",
+     "langue": "ar",
+     "categorie": "autre",
+     "volume": 1000,
+     "hausse": null,
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 1000,
+   "liees": []
+  },
+  {
    "mot": "مالية",
    "mot_norm": "ماليه",
    "slug": "ماليه",
@@ -17076,6 +17438,18 @@
      "slug": "موزاييك-اف-ام",
      "langue": "ar",
      "categorie": "autre",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-31T14:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    },
+    {
+     "mot": "موزاييك أف أم",
+     "slug": "موزاييك-اف-ام",
+     "langue": "ar",
+     "categorie": "autre",
      "volume": 1000,
      "hausse": null,
      "debut": "2026-12-02T15:20:00",
@@ -17096,7 +17470,7 @@
      "jour": "2026-11-24"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 1000,
    "liees": []
   },
@@ -18777,30 +19151,6 @@
    "liees": []
   },
   {
-   "mot": "réveillon du nouvel an",
-   "mot_norm": "reveillon du nouvel an",
-   "slug": "reveillon-du-nouvel-an",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "réveillon du nouvel an",
-     "slug": "reveillon-du-nouvel-an",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-31T00:20:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-31"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "slim chiboub",
    "mot_norm": "slim chiboub",
    "slug": "slim-chiboub",
@@ -19957,30 +20307,6 @@
    "liees": []
   },
   {
-   "mot": "نبيلة عبيد",
-   "mot_norm": "نبيله عبيد",
-   "slug": "نبيله-عبيد",
-   "langue": "ar",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "نبيلة عبيد",
-     "slug": "نبيله-عبيد",
-     "langue": "ar",
-     "categorie": "autre",
-     "volume": 500,
-     "hausse": null,
-     "debut": "2026-12-01T13:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 500,
-   "liees": []
-  },
-  {
    "mot": "نجلاء بدر",
    "mot_norm": "نجلاء بدر",
    "slug": "نجلاء-بدر",
@@ -20254,6 +20580,30 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-27"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 200,
+   "liees": []
+  },
+  {
+   "mot": "aston villa vs liverpool",
+   "mot_norm": "aston villa vs liverpool",
+   "slug": "aston-villa-vs-liverpool",
+   "langue": "fr",
+   "categorie": "immobilier",
+   "episodes": [
+    {
+     "mot": "aston villa vs liverpool",
+     "slug": "aston-villa-vs-liverpool",
+     "langue": "fr",
+     "categorie": "immobilier",
+     "volume": 200,
+     "hausse": null,
+     "debut": "2026-12-30T22:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-30"
     }
    ],
    "jours": 1,
@@ -21214,30 +21564,6 @@
      "fin": null,
      "liees": [],
      "jour": "2026-12-03"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 200,
-   "liees": []
-  },
-  {
-   "mot": "hiver",
-   "mot_norm": "hiver",
-   "slug": "hiver",
-   "langue": "fr",
-   "categorie": "autre",
-   "episodes": [
-    {
-     "mot": "hiver",
-     "slug": "hiver",
-     "langue": "fr",
-     "categorie": "autre",
-     "volume": 200,
-     "hausse": null,
-     "debut": "2026-12-01T07:10:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-01"
     }
    ],
    "jours": 1,
@@ -23423,30 +23749,6 @@
    "liees": []
   },
   {
-   "mot": "aston villa vs liverpool",
-   "mot_norm": "aston villa vs liverpool",
-   "slug": "aston-villa-vs-liverpool",
-   "langue": "fr",
-   "categorie": "immobilier",
-   "episodes": [
-    {
-     "mot": "aston villa vs liverpool",
-     "slug": "aston-villa-vs-liverpool",
-     "langue": "fr",
-     "categorie": "immobilier",
-     "volume": 100,
-     "hausse": null,
-     "debut": "2026-12-30T22:40:00",
-     "fin": null,
-     "liees": [],
-     "jour": "2026-12-30"
-    }
-   ],
-   "jours": 1,
-   "volume_max": 100,
-   "liees": []
-  },
-  {
    "mot": "bourse",
    "mot_norm": "bourse",
    "slug": "bourse",
@@ -23687,6 +23989,54 @@
    "liees": []
   },
   {
+   "mot": "google",
+   "mot_norm": "google",
+   "slug": "google",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "google",
+     "slug": "google",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-31T03:30:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
+   "mot": "happy new year",
+   "mot_norm": "happy new year",
+   "slug": "happy-new-year",
+   "langue": "fr",
+   "categorie": "autre",
+   "episodes": [
+    {
+     "mot": "happy new year",
+     "slug": "happy-new-year",
+     "langue": "fr",
+     "categorie": "autre",
+     "volume": 100,
+     "hausse": null,
+     "debut": "2026-12-31T14:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-31"
+    }
+   ],
+   "jours": 1,
+   "volume_max": 100,
+   "liees": []
+  },
+  {
    "mot": "harry potter",
    "mot_norm": "harry potter",
    "slug": "harry-potter",
@@ -23844,6 +24194,18 @@
      "categorie": "football",
      "volume": 100,
      "hausse": null,
+     "debut": "2026-12-30T22:40:00",
+     "fin": null,
+     "liees": [],
+     "jour": "2026-12-30"
+    },
+    {
+     "mot": "manchester united",
+     "slug": "manchester-united",
+     "langue": "fr",
+     "categorie": "football",
+     "volume": 100,
+     "hausse": null,
      "debut": "2026-12-05T16:30:00",
      "fin": null,
      "liees": [],
@@ -23862,7 +24224,7 @@
      "jour": "2026-10-31"
     }
    ],
-   "jours": 2,
+   "jours": 3,
    "volume_max": 100,
    "liees": []
   },
