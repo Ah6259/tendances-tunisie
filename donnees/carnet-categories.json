@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -623,6 +623,11 @@
    "volume": 1000
   },
   {
+   "mot": "happy new year",
+   "fois": 1,
+   "volume": 1000
+  },
+  {
    "mot": "ليلة رأس السنة",
    "fois": 1,
    "volume": 1000
@@ -828,6 +833,16 @@
    "volume": 500
   },
   {
+   "mot": "jour de l'an",
+   "fois": 1,
+   "volume": 500
+  },
+  {
+   "mot": "happy new year 2027",
+   "fois": 1,
+   "volume": 500
+  },
+  {
    "mot": "crevette",
    "fois": 1,
    "volume": 200
@@ -984,21 +999,6 @@
   },
   {
    "mot": "arrestation",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "سهام بن سدرين",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "carlos alcaraz",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "de miguel",
    "fois": 1,
    "volume": 200
   }

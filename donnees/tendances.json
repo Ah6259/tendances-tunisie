@@ -25000,14 +25000,14 @@
    "debut": "2026-12-31T14:40:00",
    "debut_ts": 1798724400,
    "fin": null,
-   "volume": 100,
+   "volume": 1000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-31T15:53:01",
-   "vu_dernier": "2026-12-31T15:53:01",
-   "releves": 1,
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -25020,14 +25020,14 @@
    "debut": "2026-12-31T14:30:00",
    "debut_ts": 1798723800,
    "fin": null,
-   "volume": 200,
+   "volume": 1000,
    "hausse": null,
    "liees": [],
    "codes": [],
    "categorie": "autre",
    "vu_premier": "2026-12-31T15:53:01",
-   "vu_dernier": "2026-12-31T15:53:01",
-   "releves": 1,
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 2,
    "periodes": [],
    "sources": [
     "rss"
@@ -25132,7 +25132,167 @@
    "sources": [
     "rss"
    ]
+  },
+  "new year's day|499655": {
+   "mot": "new year's day",
+   "mot_norm": "new year's day",
+   "langue": "fr",
+   "debut": "2027-01-01T00:40:00",
+   "debut_ts": 1798760400,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "jour de l'an|499655": {
+   "mot": "jour de l'an",
+   "mot_norm": "jour de l'an",
+   "langue": "fr",
+   "debut": "2027-01-01T00:10:00",
+   "debut_ts": 1798758600,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "الطقس غدا|499652": {
+   "mot": "الطقس غدًا",
+   "mot_norm": "الطقس غدا",
+   "langue": "ar",
+   "debut": "2026-12-31T21:10:00",
+   "debut_ts": 1798747800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "meteo",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "concours cnss|499651": {
+   "mot": "concours cnss",
+   "mot_norm": "concours cnss",
+   "langue": "fr",
+   "debut": "2026-12-31T20:20:00",
+   "debut_ts": 1798744800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "emploi",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "حكومه|499649": {
+   "mot": "حكومة",
+   "mot_norm": "حكومه",
+   "langue": "ar",
+   "debut": "2026-12-31T18:40:00",
+   "debut_ts": 1798738800,
+   "fin": null,
+   "volume": 100,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "politique",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "happy new year 2027|499649": {
+   "mot": "happy new year 2027",
+   "mot_norm": "happy new year 2027",
+   "langue": "fr",
+   "debut": "2026-12-31T18:10:00",
+   "debut_ts": 1798737000,
+   "fin": null,
+   "volume": 500,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "بنيامين نتنياهو|499647": {
+   "mot": "بنيامين نتنياهو",
+   "mot_norm": "بنيامين نتنياهو",
+   "langue": "ar",
+   "debut": "2026-12-31T16:10:00",
+   "debut_ts": 1798729800,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
+  },
+  "vacances|499646": {
+   "mot": "vacances",
+   "mot_norm": "vacances",
+   "langue": "fr",
+   "debut": "2026-12-31T15:00:00",
+   "debut_ts": 1798725600,
+   "fin": null,
+   "volume": 200,
+   "hausse": null,
+   "liees": [],
+   "codes": [],
+   "categorie": "autre",
+   "vu_premier": "2027-01-01T00:51:41",
+   "vu_dernier": "2027-01-01T00:51:41",
+   "releves": 1,
+   "periodes": [],
+   "sources": [
+    "rss"
+   ]
   }
  },
- "maj": "2026-12-31T15:53:01"
+ "maj": "2027-01-01T00:51:41"
 }
