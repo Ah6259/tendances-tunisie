@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "explication": "Mots restés sans catégorie (à classer dans robot/categories.py quand ils reviennent).",
  "mots": [
   {
@@ -163,6 +163,11 @@
    "volume": 500
   },
   {
+   "mot": "مصرف",
+   "fois": 2,
+   "volume": 500
+  },
+  {
    "mot": "2027",
    "fois": 2,
    "volume": 500
@@ -174,6 +179,11 @@
   },
   {
    "mot": "فاطمة المسدي",
+   "fois": 2,
+   "volume": 500
+  },
+  {
+   "mot": "منخفض جوي",
    "fois": 2,
    "volume": 500
   },
@@ -248,12 +258,22 @@
    "volume": 200
   },
   {
+   "mot": "النصر",
+   "fois": 2,
+   "volume": 200
+  },
+  {
    "mot": "ناجي الجويني",
    "fois": 2,
    "volume": 200
   },
   {
    "mot": "kawarji live",
+   "fois": 2,
+   "volume": 100
+  },
+  {
+   "mot": "nasr",
    "fois": 2,
    "volume": 100
   },
@@ -979,26 +999,6 @@
   },
   {
    "mot": "robert pattinson",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "إبراهيم بودربالة",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "anne cecile mailfert",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "africa cup of nations qualification",
-   "fois": 1,
-   "volume": 200
-  },
-  {
-   "mot": "بنتاغون",
    "fois": 1,
    "volume": 200
   }
